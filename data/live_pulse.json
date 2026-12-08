@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:05:42+08:00",
+  "updatedAt": "2026-12-08T23:07:55+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,58 +28,58 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 23909.92,
-      "changePct": -3.59,
+      "price": 23912.12,
+      "changePct": -3.58,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7236.28,
-      "changePct": -2.27,
+      "price": 7237.76,
+      "changePct": -2.25,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3810.2,
-      "changePct": 1.04,
+      "price": 3812.4,
+      "changePct": 1.1,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 160.76,
-      "changePct": 0.03,
+      "price": 160.75,
+      "changePct": 0.02,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 104.83,
-      "changePct": -0.2,
+      "price": 104.81,
+      "changePct": -0.22,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
       "price": 5.01,
-      "changePct": -1.38,
+      "changePct": -1.3,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46663,
-      "changePct": -1.31,
+      "price": 46818,
+      "changePct": -0.22,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1416.34,
-      "changePct": -3.18,
+      "price": 1421.05,
+      "changePct": -2.72,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.96,
-      "changePct": -4.32,
+      "price": 59.14,
+      "changePct": -3.66,
       "source": "CoinGecko"
     }
   },
