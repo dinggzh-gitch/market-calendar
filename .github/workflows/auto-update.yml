@@ -1,0 +1,68 @@
+name: Auto Update Live Pulse & Calendar
+
+on:
+  schedule:
+    # 北京时间 00:15（每日归档过期事件 + 刷新行情）
+    - cron: "15 16 * * *"
+    # 北京时间 10:00、16:00、22:00（覆盖 A 股早盘/收盘、美股与加密活跃时段）
+    - cron: "0 2,8,14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "auto-update-data"
+  cancel-in-progress: false
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch live market pulse & Fed RSS
+        run: npm run fetch-live
+
+      - name: Maintain event statuses (Beijing time)
+        run: npm run maintain
+
+      - name: Validate data schema
+        run: npm run validate
+
+      - name: Commit and push if data changed
+        id: commit
+        run: |
+          if git diff --quiet data/; then
+            echo "No data changes detected."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/events.json data/live_pulse.json
+          BJ_TIME=$(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M')
+          git commit -m "chore(data): auto update market pulse & calendar (${BJ_TIME} CST)"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: update-data
+    if: needs.update-data.outputs.pushed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

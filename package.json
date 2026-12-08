@@ -1,0 +1,17 @@
+{
+  "name": "market-calendar-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2026–2027 股票与加密货币事件驱动与玩法 B 作战台（GitHub Pages 自动更新版）",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "maintain": "node scripts/maintain.mjs",
+    "fetch-live": "node scripts/fetch-live.mjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "update-all": "node scripts/fetch-live.mjs && node scripts/maintain.mjs && node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
