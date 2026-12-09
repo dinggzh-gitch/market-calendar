@@ -1574,18 +1574,21 @@
         <div id="sbStatusText" style="font-size:12px;color:var(--ink-muted);">当前状态：使用 GitHub 共享墙 + 微信带笔记直发（未配置 Supabase 实时频道）</div>
 
         <details style="margin-top:10px;font-size:12.5px;">
-          <summary style="cursor:pointer;font-weight:600;color:var(--ink);">展开查看 Supabase 一键建表 SQL（30 秒完成）</summary>
-          <pre class="code-box">create table if not exists shared_notes (
+          <summary style="cursor:pointer;font-weight:600;color:var(--ink);">展开查看 Supabase 一键建表与授权 SQL（30 秒完成）</summary>
+          <pre class="code-box">create table if not exists public.shared_notes (
   id bigint generated always as identity primary key,
   event_id text not null,
-  author text not null,
-  stance text default '观察思考',
-  content text not null,
-  created_at timestamptz default now()
+  author text not null check (char_length(author) between 1 and 40),
+  stance text not null default '观察思考',
+  content text not null check (char_length(content) between 1 and 2000),
+  created_at timestamptz not null default now()
 );
-alter table shared_notes enable row level security;
-create policy "public_read" on shared_notes for select using (true);
-create policy "public_insert" on shared_notes for insert with check (char_length(content) <= 2000);</pre>
+alter table public.shared_notes enable row level security;
+create policy "allow_public_read" on public.shared_notes for select using (true);
+create policy "allow_public_insert" on public.shared_notes for insert with check (char_length(content) &lt;= 2000 and char_length(author) &lt;= 40);
+grant usage on schema public to anon, authenticated;
+grant select, insert on public.shared_notes to anon, authenticated;
+grant usage, select on all sequences in schema public to anon, authenticated;</pre>
         </details>
       </div>
     </div>
@@ -1668,10 +1671,22 @@ create policy "public_insert" on shared_notes for insert with check (char_length
   let CLOUD_SHARED_NOTES = [];
   let DATA_UPDATED_AT = '';
 
+  const DEFAULT_SUPABASE = {
+    url: 'https://bpusuakgbilfwfmjjyif.supabase.co',
+    key: 'sb_publishable_2D51G6mvGfo80RxGhSyNqg_5ydXZWf8'
+  };
+  const normalizeSbUrl = u => String(u || '').trim().replace(/\/rest\/v1\/?$/i, '').replace(/\/+$/, '');
+  const buildSbHeaders = (key, extra = {}) => {
+    const h = { apikey: key, ...extra };
+    if (key && key.startsWith('eyJ')) h.Authorization = `Bearer ${key}`;
+    return h;
+  };
+
   let notesMap = loadJSON(LS_NOTES, {});
   let starsMap = loadJSON(LS_STARS, {});
   let localSharedNotes = loadJSON(LS_LOCAL_SHARED, []);
-  let supabaseCfg = loadJSON(LS_SUPABASE, null);
+  const storedSb = loadJSON(LS_SUPABASE, undefined);
+  let supabaseCfg = storedSb === undefined ? DEFAULT_SUPABASE : storedSb;
 
   const DEMO_WATCHLIST = [
     {
@@ -1959,23 +1974,23 @@ create policy "public_insert" on shared_notes for insert with check (char_length
   };
 
   // Supabase Realtime Cloud Notes Loader & Publisher
-  const fetchCloudNotes = async () => {
+  const fetchCloudNotes = async (silent = false) => {
     if (!supabaseCfg?.url || !supabaseCfg?.key) {
       CLOUD_SHARED_NOTES = [];
       updateCollabUI();
-      return;
+      return false;
     }
     try {
-      const base = supabaseCfg.url.replace(/\/+$/, '');
-      const res = await fetch(`${base}/rest/v1/shared_notes?select=*&order=created_at.desc&limit=200`, {
-        headers: {
-          apikey: supabaseCfg.key,
-          Authorization: `Bearer ${supabaseCfg.key}`
-        },
+      const base = normalizeSbUrl(supabaseCfg.url);
+      const res = await fetch(`${base}/rest/v1/shared_notes?select=*&order=created_at.desc&limit=250`, {
+        headers: buildSbHeaders(supabaseCfg.key),
+        cache: 'no-cache',
         signal: AbortSignal.timeout(7000)
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const rows = await res.json();
+      const prevCount = CLOUD_SHARED_NOTES.length;
+      const prevTopId = CLOUD_SHARED_NOTES[0]?.id || null;
       CLOUD_SHARED_NOTES = rows.map(r => ({
         id: `sb-${r.id}`,
         eventId: r.event_id,
@@ -1983,28 +1998,38 @@ create policy "public_insert" on shared_notes for insert with check (char_length
         stance: r.stance || '观察思考',
         content: r.content || '',
         createdAt: r.created_at || '',
-        source: '云端实时'
+        source: '实时共享'
       }));
       updateCollabUI(true);
+      const changed = CLOUD_SHARED_NOTES.length !== prevCount || (CLOUD_SHARED_NOTES[0]?.id || null) !== prevTopId;
+      if (silent && changed && prevCount > 0) {
+        renderSharedNotesForSelected();
+        renderList();
+        updateStorageStats();
+        showToast('收到好友新思考，共享墙已自动同步');
+      }
+      return true;
     } catch {
       updateCollabUI(false);
+      return false;
     }
   };
 
   const publishCloudNote = async (eventId, author, stance, content) => {
-    const base = supabaseCfg.url.replace(/\/+$/, '');
+    const base = normalizeSbUrl(supabaseCfg.url);
     const res = await fetch(`${base}/rest/v1/shared_notes`, {
       method: 'POST',
-      headers: {
-        apikey: supabaseCfg.key,
-        Authorization: `Bearer ${supabaseCfg.key}`,
+      headers: buildSbHeaders(supabaseCfg.key, {
         'Content-Type': 'application/json',
         Prefer: 'return=representation'
-      },
+      }),
       body: JSON.stringify({ event_id: eventId, author, stance, content })
     });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    await fetchCloudNotes();
+    if (!res.ok) {
+      const txt = await res.text().catch(() => '');
+      throw new Error(`HTTP ${res.status} ${txt.slice(0, 80)}`);
+    }
+    await fetchCloudNotes(false);
   };
 
   const updateCollabUI = (ok = null) => {
@@ -2014,13 +2039,13 @@ create policy "public_insert" on shared_notes for insert with check (char_length
     const status = document.getElementById('sbStatusText');
     const pubBtn = document.getElementById('publishSharedBtn');
     if (hasSb) {
-      meta.textContent = '已连接好友实时云频道 · 免登录秒同步';
-      hint.textContent = '实时云频道已开启：点击发布 1 秒同步给所有朋友';
+      meta.textContent = '免登录好友实时共享已开启 · 每 30 秒自动同步';
+      hint.textContent = '免登录实时共享已就绪：填昵称点发布，1 秒同步给所有朋友（每 30 秒自动拉新）';
       pubBtn.textContent = '实时发布给所有朋友';
       status.textContent = ok === false
-        ? '云频道连接异常，请检查 URL / Key 和数据表权限'
-        : `当前状态：已连接实时云频道（${CLOUD_SHARED_NOTES.length} 条共享笔记）`;
-      document.getElementById('sbUrl').value = supabaseCfg.url;
+        ? '云频道连接异常：请确认已在 Supabase SQL Editor 执行 3 行 GRANT 授权语句'
+        : `当前状态：已默认连接实时共享库（当前共 ${CLOUD_SHARED_NOTES.length} 条好友共享思考，每 30 秒自动刷新）`;
+      document.getElementById('sbUrl').value = normalizeSbUrl(supabaseCfg.url);
       document.getElementById('sbKey').value = supabaseCfg.key;
     } else {
       meta.textContent = '每 2 小时自动更新 · 支持好友共享思考';
@@ -2436,18 +2461,18 @@ create policy "public_insert" on shared_notes for insert with check (char_length
 
   // Supabase Settings Actions
   document.getElementById('saveSbConfigBtn').addEventListener('click', async () => {
-    const url = document.getElementById('sbUrl').value.trim();
+    const url = normalizeSbUrl(document.getElementById('sbUrl').value);
     const key = document.getElementById('sbKey').value.trim();
     if (!url || !key) {
-      showToast('请同时填写 Supabase Project URL 和 Anon Public Key');
+      showToast('请同时填写 Supabase Project URL 和 Publishable/Anon Key');
       return;
     }
     supabaseCfg = { url, key };
     saveJSON(LS_SUPABASE, supabaseCfg);
-    await fetchCloudNotes();
+    const ok = await fetchCloudNotes(false);
     renderList();
     renderDetail(false);
-    showToast('已保存实时云频道配置');
+    showToast(ok ? '实时云频道连接成功！' : '连接失败，请确认表权限已授权');
   });
 
   document.getElementById('copyFriendInviteBtn').addEventListener('click', async () => {
@@ -2455,14 +2480,14 @@ create policy "public_insert" on shared_notes for insert with check (char_length
       showToast('请先保存你的 Supabase 配置，再生成免配置好友邀请链接');
       return;
     }
-    const url = `${location.origin}${location.pathname}#invite=${toB64(supabaseCfg)}`;
+    const url = `${location.origin}${location.pathname}#invite=${toB64({ url: normalizeSbUrl(supabaseCfg.url), key: supabaseCfg.key })}`;
     await copyText(url);
     showToast('好友专属邀请链接已复制，朋友点开一次即刻加入实时共享！');
   });
 
   document.getElementById('clearSbConfigBtn').addEventListener('click', () => {
     supabaseCfg = null;
-    localStorage.removeItem(LS_SUPABASE);
+    saveJSON(LS_SUPABASE, null);
     document.getElementById('sbUrl').value = '';
     document.getElementById('sbKey').value = '';
     CLOUD_SHARED_NOTES = [];
@@ -2899,6 +2924,18 @@ create policy "public_insert" on shared_notes for insert with check (char_length
       }).catch(() => {});
     });
   }
+
+  // Auto silent sync shared notes every 30s when page is active + on tab return
+  setInterval(() => {
+    if (!document.hidden && supabaseCfg?.url && supabaseCfg?.key) {
+      fetchCloudNotes(true);
+    }
+  }, 30000);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && supabaseCfg?.url && supabaseCfg?.key) {
+      fetchCloudNotes(true);
+    }
+  });
 
   // Boot
   updateCollabUI();
