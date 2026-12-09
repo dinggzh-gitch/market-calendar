@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T09:41:01+08:00",
+  "updatedAt": "2026-12-09T09:43:11+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3625.28,
-      "changePct": -0.39,
+      "price": 3624.84,
+      "changePct": -0.41,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2308.6,
-      "changePct": -1.17,
+      "price": 2310.64,
+      "changePct": -1.08,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1371.54,
-      "changePct": 0.39,
+      "price": 1372.89,
+      "changePct": 0.49,
       "source": "Tencent"
     },
     "hstech": {
@@ -40,8 +40,8 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3780.5,
-      "changePct": 0.25,
+      "price": 3775.6,
+      "changePct": 0.12,
       "source": "Yahoo"
     },
     "usdjpy": {
@@ -53,7 +53,7 @@
     "dxy": {
       "name": "美元指数",
       "price": 104.76,
-      "changePct": -0.27,
+      "changePct": -0.26,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47401,
+      "price": 47392,
       "changePct": 1.26,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1425.89,
-      "changePct": -0.55,
+      "price": 1426.11,
+      "changePct": -0.33,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.74,
-      "changePct": 0.93,
+      "price": 59.75,
+      "changePct": 1.02,
       "source": "CoinGecko"
     }
   },
@@ -89,6 +89,12 @@
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
+    {
+      "time": "12-09 09:41",
+      "text": "国家统计局：11月鲜菜价格同比下降23.6%，猪肉价格下降9.0%",
+      "important": false,
+      "source": "华尔街见闻"
+    },
     {
       "time": "12-09 09:40",
       "text": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比下降约0.05个百分点。",
@@ -128,12 +134,6 @@
     {
       "time": "12-09 09:29",
       "text": "中证转债指数开盘下跌0.12%。微导转债、艾录转债、裕兴转债、精测转2、肇民转债跌幅居前，分别下跌1.98%、1.93%、1.49%、1.43%、1.37%。山石转债、翔26转债、漱玉转债、本川转债、特纸转债涨幅居前，分别上涨4.05%、3.00%、1.74%、1.71%、1.6",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-09 09:29",
-      "text": "国债期货开盘，30年期主力合约跌0.03%，10年期主力合约跌0.01%，5年期主力合约跌0.02%，2年期主力合约与昨日持平。",
       "important": false,
       "source": "华尔街见闻"
     }
