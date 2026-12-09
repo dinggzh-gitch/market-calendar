@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="市场作战台" />
+  <meta name="apple-mobile-web-app-title" content="市场研判台" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
-  <title>2026–2027 市场事件与玩法 B 作战台</title>
+  <title>2026–2027 全球市场事件与策略研判台</title>
   <style>
     :root {
       --bg: #f6f5f0;
@@ -128,6 +128,7 @@
 
     a { color: var(--accent-ink); text-decoration: none; }
     a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    code, pre { font-family: var(--font-mono); }
 
     .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
@@ -141,11 +142,7 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .topbar-inner {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 12px 16px 0;
-    }
+    .topbar-inner { max-width: 1360px; margin: 0 auto; padding: 12px 16px 0; }
 
     .brand-row {
       display: flex;
@@ -180,12 +177,7 @@
       flex-wrap: wrap;
     }
 
-    .topbar-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .topbar-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
     .btn {
       display: inline-flex;
@@ -204,15 +196,10 @@
       transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
       white-space: nowrap;
     }
-
     .btn:hover { background: var(--surface-hover); border-color: var(--border-strong); }
     .btn:active { transform: translateY(0.5px); }
     .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #ffffff; }
     html[data-theme="dark"] .btn-primary { color: #091412; font-weight: 600; }
     .btn-primary:hover { filter: brightness(1.06); background: var(--accent); border-color: var(--accent); }
     .btn-icon { width: 36px; padding: 0; }
@@ -249,11 +236,7 @@
       transition: color 150ms ease, border-color 150ms ease;
     }
     .nav-tab:hover { color: var(--ink); }
-    .nav-tab.active {
-      color: var(--ink);
-      font-weight: 600;
-      border-bottom-color: var(--accent);
-    }
+    .nav-tab.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--accent); }
 
     .tab-count {
       font-size: 11px;
@@ -263,20 +246,27 @@
       color: var(--ink-secondary);
       font-family: var(--font-mono);
     }
-    .nav-tab.active .tab-count {
-      background: var(--accent-soft);
-      color: var(--accent-ink);
-    }
+    .nav-tab.active .tab-count { background: var(--accent-soft); color: var(--accent-ink); }
 
     /* Main Container */
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 16px;
-    }
-
+    .container { max-width: 1360px; margin: 0 auto; padding: 16px; }
     .view-section { display: none; }
     .view-section.active { display: block; }
+
+    /* Incoming Friend Share Banner */
+    .share-banner {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid var(--cycle-bd);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      gap: 12px;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .share-banner.show { display: flex; }
 
     /* Live Market Pulse Strip */
     .pulse-bar {
@@ -304,6 +294,14 @@
       gap: 8px;
       font-weight: 600;
       color: var(--ink);
+      flex-wrap: wrap;
+    }
+
+    .pulse-head-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
     }
 
     .live-dot {
@@ -335,7 +333,6 @@
       gap: 2px;
       min-width: 106px;
     }
-
     .ticker-name { font-size: 11.5px; color: var(--ink-muted); }
     .ticker-val-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
     .ticker-price { font-size: 13px; font-weight: 700; color: var(--ink); }
@@ -344,25 +341,26 @@
     .chg-down { color: var(--down); }
     .chg-flat { color: var(--ink-muted); }
 
-    .headlines-drawer {
+    .feed-drawer {
       margin-top: 10px;
       padding-top: 10px;
       border-top: 1px solid var(--border);
       display: none;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
     }
-    .headlines-drawer.open { display: flex; }
-    .headline-row {
+    .feed-drawer.open { display: flex; }
+    .feed-row {
       display: flex;
       align-items: baseline;
       gap: 8px;
       font-size: 12.5px;
       color: var(--ink-secondary);
+      line-height: 1.5;
     }
-    .headline-row a { color: var(--ink); }
+    .feed-row a { color: var(--ink); }
 
-    /* Radar Strip (Imminent Countdown) */
+    /* Radar Strip */
     .radar-strip {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -383,15 +381,7 @@
       gap: 6px;
     }
     .radar-item:hover { border-color: var(--border-strong); background: var(--surface-hover); }
-
-    .radar-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 12px;
-    }
-
+    .radar-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; }
     .radar-title {
       font-size: 14px;
       font-weight: 600;
@@ -402,7 +392,6 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
-
     .radar-sub {
       font-size: 12px;
       color: var(--ink-muted);
@@ -424,19 +413,9 @@
       gap: 10px;
     }
 
-    .toolbar-primary {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .toolbar-primary { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
-    .search-box {
-      position: relative;
-      flex: 1 1 220px;
-      min-width: 0;
-    }
-
+    .search-box { position: relative; flex: 1 1 220px; min-width: 0; }
     .search-box svg {
       position: absolute;
       left: 10px;
@@ -445,7 +424,6 @@
       color: var(--ink-muted);
       pointer-events: none;
     }
-
     .search-input {
       width: 100%;
       height: 36px;
@@ -455,7 +433,6 @@
       background: var(--bg);
       font-size: 13px;
     }
-
     .search-clear {
       position: absolute;
       right: 6px;
@@ -476,29 +453,10 @@
     .search-clear:hover { background: var(--surface-subtle); color: var(--ink); }
 
     .filter-toggle-mobile { display: none; }
-
-    .filter-rows {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .chip-group {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      padding-bottom: 2px;
-    }
+    .filter-rows { display: flex; flex-direction: column; gap: 8px; }
+    .chip-group { display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
     .chip-group::-webkit-scrollbar { display: none; }
-
-    .chip-label {
-      font-size: 12px;
-      color: var(--ink-muted);
-      flex-shrink: 0;
-      margin-right: 2px;
-    }
+    .chip-label { font-size: 12px; color: var(--ink-muted); flex-shrink: 0; margin-right: 2px; }
 
     .chip {
       display: inline-flex;
@@ -517,16 +475,12 @@
       transition: all 150ms ease;
     }
     .chip:hover { border-color: var(--border-strong); color: var(--ink); }
-    .chip.active {
-      background: var(--ink);
-      border-color: var(--ink);
-      color: var(--surface);
-    }
+    .chip.active { background: var(--ink); border-color: var(--ink); color: var(--surface); }
 
     /* Master-Detail Workspace */
     .workspace {
       display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr);
+      grid-template-columns: minmax(0, 0.92fr) minmax(420px, 1.08fr);
       gap: 16px;
       align-items: start;
     }
@@ -570,7 +524,7 @@
       padding: 12px 14px;
       cursor: pointer;
       display: grid;
-      grid-template-columns: 92px minmax(0, 1fr);
+      grid-template-columns: 88px minmax(0, 1fr);
       gap: 12px;
       align-items: start;
       transition: background 140ms ease;
@@ -600,7 +554,7 @@
     .countdown-pill.past { color: var(--ink-muted); background: transparent; }
 
     .event-body-col { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
-    .event-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .event-badges { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 
     .badge {
       display: inline-flex;
@@ -617,28 +571,9 @@
     .badge-tech { background: var(--tech-bg); color: var(--tech); border-color: var(--tech-bd); }
     .badge-crypto { background: var(--crypto-bg); color: var(--crypto); border-color: var(--crypto-bd); }
     .badge-cycle { background: var(--cycle-bg); color: var(--cycle); border-color: var(--cycle-bd); }
-
-    .badge-tier-s {
-      background: var(--ink);
-      color: var(--surface);
-      padding: 1px 6px;
-      border-radius: 4px;
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .badge-neutral {
-      background: var(--surface-subtle);
-      color: var(--ink-secondary);
-      border-color: var(--border);
-      font-weight: 500;
-    }
-
-    .badge-note-dot {
-      background: var(--accent-soft);
-      color: var(--accent-ink);
-      border-color: var(--cycle-bd);
-    }
+    .badge-tier-s { background: var(--ink); color: var(--surface); padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 700; }
+    .badge-neutral { background: var(--surface-subtle); color: var(--ink-secondary); border-color: var(--border); font-weight: 500; }
+    .badge-note-dot { background: var(--accent-soft); color: var(--accent-ink); border-color: var(--cycle-bd); }
 
     .event-title { font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.4; }
     .event-summary {
@@ -651,23 +586,19 @@
       overflow: hidden;
     }
 
-    /* Skeleton Loader */
     .skeleton-line {
       height: 12px;
       border-radius: 4px;
       background: var(--surface-subtle);
       animation: pulseSkel 1.2s ease-in-out infinite;
     }
-    @keyframes pulseSkel {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 0.9; }
-    }
+    @keyframes pulseSkel { 0%, 100% { opacity: 0.45; } 50% { opacity: 0.9; } }
 
     /* Detail Panel */
     .detail-panel {
       position: sticky;
       top: 108px;
-      max-height: calc(100vh - 124px);
+      max-height: calc(100vh - 122px);
       overflow-y: auto;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -690,33 +621,13 @@
 
     .detail-close-mobile { display: none; }
 
-    .detail-content {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .detail-title {
-      margin: 6px 0 4px;
-      font-size: 18px;
-      font-weight: 700;
-      line-height: 1.35;
-      letter-spacing: -0.015em;
-    }
-
-    .detail-date-meta {
-      font-size: 12.5px;
-      color: var(--ink-muted);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .detail-content { padding: 18px; display: flex; flex-direction: column; gap: 18px; }
+    .detail-title { margin: 6px 0 4px; font-size: 18px; font-weight: 700; line-height: 1.35; letter-spacing: -0.015em; }
+    .detail-date-meta { font-size: 12.5px; color: var(--ink-muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     .detail-block h3 {
-      margin: 0 0 6px;
-      font-size: 13px;
+      margin: 0 0 8px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--ink);
       display: flex;
@@ -724,12 +635,7 @@
       gap: 6px;
     }
 
-    .detail-block p {
-      margin: 0;
-      font-size: 13.5px;
-      color: var(--ink-secondary);
-      line-height: 1.65;
-    }
+    .detail-block p { margin: 0; font-size: 13.5px; color: var(--ink-secondary); line-height: 1.68; }
 
     .detail-box {
       background: var(--bg);
@@ -738,26 +644,116 @@
       padding: 12px 14px;
     }
 
-    .prompt-list {
-      margin: 0;
-      padding-left: 18px;
+    /* Cross-Market Flow Grid */
+    .flow-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .flow-rows { display: flex; flex-direction: column; gap: 8px; }
+    .flow-row { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 8px; align-items: start; font-size: 13px; color: var(--ink-secondary); }
+
+    /* Dual View Grid (Macro x Tech) & Action Grid */
+    .dual-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .sub-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .sub-box-title { font-size: 12px; font-weight: 700; color: var(--ink); display: flex; align-items: center; gap: 6px; }
+    .sub-box p { font-size: 12.8px; line-height: 1.62; color: var(--ink-secondary); margin: 0; }
+
+    /* Scenarios Stack */
+    .scenario-list { display: flex; flex-direction: column; gap: 8px; }
+    .scenario-item {
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 13px;
+      line-height: 1.62;
+      color: var(--ink-secondary);
+    }
+    .scenario-item strong { display: inline-block; margin-bottom: 2px; font-size: 12.5px; }
+    .scenario-bull { background: var(--cycle-bg); border-color: var(--cycle-bd); }
+    .scenario-bull strong { color: var(--cycle); }
+    .scenario-bear { background: var(--macro-bg); border-color: var(--macro-bd); }
+    .scenario-bear strong { color: var(--macro); }
+
+    /* Impact Targets */
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+    .disclaimer-inline { margin-top: 8px; font-size: 11.5px; color: var(--ink-muted); }
+
+    .prompt-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; color: var(--ink-secondary); font-size: 13px; }
+
+    /* Notes Segmented Subtabs */
+    .subtabs {
+      display: flex;
+      gap: 4px;
+      padding: 3px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 12px;
+    }
+    .subtab {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 140ms ease, color 140ms ease;
+    }
+    .subtab.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
+
+    .shared-notes-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+    .shared-note-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
       display: flex;
       flex-direction: column;
       gap: 6px;
-      color: var(--ink-secondary);
-      font-size: 13px;
     }
+    .shared-note-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      flex-wrap: wrap;
+    }
+    .shared-note-body { font-size: 13px; color: var(--ink); line-height: 1.62; white-space: pre-wrap; }
 
     .note-area {
       width: 100%;
-      min-height: 108px;
+      min-height: 92px;
       padding: 10px 12px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border);
       background: var(--bg);
       resize: vertical;
       line-height: 1.6;
-      font-size: 13.5px;
+      font-size: 13px;
     }
 
     .note-footer {
@@ -793,47 +789,21 @@
       padding-bottom: 8px;
       border-bottom: 1px solid var(--border);
     }
-
     .month-name { font-size: 15px; font-weight: 700; }
 
-    .kv-list {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 12.5px;
-      color: var(--ink-secondary);
-    }
+    .kv-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; color: var(--ink-secondary); }
     .kv-list strong { color: var(--ink); font-weight: 600; }
 
-    /* Table */
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      background: var(--surface);
-    }
-
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
     table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 13px; }
     th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
     th { background: var(--surface-subtle); font-weight: 600; color: var(--ink-secondary); font-size: 12px; white-space: nowrap; }
     tr:last-child td { border-bottom: none; }
 
-    /* Cycle Bar */
-    .cycle-bar-track {
-      height: 10px;
-      background: var(--surface-subtle);
-      border-radius: 99px;
-      overflow: hidden;
-      margin: 10px 0 8px;
-      border: 1px solid var(--border);
-    }
+    .cycle-bar-track { height: 10px; background: var(--surface-subtle); border-radius: 99px; overflow: hidden; margin: 10px 0 8px; border: 1px solid var(--border); }
     .cycle-bar-fill { height: 100%; background: var(--accent); border-radius: 99px; }
 
-    /* Lab Forms & Calculator */
+    /* Forms & Calculator */
     .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .field { display: flex; flex-direction: column; gap: 4px; }
     .field label { font-size: 12px; font-weight: 600; color: var(--ink-secondary); }
@@ -846,13 +816,7 @@
       font-size: 13px;
     }
 
-    .checklist-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 8px;
-      margin-top: 8px;
-    }
-
+    .checklist-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 8px; margin-top: 8px; }
     .check-item {
       display: flex;
       align-items: center;
@@ -896,8 +860,19 @@
       gap: 8px;
     }
     .watch-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .empty-state { padding: 30px 18px; text-align: center; color: var(--ink-muted); font-size: 13px; }
 
-    .empty-state { padding: 36px 20px; text-align: center; color: var(--ink-muted); font-size: 13px; }
+    .code-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 11.5px;
+      overflow-x: auto;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      margin: 8px 0 0;
+    }
 
     .update-banner {
       position: fixed;
@@ -935,7 +910,7 @@
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    @media (max-width: 980px) {
+    @media (max-width: 1040px) {
       .workspace { grid-template-columns: 1fr; }
       .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .grid-2 { grid-template-columns: 1fr; }
@@ -959,7 +934,7 @@
     @media (max-width: 640px) {
       .container { padding: 12px; }
       .topbar-inner { padding: 10px 12px 0; }
-      .brand-title { font-size: 14.5px; gap: 6px; }
+      .brand-title { font-size: 13.8px; gap: 6px; }
       .brand-title svg { display: none; }
       .brand-meta { gap: 6px; font-size: 11.5px; }
       .mobile-hide { display: none; }
@@ -976,14 +951,14 @@
       }
       .radar-strip::-webkit-scrollbar { display: none; }
       .radar-item { flex: 0 0 84%; scroll-snap-align: start; padding: 10px 12px; }
-      .grid-3 { grid-template-columns: 1fr; }
-      .form-grid { grid-template-columns: 1fr; }
+      .grid-3, .dual-grid, .form-grid { grid-template-columns: 1fr; }
       .event-row { grid-template-columns: 1fr; gap: 6px; padding: 12px; }
       .event-date-col { flex-direction: row; align-items: center; justify-content: space-between; }
       .filter-toggle-mobile { display: inline-flex; }
       .filter-rows { display: none; }
       .filter-rows.open { display: flex; }
       .btn-hide-label span { display: none; }
+      .flow-row { grid-template-columns: 54px minmax(0, 1fr); }
     }
 
     @media print {
@@ -1002,20 +977,20 @@
       <div class="brand-title-wrap">
         <h1 class="brand-title">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
-          2026–2027 市场事件与玩法 B 作战台
+          2026–2027 全球市场事件与策略研判台
         </h1>
         <div class="brand-meta">
-          <span class="mono" id="updatedMeta">正在同步数据...</span>
+          <span class="mono" id="updatedMeta">正在同步实时数据...</span>
           <span class="mobile-hide">·</span>
-          <span class="mobile-hide">个人笔记仅存于本机</span>
+          <span class="mobile-hide" id="collabStatusMeta">每 2 小时自动更新 · 支持好友共享思考</span>
         </div>
       </div>
       <div class="topbar-actions">
-        <button class="btn btn-sm btn-hide-label" id="refreshDataBtn" title="拉取最新行情与事件数据">
+        <button class="btn btn-sm btn-hide-label" id="refreshDataBtn" title="立刻拉取最新行情、快讯与共享笔记">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
           <span>刷新</span>
         </button>
-        <button class="btn btn-sm btn-hide-label" id="quickExportMd" title="导出完整 Markdown（含个人笔记）">
+        <button class="btn btn-sm btn-hide-label" id="quickExportMd" title="导出完整 Markdown 研判与笔记档案">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           <span>导出 MD</span>
         </button>
@@ -1027,16 +1002,16 @@
 
     <nav class="nav-tabs" role="tablist" aria-label="主视图切换">
       <button class="nav-tab active" data-view="calendar" role="tab" aria-selected="true">
-        全景事件日历 <span class="tab-count" id="totalEventsCount">--</span>
+        全景事件研判 <span class="tab-count" id="totalEventsCount">--</span>
       </button>
       <button class="nav-tab" data-view="cycles" role="tab" aria-selected="false">
         月度规律与暗雷时钟
       </button>
       <button class="nav-tab" data-view="lab" role="tab" aria-selected="false">
-        我的潜伏池 &amp; 算仓 <span class="tab-count" id="watchlistCount">0</span>
+        潜伏观察池 &amp; 算仓 <span class="tab-count" id="watchlistCount">0</span>
       </button>
       <button class="nav-tab" data-view="backup" role="tab" aria-selected="false">
-        手机安装与备份
+        好友协作与备份
       </button>
     </nav>
   </div>
@@ -1044,10 +1019,22 @@
 
 <main class="container">
 
+  <!-- Incoming Shared Note Banner (when opened via friend's WeChat share link) -->
+  <div id="shareBanner" class="share-banner" role="region" aria-label="收到好友分享的思考笔记">
+    <div style="flex:1;min-width:220px;">
+      <div style="font-weight:700;font-size:13.5px;color:var(--accent-ink);" id="shareBannerTitle">收到好友分享的事件思考</div>
+      <div style="font-size:13px;color:var(--ink);margin-top:4px;white-space:pre-wrap;" id="shareBannerBody"></div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button class="btn btn-primary btn-sm" id="saveIncomingShareBtn">保存到本地共享墙</button>
+      <button class="btn btn-sm" id="dismissIncomingShareBtn">关闭</button>
+    </div>
+  </div>
+
   <!-- VIEW 1: CALENDAR -->
   <section id="view-calendar" class="view-section active">
 
-    <!-- Live Market Pulse Bar (Auto-updated by GitHub Actions) -->
+    <!-- Live Market Pulse Bar -->
     <div class="pulse-bar" id="pulseBar">
       <div class="pulse-head">
         <div class="pulse-head-left">
@@ -1055,9 +1042,10 @@
           <span>全球市场水位 &amp; 情绪温度计</span>
           <span id="sentimentBadge" class="badge badge-neutral mono">加载中</span>
         </div>
-        <div style="display:flex;align-items:center;gap:8px;">
+        <div class="pulse-head-right">
           <span class="mono" id="pulseUpdatedAt">自动更新</span>
-          <button class="btn btn-sm" id="toggleHeadlinesBtn" aria-expanded="false">美联储官方动态</button>
+          <button class="btn btn-sm" id="toggleFlashBtn" aria-expanded="false">7×24 全球快讯</button>
+          <button class="btn btn-sm" id="toggleHeadlinesBtn" aria-expanded="false">美联储动态</button>
         </div>
       </div>
       <div class="pulse-scroll" id="pulseTickers">
@@ -1065,7 +1053,8 @@
         <div class="ticker-pill"><div class="skeleton-line" style="width:60px"></div><div class="skeleton-line" style="width:82px;margin-top:6px"></div></div>
         <div class="ticker-pill"><div class="skeleton-line" style="width:60px"></div><div class="skeleton-line" style="width:82px;margin-top:6px"></div></div>
       </div>
-      <div class="headlines-drawer" id="headlinesDrawer"></div>
+      <div class="feed-drawer" id="flashDrawer"></div>
+      <div class="feed-drawer" id="headlinesDrawer"></div>
     </div>
 
     <div class="radar-strip" id="radarStrip" aria-label="近期临近催化倒计时"></div>
@@ -1074,7 +1063,7 @@
       <div class="toolbar-primary">
         <div class="search-box">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="searchInput" class="search-input" type="text" placeholder="搜索事件、板块、关键词（如：美联储、CES、羊年、二十一大、以太坊、机器人）" />
+          <input id="searchInput" class="search-input" type="text" placeholder="搜索事件、板块、个股、币种或笔记（如：美联储、九阳、宁德、中芯、CES、羊年、ETH）" />
           <button id="searchClear" class="search-clear" title="清空搜索" aria-label="清空搜索">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
           </button>
@@ -1083,7 +1072,7 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
           筛选
         </button>
-        <button id="onlyStarredBtn" class="btn btn-sm" title="只看收藏或已写笔记的事件">
+        <button id="onlyStarredBtn" class="btn btn-sm" title="只看收藏或已有思考笔记的事件">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
           仅看重点/笔记
         </button>
@@ -1098,15 +1087,15 @@
           <button class="chip" data-cat="policy">中国政策与重大会议</button>
           <button class="chip" data-cat="tech">科技/AI/医药/产业</button>
           <button class="chip" data-cat="crypto">加密货币与升级</button>
-          <button class="chip" data-cat="cycle">A股财报与日历暗线</button>
+          <button class="chip" data-cat="cycle">A股财报与日历周期</button>
         </div>
         <div class="chip-group" id="tierChips">
-          <span class="chip-label">级别</span>
+          <span class="chip-label">范围</span>
           <button class="chip active" data-tier="all">全部级别</button>
           <button class="chip" data-tier="S">仅看 S 级重磅</button>
           <button class="chip" data-market="A股">A股相关</button>
+          <button class="chip" data-market="美股">美股相关</button>
           <button class="chip" data-market="加密">加密相关</button>
-          <button class="chip" data-market="美股">美股映射</button>
         </div>
       </div>
     </div>
@@ -1114,81 +1103,207 @@
     <div class="workspace">
       <div class="event-list-wrap">
         <div class="list-header">
-          <span id="listResultStat">正在读取事件日历...</span>
-          <span class="mono">点击任意行查看逻辑与记录笔记</span>
+          <span id="listResultStat">正在加载事件日历...</span>
+          <span class="mono">点击任意事件展开完整研判</span>
         </div>
         <div id="eventList">
           <div style="padding:16px;display:flex;flex-direction:column;gap:14px;">
             <div class="skeleton-line" style="width:45%"></div>
             <div class="skeleton-line" style="width:85%"></div>
             <div class="skeleton-line" style="width:70%"></div>
-            <div class="skeleton-line" style="width:55%;margin-top:8px"></div>
-            <div class="skeleton-line" style="width:90%"></div>
           </div>
         </div>
       </div>
 
-      <aside class="detail-panel" id="detailPanel" aria-label="事件深度解析与个人笔记">
+      <aside class="detail-panel" id="detailPanel" aria-label="事件深度研判与共享思考">
         <div class="detail-head">
-          <div>
+          <div style="min-width:0;">
             <button class="btn btn-sm detail-close-mobile" id="closeDetailMobile">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
               返回列表
             </button>
             <div class="event-badges" id="detailBadges" style="margin-top:6px;"></div>
-            <h2 class="detail-title" id="detailTitle">正在加载事件详情...</h2>
+            <h2 class="detail-title" id="detailTitle">正在加载事件研判...</h2>
             <div class="detail-date-meta" id="detailMeta"></div>
           </div>
-          <button class="btn btn-icon" id="detailStarBtn" title="标记为重点观察" aria-label="收藏事件">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          </button>
+          <div style="display:flex;gap:6px;flex-shrink:0;">
+            <button class="btn btn-icon" id="copyEventLinkBtn" title="复制该事件直达链接分享给朋友" aria-label="分享事件链接">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </button>
+            <button class="btn btn-icon" id="detailStarBtn" title="标记为重点观察" aria-label="收藏事件">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+          </div>
         </div>
 
         <div class="detail-content" id="detailContent">
+          <!-- 1. Objective Description -->
           <div class="detail-block">
             <h3>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-              事件事实与核心看点
+              客观事件描述与核心要点
             </h3>
-            <p id="detailFacts"></p>
+            <p id="detailObjective"></p>
           </div>
 
+          <!-- 2. Cross-Market Capital Flow -->
           <div class="detail-block">
             <h3>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-              产业链与跨市场映射（A股 / 美股 / 加密）
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+              资金博弈方向与跨市场关联（流入 / 流出）
             </h3>
-            <div class="detail-box"><p id="detailMapping"></p></div>
-          </div>
-
-          <div class="detail-block">
-            <h3>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
-              资金博弈剧本与玩法 B 操作窗口
-            </h3>
-            <div class="detail-box" style="display:flex;flex-direction:column;gap:8px;">
-              <p><strong>历史资金节奏：</strong><span id="detailPlaybook"></span></p>
-              <p><strong>埋伏窗口与排雷：</strong><span id="detailAmbush"></span></p>
+            <div class="detail-box">
+              <div class="flow-header">
+                <span style="font-size:12px;color:var(--ink-muted);font-weight:600;">资金总流向判断</span>
+                <span class="badge badge-cycle" id="detailFlowDir"></span>
+              </div>
+              <div class="flow-rows">
+                <div class="flow-row"><span class="badge badge-policy">A 股</span><span id="detailFlowA"></span></div>
+                <div class="flow-row"><span class="badge badge-tech">美 股</span><span id="detailFlowUS"></span></div>
+                <div class="flow-row"><span class="badge badge-crypto">加 密</span><span id="detailFlowCrypto"></span></div>
+              </div>
             </div>
           </div>
 
+          <!-- 3. Macro x Technical View -->
           <div class="detail-block">
             <h3>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              引导思考（自己动手分析这 2 个问题）
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              大宏观视角 × 市场技术面/筹码面
+            </h3>
+            <div class="dual-grid">
+              <div class="sub-box">
+                <div class="sub-box-title">大宏观与周期逻辑</div>
+                <p id="detailMacro"></p>
+              </div>
+              <div class="sub-box">
+                <div class="sub-box-title">技术面与量价筹码特征</div>
+                <p id="detailTech"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Scenarios -->
+          <div class="detail-block">
+            <h3>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              三大情景剧本推演
+            </h3>
+            <div class="scenario-list">
+              <div class="scenario-item scenario-bull"><strong>超预期偏多剧本</strong><br/><span id="detailScenBull"></span></div>
+              <div class="scenario-item"><strong>符合预期基准剧本</strong><br/><span id="detailScenBase"></span></div>
+              <div class="scenario-item scenario-bear"><strong>不及预期 / 风险剧本</strong><br/><span id="detailScenBear"></span></div>
+            </div>
+          </div>
+
+          <!-- 5. Impact Targets -->
+          <div class="detail-block">
+            <h3>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              受影响板块、概念题材与代表标的
+            </h3>
+            <div class="detail-box">
+              <div style="font-size:12px;font-weight:600;color:var(--ink-muted);margin-bottom:5px;">核心影响板块</div>
+              <div class="tag-row" id="detailSectors"></div>
+              <div style="font-size:12px;font-weight:600;color:var(--ink-muted);margin-bottom:5px;">细分概念题材</div>
+              <div class="tag-row" id="detailThemes"></div>
+              <div style="font-size:12px;font-weight:600;color:var(--ink-muted);margin-bottom:4px;">市场常联动代表个股 / 币种观察参考</div>
+              <p id="detailStocks" style="font-size:13px;color:var(--ink);"></p>
+              <div class="disclaimer-inline">注：以上列举仅为市场历史常联动标的，用于复盘追踪与研究参考，不构成任何买卖建议。</div>
+            </div>
+          </div>
+
+          <!-- 6. Practical Action Plan -->
+          <div class="detail-block">
+            <h3>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              实战怎么干：观望 / 埋伏 / 入场 / 兑现建议
+            </h3>
+            <div class="dual-grid">
+              <div class="sub-box">
+                <div class="sub-box-title"><span class="badge badge-neutral">观望控仓</span></div>
+                <p id="detailActWatch"></p>
+              </div>
+              <div class="sub-box">
+                <div class="sub-box-title"><span class="badge badge-cycle">左侧埋伏</span></div>
+                <p id="detailActAmbush"></p>
+              </div>
+              <div class="sub-box">
+                <div class="sub-box-title"><span class="badge badge-tech">右侧入场</span></div>
+                <p id="detailActEntry"></p>
+              </div>
+              <div class="sub-box">
+                <div class="sub-box-title"><span class="badge badge-macro">兑现与止损</span></div>
+                <p id="detailActExit"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Thinking Prompts -->
+          <div class="detail-block">
+            <h3>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              延伸思考题
             </h3>
             <ol class="prompt-list" id="detailPrompts"></ol>
           </div>
 
+          <!-- 8. Dual Notes: Shared Friend Wall + Private Notes -->
           <div class="detail-block">
             <h3>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-              我的思考与复盘笔记
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              思考笔记与好友共享讨论
             </h3>
-            <textarea id="detailNoteInput" class="note-area" placeholder="记录你对这个事件的判断、关联个股/币种、底部量价观察、或事后复盘教训...（输入自动保存到本设备）"></textarea>
-            <div class="note-footer">
-              <span id="noteSaveStatus">尚未填写笔记</span>
-              <button class="btn btn-sm" id="addToLabFromEvent">以此催化新建潜伏标的</button>
+
+            <div class="subtabs" role="tablist">
+              <button class="subtab active" id="tabSharedNotes" role="tab" aria-selected="true">
+                好友共享思考墙 <span class="tab-count" id="sharedNotesCount">0</span>
+              </button>
+              <button class="subtab" id="tabPrivateNotes" role="tab" aria-selected="false">
+                我的私密笔记（仅本机）
+              </button>
+            </div>
+
+            <!-- Shared Notes Pane -->
+            <div id="paneSharedNotes">
+              <div class="shared-notes-list" id="sharedNotesList"></div>
+
+              <div class="detail-box" style="display:flex;flex-direction:column;gap:8px;">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="snAuthor">你的昵称（朋友可见）</label>
+                    <input id="snAuthor" placeholder="例如：老丁 / 小王" />
+                  </div>
+                  <div class="field">
+                    <label for="snStance">当前态度 / 动作</label>
+                    <select id="snStance">
+                      <option value="观察思考">观察思考</option>
+                      <option value="准备埋伏">准备埋伏</option>
+                      <option value="右侧看多">右侧看多</option>
+                      <option value="观望防守">观望防守</option>
+                      <option value="偏空警惕">偏空警惕</option>
+                      <option value="事后复盘">事后复盘</option>
+                    </select>
+                  </div>
+                </div>
+                <textarea id="snContent" class="note-area" placeholder="写下你对这个事件的独立判断、看好的板块/个股或仓位思考，发给朋友一起看..."></textarea>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;">
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                    <button class="btn btn-primary btn-sm" id="publishSharedBtn">发布到全站共享墙</button>
+                    <button class="btn btn-sm" id="copyNoteShareUrlBtn">生成带笔记微信链接</button>
+                  </div>
+                  <span style="font-size:11.5px;color:var(--ink-muted);" id="sharedModeHint">提交后约 30 秒自动全员同步</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Private Notes Pane -->
+            <div id="panePrivateNotes" style="display:none;">
+              <textarea id="detailNoteInput" class="note-area" placeholder="这里只保存在你当前手机/电脑浏览器本地，别人看不到。适合写实盘买卖价、止损反思..."></textarea>
+              <div class="note-footer">
+                <span id="noteSaveStatus">尚未填写私密笔记</span>
+                <button class="btn btn-sm" id="addToLabFromEvent">以此事件加入潜伏观察池</button>
+              </div>
             </div>
           </div>
         </div>
@@ -1199,7 +1314,7 @@
   <!-- VIEW 2: MONTHLY CYCLES & MACRO CLOCK -->
   <section id="view-cycles" class="view-section">
     <h2 class="section-heading">每月固定高频“暗雷”与宏观数据时钟</h2>
-    <p class="section-desc">不管做 A 股还是加密，每个月都有固定刷新的流动性与数据节点。下单前先扫一眼，避开无谓插针与暴雷。</p>
+    <p class="section-desc">不管做 A 股、美股还是加密，每个月都有固定刷新的流动性与数据节点。开仓前先扫一眼，避开无谓插针与业绩雷。</p>
 
     <div class="table-wrap" style="margin-bottom:24px;">
       <table>
@@ -1208,7 +1323,7 @@
             <th>市场</th>
             <th>每月固定时间</th>
             <th>核心数据 / 节点</th>
-            <th>对 A 股与加密货币的真实影响</th>
+            <th>对 A 股、美股与加密货币的真实影响</th>
           </tr>
         </thead>
         <tbody>
@@ -1228,13 +1343,13 @@
             <td><span class="badge badge-policy">中国宏观</span></td>
             <td class="mono">每月 15 日前后</td>
             <td><strong>三驾马车（工业增加值 / 社零 / 固投）</strong></td>
-            <td>消费与制造业硬验证；用于评估政策托底是否真正传导到实体。</td>
+            <td>消费与制造业硬验证；评估宏观政策托底是否真正传导到实体企业。</td>
           </tr>
           <tr>
             <td><span class="badge badge-policy">中国央行</span></td>
             <td class="mono">每月 20 日 09:15</td>
             <td><strong>1年期 / 5年期 LPR 报价</strong></td>
-            <td>直接反映国内降息节奏；5年期 LPR 变动对地产链与高股息风格影响大。</td>
+            <td>直接反映国内降息节奏；5年期 LPR 变动对地产链与高股息风格影响显著。</td>
           </tr>
           <tr>
             <td><span class="badge badge-macro">美国宏观</span></td>
@@ -1246,7 +1361,7 @@
             <td><span class="badge badge-macro">美国宏观</span></td>
             <td class="mono">每月 10 – 15 日前后</td>
             <td><strong>美国 CPI / 核心 CPI / PPI</strong></td>
-            <td>通胀反复会直接改变美联储利率路径，CPI 超预期常引发加密与成长股急挫。</td>
+            <td>通胀黏性直接决定美联储利率路径，超预期反弹常引发成长股与加密急挫。</td>
           </tr>
           <tr>
             <td><span class="badge badge-macro">美国宏观</span></td>
@@ -1278,27 +1393,27 @@
         <span>2028.04 第5次减半</span>
       </div>
       <p style="margin:10px 0 0;font-size:13px;color:var(--ink-secondary);">
-        <strong>周期思考提示：</strong>减半周期中后段叠加密集宏观议息变量，做加密“玩法 B 埋伏”必须重点防范山寨币流动性枯竭风险——优先盯紧 <strong>BTC / ETH / SOL 核心生态升级、情绪恐慌冰点与宏观利率拐点</strong>。
+        <strong>周期参考：</strong>减半周期中后段叠加密集宏观议息变量，布局加密货币必须防范山寨币流动性枯竭风险——优先盯紧 <strong>BTC / ETH / SOL 核心生态升级、恐慌冰点与美联储利率拐点</strong>。
       </p>
     </div>
 
-    <h2 class="section-heading">A股 1–12 月日历效应与季节性埋伏图谱</h2>
-    <p class="section-desc">A 股有极强的年度资金行为规律，结合当年政策主线一起看，能大幅提升左侧埋伏的胜率。</p>
+    <h2 class="section-heading">A股 1–12 月日历效应与季节性作战图谱</h2>
+    <p class="section-desc">A 股有极强的年度资金行为规律，把季节节奏、宏观水位与当月大事件叠在一起看，胜率会高很多。</p>
     <div class="grid-3" id="monthlyMatrix"></div>
   </section>
 
-  <!-- VIEW 3: PLAY-B LAB & POSITION CALCULATOR -->
+  <!-- VIEW 3: WATCHLIST & POSITION CALCULATOR -->
   <section id="view-lab" class="view-section">
     <div class="grid-2">
       <div class="panel">
-        <h2 class="section-heading">新建玩法 B 潜伏标的</h2>
-        <p class="section-desc">把你在日历里看中的催化，落到具体标的、双止损和 5 条铁律自查上。</p>
+        <h2 class="section-heading">新建事件潜伏 / 跟踪标的</h2>
+        <p class="section-desc">把你看中的事件催化，落到具体标的、双止损和 5 项进场自查清单上（数据保存在本机）。</p>
 
         <form id="watchForm" style="display:flex;flex-direction:column;gap:10px;">
           <div class="form-grid">
             <div class="field">
               <label for="wfSymbol">标的 / 币种名称</label>
-              <input id="wfSymbol" required placeholder="例如：某低位AI硬件股 / ETH" />
+              <input id="wfSymbol" required placeholder="例如：歌尔股份 / 恒玄科技 / ETH" />
             </div>
             <div class="field">
               <label for="wfEvent">锚定催化事件与日期</label>
@@ -1307,8 +1422,8 @@
           </div>
 
           <div class="field">
-            <label for="wfLogic">叠加逻辑（明线基本面/产业 + 暗线情绪/玄学）</label>
-            <input id="wfLogic" required placeholder="例如：明线AI端侧新品预期 + 暗线跨年低位辨识度" />
+            <label for="wfLogic">核心逻辑（产业明线 + 情绪/预期差暗线）</label>
+            <input id="wfLogic" required placeholder="例如：明线CES端侧AI新品催化 + 暗线底部筹码干净、业绩无雷" />
           </div>
 
           <div class="form-grid">
@@ -1324,11 +1439,11 @@
 
           <div class="form-grid">
             <div class="field">
-              <label for="wfStage">当前所处阶段</label>
+              <label for="wfStage">当前阶段</label>
               <select id="wfStage">
-                <option value="观察池">观察池（等量价试盘）</option>
-                <option value="底仓潜伏">底仓潜伏（左侧试错中）</option>
-                <option value="放量主升">放量主升（准备分批兑现）</option>
+                <option value="观望跟踪">观望跟踪（等量价试盘）</option>
+                <option value="左侧埋伏">左侧埋伏（底仓试错中）</option>
+                <option value="右侧主升">右侧主升（准备分批兑现）</option>
                 <option value="已兑现复盘">已兑现 / 已止损复盘</option>
               </select>
             </div>
@@ -1339,7 +1454,7 @@
           </div>
 
           <div>
-            <div style="font-size:12px;font-weight:600;color:var(--ink-secondary);">玩法 B 进场 5 项铁律自查（至少满足 4 项再开仓）</div>
+            <div style="font-size:12px;font-weight:600;color:var(--ink-secondary);">进场 5 项风控自查（建议满足至少 4 项再动手）</div>
             <div class="checklist-grid">
               <label class="check-item"><input type="checkbox" name="wfCheck" value="位置够低" />大周期位置够低</label>
               <label class="check-item"><input type="checkbox" name="wfCheck" value="提前量足" />提前量够（未刷屏）</label>
@@ -1350,15 +1465,15 @@
           </div>
 
           <div style="display:flex;gap:8px;margin-top:4px;">
-            <button type="submit" class="btn btn-primary">加入我的潜伏池</button>
+            <button type="submit" class="btn btn-primary">加入观察池</button>
             <button type="reset" class="btn">清空表单</button>
           </div>
         </form>
       </div>
 
       <div class="panel">
-        <h2 class="section-heading">以损定仓计算器（A股 / 加密通用）</h2>
-        <p class="section-desc">先决定这笔潜伏错了最多亏多少钱，再反推该买多少仓位，永远杜绝单票重仓深套。</p>
+        <h2 class="section-heading">以损定仓计算器（A股 / 美股 / 加密通用）</h2>
+        <p class="section-desc">先决定这笔单子错了最多亏多少钱，再反推该买多少仓位，杜绝单票重仓深套。</p>
 
         <div class="form-grid" id="calcForm">
           <div class="field">
@@ -1422,55 +1537,93 @@
     </div>
   </section>
 
-  <!-- VIEW 4: MOBILE PWA & BACKUP -->
+  <!-- VIEW 4: FRIEND COLLAB, MOBILE PWA & BACKUP -->
   <section id="view-backup" class="view-section">
     <div class="grid-2">
       <div class="panel">
-        <h2 class="section-heading">手机端安装成独立 App（PWA 离线可用）</h2>
-        <p class="section-desc">网站已启用 GitHub Actions 定时自动更新 + Service Worker 离线缓存。</p>
-        <ul class="kv-list" style="gap:10px;font-size:13.5px;">
-          <li><strong>iPhone（Safari）：</strong>打开在线网址 → 点击底部「分享」图标 → 选择<strong>「添加到主屏幕」</strong>，即可全屏运行，像原生 App 一样随时秒开。</li>
-          <li><strong>安卓手机（Chrome / Edge）：</strong>打开在线网址 → 点击右上角菜单 → 选择<strong>「添加到主屏幕 / 安装应用」</strong>。</li>
-          <li><strong>自动更新机制：</strong>GitHub Actions 每 6 小时自动抓取一次最新 A 股/美股/加密行情、情绪指数与美联储动态，并在每天北京时间 00:15 自动归档过期事件、重新发布网页。</li>
-          <li><strong>隐私保护：</strong>你写的每条事件笔记、收藏标星与潜伏池只保存在你当前设备的浏览器本地，绝不上传至公开 GitHub 仓库。</li>
+        <h2 class="section-heading">和朋友共享思考的 3 种方式</h2>
+        <p class="section-desc">不用买服务器，直接把这个网址发给朋友，你们可以按需选最顺手的方式互相看笔记。</p>
+        <ul class="kv-list" style="gap:10px;font-size:13px;">
+          <li><strong>方式一（零注册 · 微信带笔记直发）：</strong>在任意事件的「好友共享思考墙」写完观点后，点<strong>「生成带笔记微信链接」</strong>发给朋友。朋友点开直接弹出你的完整观点，点一下即可收进他的共享墙，再写完发回给你。</li>
+          <li><strong>方式二（全站公开共享墙 · GitHub 秒级自动同步）：</strong>点<strong>「发布到全站共享墙」</strong>，提交带 <code>shared-note</code> 标签的议题后，GitHub Actions 会在 30 秒内自动同步到全站，所有朋友打开网址都能直接看到。</li>
+          <li><strong>方式三（进阶推荐 · 朋友免注册 1 秒实时互发）：</strong>在右侧填入一个免费 Supabase 项目的 URL 和 Anon Key，点「复制好友免配置邀请链接」发微信。朋友点开一次后，<strong>无需任何账号</strong>，填个昵称就能在网页里实时互发笔记、彼此秒见！</li>
+          <li><strong>手机装成桌面 App：</strong>Safari 点底部「分享 → 添加到主屏幕」；安卓 Chrome/Edge 点菜单「安装应用 / 添加到主屏幕」，断网也能看上次数据。</li>
         </ul>
       </div>
 
       <div class="panel">
-        <h2 class="section-heading">数据导出与跨设备同步（电脑 ⇄ 手机）</h2>
-        <p class="section-desc">换设备或清理浏览器缓存前，用下方按钮一键导出备份，发到另一台设备导入即可恢复全部笔记与潜伏池。</p>
+        <h2 class="section-heading">可选：开启「免登录好友实时同步频道」（Supabase 免费版）</h2>
+        <p class="section-desc">想让不懂 GitHub 的朋友也能直接在页面里秒发笔记？去 supabase.com 免费建个项目，把下面两项填进来即可。</p>
 
-        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;">
-          <button class="btn btn-primary" id="exportMdBtn">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            导出完整 Markdown 文档（含笔记与潜伏池）
-          </button>
-          <button class="btn" id="exportJsonBtn">导出个人数据备份 (.json)</button>
-          <label class="btn" style="cursor:pointer;">
-            导入备份恢复 (.json)
-            <input type="file" id="importJsonInput" accept="application/json,.json" class="sr-only" />
-          </label>
-          <button class="btn" onclick="window.print()">打印 / 另存为 PDF</button>
+        <div class="form-grid" style="margin-bottom:10px;">
+          <div class="field">
+            <label for="sbUrl">Supabase Project URL</label>
+            <input id="sbUrl" placeholder="https://xxxxx.supabase.co" />
+          </div>
+          <div class="field">
+            <label for="sbKey">Supabase Anon Public Key</label>
+            <input id="sbKey" placeholder="eyJhbGciOiJIUzI1NiIs..." />
+          </div>
         </div>
 
-        <div class="detail-box" style="margin-top:16px;font-size:12.5px;color:var(--ink-secondary);">
-          <strong>当前本地存储统计：</strong>
-          <span id="storageStats" class="mono">读取中...</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+          <button class="btn btn-primary btn-sm" id="saveSbConfigBtn">保存并测试连接</button>
+          <button class="btn btn-sm" id="copyFriendInviteBtn">复制好友免配置邀请链接</button>
+          <button class="btn btn-sm btn-danger" id="clearSbConfigBtn">断开云频道</button>
         </div>
+        <div id="sbStatusText" style="font-size:12px;color:var(--ink-muted);">当前状态：使用 GitHub 共享墙 + 微信带笔记直发（未配置 Supabase 实时频道）</div>
+
+        <details style="margin-top:10px;font-size:12.5px;">
+          <summary style="cursor:pointer;font-weight:600;color:var(--ink);">展开查看 Supabase 一键建表 SQL（30 秒完成）</summary>
+          <pre class="code-box">create table if not exists shared_notes (
+  id bigint generated always as identity primary key,
+  event_id text not null,
+  author text not null,
+  stance text default '观察思考',
+  content text not null,
+  created_at timestamptz default now()
+);
+alter table shared_notes enable row level security;
+create policy "public_read" on shared_notes for select using (true);
+create policy "public_insert" on shared_notes for insert with check (char_length(content) <= 2000);</pre>
+        </details>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:16px;">
+      <h2 class="section-heading">完整研判文档导出 &amp; 个人数据备份</h2>
+      <p class="section-desc">一键把全部 65 条深度研判、你的私密笔记、好友共享笔记与观察池合并导出为 Markdown 文档，或做跨设备 JSON 同步。</p>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
+        <button class="btn btn-primary" id="exportMdBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          导出完整 Markdown 研判档案（含全部笔记）
+        </button>
+        <button class="btn" id="exportJsonBtn">导出个人数据备份 (.json)</button>
+        <label class="btn" style="cursor:pointer;">
+          导入备份恢复 (.json)
+          <input type="file" id="importJsonInput" accept="application/json,.json" class="sr-only" />
+        </label>
+        <button class="btn" onclick="window.print()">打印 / 另存为 PDF</button>
+      </div>
+
+      <div class="detail-box" style="margin-top:14px;font-size:12.5px;color:var(--ink-secondary);">
+        <strong>当前本机数据统计：</strong>
+        <span id="storageStats" class="mono">读取中...</span>
       </div>
     </div>
   </section>
 </main>
 
 <div id="updateBanner" class="update-banner" role="alert">
-  <span>检测到新版本或最新日历数据</span>
+  <span>检测到新版本或最新市场数据</span>
   <button class="btn btn-primary btn-sm" id="applySwUpdate">立即刷新</button>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <script>
 (() => {
-  // Always use real system date
+  const REPO_SLUG = 'dinggzh-gitch/market-calendar';
   const NOW = new Date();
   const TODAY = new Date(NOW.getFullYear(), NOW.getMonth(), NOW.getDate());
   const fmtISO = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -1491,11 +1644,14 @@
     done:      '已发生'
   };
 
-  // Preserve exact localStorage keys for seamless upgrade
+  // Preserve original localStorage keys + add shared/collab keys
   const LS_NOTES = 'pb_workbench_notes_v1';
   const LS_STARS = 'pb_workbench_stars_v1';
   const LS_WATCH = 'pb_workbench_watch_v1';
   const LS_THEME = 'pb_workbench_theme_v1';
+  const LS_LOCAL_SHARED = 'mc_local_shared_notes_v1';
+  const LS_NICKNAME = 'mc_author_nickname_v1';
+  const LS_SUPABASE = 'mc_supabase_cfg_v1';
 
   const loadJSON = (k, fallback) => {
     try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; }
@@ -1508,32 +1664,37 @@
   let EVENTS = [];
   let MONTHLY_MATRIX = [];
   let LIVE_PULSE = null;
+  let REMOTE_SHARED_NOTES = [];
+  let CLOUD_SHARED_NOTES = [];
   let DATA_UPDATED_AT = '';
 
   let notesMap = loadJSON(LS_NOTES, {});
   let starsMap = loadJSON(LS_STARS, {});
+  let localSharedNotes = loadJSON(LS_LOCAL_SHARED, []);
+  let supabaseCfg = loadJSON(LS_SUPABASE, null);
+
   const DEMO_WATCHLIST = [
     {
       id: 'demo-1',
-      symbol: '示例：某低位 AI 智能家居 / 端侧硬件标的',
-      event: 'CES 2027（2027-01-06）+ 丁未羊年跨年预期',
-      logic: '明线：CES 60周年 AI 端侧/智能家电新品映射；暗线：叠加低位跨年生肖辨识度共振',
-      spaceStop: '跌破 4 个月底部箱体下沿（约 -7%）',
+      symbol: '示例：端侧AI/声学光学核心标的（如恒玄科技/立讯精密）',
+      event: 'CES 2027 国际消费电子展（2027-01-06）',
+      logic: '明线：CES 60周年AI眼镜/端侧硬件新品首发；暗线：12月下旬机构调仓结束后低位放量抢跑',
+      spaceStop: '跌破底部横盘箱体下沿（约 -7%）',
       timeStop: '2027-01-05',
-      stage: '观察池',
-      exitPlan: '拉升 20%+ 或 1/5 CES 媒体日放巨量分批止盈 70%，留底仓博共振',
+      stage: '观望跟踪',
+      exitPlan: '1/4–1/6 媒体日冲高放巨量分批止盈 70%，留底仓博爆款延续',
       checks: ['位置够低', '提前量足', '排雷完成', '双止损明'],
       createdAt: TODAY_ISO
     },
     {
       id: 'demo-2',
-      symbol: '示例：ETH / 以太坊 L2 核心龙头',
+      symbol: '示例：ETH / 以太坊 L2 龙头（ARB / OP / LDO）',
       event: '以太坊 Glamsterdam 升级（2027年1月底–2月初）',
-      logic: '明线：EIP-7732/7928 L1 扩容硬分叉催化；暗线：12/10 FOMC 落地后宏观预期修复',
+      logic: '明线：EIP-7732/7928 L1扩容硬分叉；暗线：当前极度恐慌冰点+12/10议息落地后宏观修复赔率',
       spaceStop: '跌破周线前低结构支撑（以损定仓 ≤ 总资金 1.5%）',
       timeStop: '2027-01-25',
-      stage: '观察池',
-      exitPlan: '敲定主网激活日期冲高分批兑现，主网上线前清仓不赌利好落地',
+      stage: '观望跟踪',
+      exitPlan: '官方敲定主网精确区块号冲高加速时分批兑现，不赌上线当天',
       checks: ['提前量足', '双止损明'],
       createdAt: TODAY_ISO
     }
@@ -1548,33 +1709,40 @@
     market: 'all',
     onlyStarred: false,
     search: '',
-    selectedId: null
+    selectedId: null,
+    noteTab: 'shared'
   };
 
   const esc = s => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+  // UTF-8 safe Base64 for WeChat share links
+  const toB64 = obj => {
+    const bytes = new TextEncoder().encode(JSON.stringify(obj));
+    let bin = '';
+    bytes.forEach(b => bin += String.fromCharCode(b));
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  };
+  const fromB64 = str => {
+    const pad = str.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((str.length + 3) % 4);
+    const bin = atob(pad);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return JSON.parse(new TextDecoder().decode(bytes));
+  };
+
   const daysFromToday = iso => {
     const [y, m, d] = iso.split('-').map(Number);
-    const target = new Date(y, m - 1, d);
-    return Math.round((target - TODAY) / 86400000);
+    return Math.round((new Date(y, m - 1, d) - TODAY) / 86400000);
   };
 
-  const isEventPast = ev => {
-    if (ev.status === 'done') return true;
-    const endIso = ev.endDate || ev.date;
-    return endIso < TODAY_ISO;
-  };
-
-  const getEffectivePeriod = ev => {
-    if (isEventPast(ev)) return `${ev.date.slice(0, 4)}-past`;
-    return ev.period;
-  };
+  const isEventPast = ev => ev.status === 'done' || (ev.endDate || ev.date) < TODAY_ISO;
+  const getEffectivePeriod = ev => isEventPast(ev) ? `${ev.date.slice(0, 4)}-past` : ev.period;
 
   const getPeriodLabel = p => {
     const custom = {
       '2026-dec': '2026年 12 月 · 眼下超级冲刺窗',
-      '2027-q1':  '2027 Q1（1–3 月）· 全年黄金埋伏季',
-      '2027-q2':  '2027 Q2（4–6 月）· 业绩决断与科技/加密大展',
+      '2027-q1':  '2027 Q1（1–3 月）· 全年黄金催化季',
+      '2027-q2':  '2027 Q2（4–6 月）· 业绩决断与科技/医药/加密大展',
       '2027-q3':  '2027 Q3（7–9 月）· 中报与暑期/秋季催化',
       '2027-q4':  '2027 Q4（10–12 月）· 二十一大与跨年新周期'
     };
@@ -1589,7 +1757,7 @@
   const getPeriodChipLabel = p => {
     const custom = {
       '2026-dec': '2026.12 冲刺',
-      '2027-q1':  '2027 Q1 黄金埋伏季',
+      '2027-q1':  '2027 Q1 黄金季',
       '2027-q2':  '2027 Q2',
       '2027-q3':  '2027 Q3',
       '2027-q4':  '2027 Q4 二十一大'
@@ -1601,62 +1769,62 @@
   };
 
   const getPeriodSortKey = p => {
-    if (p.endsWith('-past')) {
-      const y = parseInt(p.slice(0, 4), 10) || 2000;
-      return 9000000 - y; // Past groups always appear AFTER upcoming groups, newest past year first
-    }
+    if (p.endsWith('-past')) return 9000000 - (parseInt(p.slice(0, 4), 10) || 2000);
     const y = parseInt(p.slice(0, 4), 10) || 2099;
     const sub = p.endsWith('-dec') ? 12 : (p.includes('-q') ? parseInt(p.slice(-1), 10) * 3 : 0);
     return y * 100 + sub;
   };
 
   const getCountdownInfo = ev => {
-    if (isEventPast(ev)) {
-      return { text: '已发生', cls: 'past', phase: '历史复盘样本' };
-    }
+    if (isEventPast(ev)) return { text: '已发生', cls: 'past', phase: '历史复盘' };
     const startDiff = daysFromToday(ev.date);
     const endDiff = ev.endDate ? daysFromToday(ev.endDate) : startDiff;
-    if (startDiff <= 0 && endDiff >= 0) {
-      return { text: '进行中', cls: 'live', phase: ev.category === 'macro' ? '高危进行中' : '兑现进行中' };
-    }
-    if (startDiff <= 10) {
-      return { text: `${startDiff} 天后`, cls: 'urgent', phase: ev.category === 'macro' ? '高危控仓期' : '临近兑现期' };
-    }
-    if (startDiff <= 50) {
-      return { text: `${startDiff} 天后`, cls: 'optimal', phase: ev.category === 'macro' ? '中期宏观预警' : '最佳埋伏窗' };
-    }
-    return { text: `${startDiff} 天后`, cls: '', phase: '远期观察' };
+    if (startDiff <= 0 && endDiff >= 0) return { text: '进行中', cls: 'live', phase: ev.category === 'macro' ? '高危进行中' : '兑现进行中' };
+    if (startDiff <= 10) return { text: `${startDiff} 天后`, cls: 'urgent', phase: ev.category === 'macro' ? '高危控仓' : '临近兑现' };
+    if (startDiff <= 50) return { text: `${startDiff} 天后`, cls: 'optimal', phase: ev.category === 'macro' ? '中期预警' : '适合埋伏' };
+    return { text: `${startDiff} 天后`, cls: '', phase: '远期跟踪' };
   };
 
-  const fmtUpdatedShort = iso => {
-    if (!iso) return `今日 ${TODAY_ISO}`;
-    return iso.replace('T', ' ').slice(0, 16);
-  };
+  const fmtUpdatedShort = iso => iso ? iso.replace('T', ' ').slice(0, 16) : `今日 ${TODAY_ISO}`;
 
   const showToast = msg => {
     const el = document.getElementById('toast');
     el.textContent = msg;
     el.classList.add('show');
     clearTimeout(el._t);
-    el._t = setTimeout(() => el.classList.remove('show'), 2300);
+    el._t = setTimeout(() => el.classList.remove('show'), 2500);
   };
 
-  // Theme Init
+  // Theme
   const applyTheme = t => {
     document.documentElement.setAttribute('data-theme', t);
     saveJSON(LS_THEME, t);
-    const icon = document.getElementById('themeIcon');
-    icon.innerHTML = t === 'dark'
+    document.getElementById('themeIcon').innerHTML = t === 'dark'
       ? '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>'
       : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
   };
-  const savedTheme = loadJSON(LS_THEME, null) || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  applyTheme(savedTheme);
+  applyTheme(loadJSON(LS_THEME, null) || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
   document.getElementById('themeToggle').addEventListener('click', () => {
     applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
   });
 
-  // Render Halving Clock dynamically based on real date
+  // Shared Notes Aggregation for an Event
+  const getAllSharedNotesForEvent = eventId => {
+    const combined = [
+      ...CLOUD_SHARED_NOTES.filter(n => n.eventId === eventId),
+      ...REMOTE_SHARED_NOTES.filter(n => n.eventId === eventId),
+      ...localSharedNotes.filter(n => n.eventId === eventId)
+    ];
+    const seen = new Set();
+    return combined.filter(n => {
+      const sig = `${n.author}|${n.content}`;
+      if (seen.has(sig)) return false;
+      seen.add(sig);
+      return true;
+    }).sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+  };
+
+  // Render Halving Clock
   const renderHalvingClock = () => {
     const start = new Date('2024-04-20T00:00:00Z');
     const end = new Date('2028-04-20T00:00:00Z');
@@ -1666,15 +1834,12 @@
     document.getElementById('halvingProgressText').textContent = `当前 ${TODAY_ISO.slice(0, 7)}（已过约 ${monthsPassed} 个月 / ${pct.toFixed(0)}%）`;
   };
 
-  // Render Live Market Pulse Strip
+  // Render Live Market Pulse + Dual Feed Drawers
   const renderLivePulse = () => {
     const bar = document.getElementById('pulseBar');
-    if (!LIVE_PULSE) {
-      bar.style.display = 'none';
-      return;
-    }
+    if (!LIVE_PULSE) { bar.style.display = 'none'; return; }
     bar.style.display = '';
-    document.getElementById('pulseUpdatedAt').textContent = `行情更新 ${fmtUpdatedShort(LIVE_PULSE.updatedAt)}`;
+    document.getElementById('pulseUpdatedAt').textContent = `更新 ${fmtUpdatedShort(LIVE_PULSE.updatedAt)}`;
 
     const sentBadge = document.getElementById('sentimentBadge');
     if (LIVE_PULSE.sentiment) {
@@ -1707,50 +1872,176 @@
       `;
     }).join('');
 
-    const drawer = document.getElementById('headlinesDrawer');
+    const flash = LIVE_PULSE.cnFlash || [];
+    document.getElementById('flashDrawer').innerHTML = flash.length
+      ? flash.map(f => `
+          <div class="feed-row">
+            <span class="badge badge-neutral mono">${esc(f.time || '--')}</span>
+            <span class="badge ${f.important ? 'badge-macro' : 'badge-policy'}">${esc(f.source || '快讯')}</span>
+            <span>${esc(f.text)}</span>
+          </div>
+        `).join('')
+      : '<div style="font-size:12px;color:var(--ink-muted);">暂无最新快讯</div>';
+
     const heads = LIVE_PULSE.headlines || [];
-    if (heads.length) {
-      drawer.innerHTML = heads.map(h => `
-        <div class="headline-row">
-          <span class="badge badge-neutral mono">${esc(h.date || '--')}</span>
-          <span class="badge badge-macro">${esc(h.source)}</span>
-          <a href="${esc(h.link)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a>
-        </div>
-      `).join('');
-    } else {
-      drawer.innerHTML = '<div style="font-size:12px;color:var(--ink-muted);">暂无最新官方动态</div>';
-    }
+    document.getElementById('headlinesDrawer').innerHTML = heads.length
+      ? heads.map(h => `
+          <div class="feed-row">
+            <span class="badge badge-neutral mono">${esc(h.date || '--')}</span>
+            <span class="badge badge-macro">${esc(h.source)}</span>
+            <a href="${esc(h.link)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a>
+          </div>
+        `).join('')
+      : '<div style="font-size:12px;color:var(--ink-muted);">暂无最新官方动态</div>';
   };
 
-  document.getElementById('toggleHeadlinesBtn').addEventListener('click', e => {
-    const drawer = document.getElementById('headlinesDrawer');
-    const open = drawer.classList.toggle('open');
+  document.getElementById('toggleFlashBtn').addEventListener('click', e => {
+    const f = document.getElementById('flashDrawer');
+    const h = document.getElementById('headlinesDrawer');
+    h.classList.remove('open');
+    document.getElementById('toggleHeadlinesBtn').setAttribute('aria-expanded', 'false');
+    const open = f.classList.toggle('open');
     e.currentTarget.setAttribute('aria-expanded', String(open));
   });
 
-  // Render Dynamic Period Chips
+  document.getElementById('toggleHeadlinesBtn').addEventListener('click', e => {
+    const h = document.getElementById('headlinesDrawer');
+    const f = document.getElementById('flashDrawer');
+    f.classList.remove('open');
+    document.getElementById('toggleFlashBtn').setAttribute('aria-expanded', 'false');
+    const open = h.classList.toggle('open');
+    e.currentTarget.setAttribute('aria-expanded', String(open));
+  });
+
+  // Optional live browser-side crypto refresh (real-time to the exact second!)
+  const refreshBrowserCryptoLive = async () => {
+    if (!LIVE_PULSE) return;
+    try {
+      const [okxR, fngR] = await Promise.allSettled([
+        Promise.all(['BTC-USDT', 'ETH-USDT', 'SOL-USDT'].map(inst =>
+          fetch(`https://www.okx.com/api/v5/market/ticker?instId=${inst}`, { signal: AbortSignal.timeout(4500) }).then(r => r.json())
+        )),
+        fetch('https://api.alternative.me/fng/?limit=1', { signal: AbortSignal.timeout(4500) }).then(r => r.json())
+      ]);
+      let updated = false;
+      if (okxR.status === 'fulfilled') {
+        const keys = ['btc', 'eth', 'sol'];
+        const names = ['BTC', 'ETH', 'SOL'];
+        okxR.value.forEach((resp, i) => {
+          const d = resp?.data?.[0];
+          if (!d) return;
+          const last = parseFloat(d.last);
+          const open = parseFloat(d.open24h);
+          if (Number.isFinite(last)) {
+            LIVE_PULSE.crypto = LIVE_PULSE.crypto || {};
+            LIVE_PULSE.crypto[keys[i]] = {
+              name: names[i],
+              price: i === 0 ? Math.round(last) : Number(last.toFixed(2)),
+              changePct: open ? Number((((last - open) / open) * 100).toFixed(2)) : 0,
+              source: 'Live'
+            };
+            updated = true;
+          }
+        });
+      }
+      if (fngR.status === 'fulfilled' && fngR.value?.data?.[0]) {
+        const item = fngR.value.data[0];
+        const map = { 'Extreme Fear': '极度恐慌', 'Fear': '恐慌', 'Neutral': '中性', 'Greed': '贪婪', 'Extreme Greed': '极度贪婪' };
+        LIVE_PULSE.sentiment = { value: Number(item.value), label: map[item.value_classification] || item.value_classification };
+        updated = true;
+      }
+      if (updated) {
+        const hm = `${String(new Date().getHours()).padStart(2,'0')}:${String(new Date().getMinutes()).padStart(2,'0')}`;
+        document.getElementById('pulseUpdatedAt').textContent = `实时 ${hm}`;
+        renderLivePulse();
+      }
+    } catch {}
+  };
+
+  // Supabase Realtime Cloud Notes Loader & Publisher
+  const fetchCloudNotes = async () => {
+    if (!supabaseCfg?.url || !supabaseCfg?.key) {
+      CLOUD_SHARED_NOTES = [];
+      updateCollabUI();
+      return;
+    }
+    try {
+      const base = supabaseCfg.url.replace(/\/+$/, '');
+      const res = await fetch(`${base}/rest/v1/shared_notes?select=*&order=created_at.desc&limit=200`, {
+        headers: {
+          apikey: supabaseCfg.key,
+          Authorization: `Bearer ${supabaseCfg.key}`
+        },
+        signal: AbortSignal.timeout(7000)
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const rows = await res.json();
+      CLOUD_SHARED_NOTES = rows.map(r => ({
+        id: `sb-${r.id}`,
+        eventId: r.event_id,
+        author: r.author || '朋友',
+        stance: r.stance || '观察思考',
+        content: r.content || '',
+        createdAt: r.created_at || '',
+        source: '云端实时'
+      }));
+      updateCollabUI(true);
+    } catch {
+      updateCollabUI(false);
+    }
+  };
+
+  const publishCloudNote = async (eventId, author, stance, content) => {
+    const base = supabaseCfg.url.replace(/\/+$/, '');
+    const res = await fetch(`${base}/rest/v1/shared_notes`, {
+      method: 'POST',
+      headers: {
+        apikey: supabaseCfg.key,
+        Authorization: `Bearer ${supabaseCfg.key}`,
+        'Content-Type': 'application/json',
+        Prefer: 'return=representation'
+      },
+      body: JSON.stringify({ event_id: eventId, author, stance, content })
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    await fetchCloudNotes();
+  };
+
+  const updateCollabUI = (ok = null) => {
+    const hasSb = !!(supabaseCfg?.url && supabaseCfg?.key);
+    const meta = document.getElementById('collabStatusMeta');
+    const hint = document.getElementById('sharedModeHint');
+    const status = document.getElementById('sbStatusText');
+    const pubBtn = document.getElementById('publishSharedBtn');
+    if (hasSb) {
+      meta.textContent = '已连接好友实时云频道 · 免登录秒同步';
+      hint.textContent = '实时云频道已开启：点击发布 1 秒同步给所有朋友';
+      pubBtn.textContent = '实时发布给所有朋友';
+      status.textContent = ok === false
+        ? '云频道连接异常，请检查 URL / Key 和数据表权限'
+        : `当前状态：已连接实时云频道（${CLOUD_SHARED_NOTES.length} 条共享笔记）`;
+      document.getElementById('sbUrl').value = supabaseCfg.url;
+      document.getElementById('sbKey').value = supabaseCfg.key;
+    } else {
+      meta.textContent = '每 2 小时自动更新 · 支持好友共享思考';
+      hint.textContent = '通过 GitHub 发布后约 30 秒自动全员同步；或点右侧直接生成微信分享链接';
+      pubBtn.textContent = '发布到全站共享墙';
+      status.textContent = '当前状态：使用 GitHub 共享墙 + 微信带笔记直发（未配置 Supabase 免登录频道）';
+    }
+  };
+
+  // Period Chips, Radar, List, Detail
   const renderPeriodChips = () => {
     const periods = Array.from(new Set(EVENTS.map(getEffectivePeriod)))
       .sort((a, b) => getPeriodSortKey(a) - getPeriodSortKey(b));
-
-    const wrap = document.getElementById('periodChips');
-    wrap.innerHTML = `<span class="chip-label">时段</span>
+    document.getElementById('periodChips').innerHTML = `<span class="chip-label">时段</span>
       <button class="chip ${state.period === 'all' ? 'active' : ''}" data-period="all">全部时间</button>` +
       periods.map(p => `<button class="chip ${state.period === p ? 'active' : ''}" data-period="${p}">${esc(getPeriodChipLabel(p))}</button>`).join('');
   };
 
-  // Render Radar Strip (Next 3 active/upcoming events)
   const renderRadar = () => {
-    const upcoming = EVENTS
-      .filter(e => !isEventPast(e))
-      .sort((a, b) => a.date.localeCompare(b.date))
-      .slice(0, 3);
-
+    const upcoming = EVENTS.filter(e => !isEventPast(e)).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 3);
     const strip = document.getElementById('radarStrip');
-    if (!upcoming.length) {
-      strip.innerHTML = '';
-      return;
-    }
     strip.innerHTML = upcoming.map(ev => {
       const cd = getCountdownInfo(ev);
       const cm = CAT_META[ev.category] || CAT_META.cycle;
@@ -1765,7 +2056,6 @@
         </button>
       `;
     }).join('');
-
     strip.querySelectorAll('[data-jump]').forEach(btn => {
       btn.addEventListener('click', () => {
         state.selectedId = btn.dataset.jump;
@@ -1778,19 +2068,25 @@
   const getFilteredEvents = () => {
     const q = state.search.trim().toLowerCase();
     return EVENTS.filter(ev => {
-      const effPeriod = getEffectivePeriod(ev);
-      if (state.period !== 'all' && effPeriod !== state.period) return false;
+      const effP = getEffectivePeriod(ev);
+      if (state.period !== 'all' && effP !== state.period) return false;
       if (state.category !== 'all' && ev.category !== state.category) return false;
       if (state.tier !== 'all' && ev.tier !== state.tier) return false;
       if (state.market !== 'all' && !ev.markets.includes(state.market)) return false;
       if (state.onlyStarred) {
-        const hasNote = !!(notesMap[ev.id] && notesMap[ev.id].trim());
-        if (!starsMap[ev.id] && !hasNote) return false;
+        const hasPriv = !!(notesMap[ev.id] && notesMap[ev.id].trim());
+        const hasSh = getAllSharedNotesForEvent(ev.id).length > 0;
+        if (!starsMap[ev.id] && !hasPriv && !hasSh) return false;
       }
       if (q) {
+        const sharedTxt = getAllSharedNotesForEvent(ev.id).map(n => `${n.author} ${n.content}`).join(' ');
         const hay = [
-          ev.title, ev.summary, ev.facts, ev.mapping, ev.playbook, ev.ambush,
-          ev.dateDisplay, ev.markets.join(' '), notesMap[ev.id] || ''
+          ev.title, ev.summary, ev.objective, ev.macroView, ev.techView, ev.dateDisplay,
+          ev.markets.join(' '),
+          ev.capitalFlow?.direction, ev.capitalFlow?.aShare, ev.capitalFlow?.usStock, ev.capitalFlow?.crypto,
+          ev.impactTargets?.sectors?.join(' '), ev.impactTargets?.themes?.join(' '), ev.impactTargets?.stocks,
+          ev.actionPlan?.watch, ev.actionPlan?.ambush, ev.actionPlan?.entry, ev.actionPlan?.exit,
+          notesMap[ev.id] || '', sharedTxt
         ].join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
       }
@@ -1801,9 +2097,7 @@
       const ka = getPeriodSortKey(pa);
       const kb = getPeriodSortKey(pb);
       if (ka !== kb) return ka - kb;
-      // Within past groups, newest occurred first; within upcoming groups, earliest first
-      if (pa.endsWith('-past')) return b.date.localeCompare(a.date);
-      return a.date.localeCompare(b.date);
+      return pa.endsWith('-past') ? b.date.localeCompare(a.date) : a.date.localeCompare(b.date);
     });
   };
 
@@ -1833,7 +2127,8 @@
       }
       const cm = CAT_META[ev.category] || CAT_META.cycle;
       const cd = getCountdownInfo(ev);
-      const hasNote = !!(notesMap[ev.id] && notesMap[ev.id].trim());
+      const hasPriv = !!(notesMap[ev.id] && notesMap[ev.id].trim());
+      const shCnt = getAllSharedNotesForEvent(ev.id).length;
       const isStar = !!starsMap[ev.id];
       const isSel = ev.id === state.selectedId;
 
@@ -1849,7 +2144,8 @@
               <span class="badge ${cm.cls}">${cm.label}</span>
               <span class="badge badge-neutral">${cd.phase}</span>
               ${isStar ? '<span class="badge badge-policy">重点</span>' : ''}
-              ${hasNote ? '<span class="badge badge-note-dot">有笔记</span>' : ''}
+              ${shCnt > 0 ? `<span class="badge badge-tech">共享 ${shCnt}</span>` : ''}
+              ${hasPriv ? '<span class="badge badge-note-dot">私密笔记</span>' : ''}
             </div>
             <div class="event-title">${esc(ev.title)}</div>
             <div class="event-summary">${esc(ev.summary)}</div>
@@ -1866,6 +2162,33 @@
         renderDetail(true);
       });
     });
+  };
+
+  const renderSharedNotesForSelected = () => {
+    const ev = EVENTS.find(e => e.id === state.selectedId);
+    if (!ev) return;
+    const notes = getAllSharedNotesForEvent(ev.id);
+    document.getElementById('sharedNotesCount').textContent = notes.length;
+    const listEl = document.getElementById('sharedNotesList');
+    if (!notes.length) {
+      listEl.innerHTML = `<div class="detail-box" style="font-size:12.5px;color:var(--ink-muted);text-align:center;">还没有人针对这条事件发表共享思考。在下方写下你的第一条看法，发给朋友一起讨论吧！</div>`;
+      return;
+    }
+    const stanceCls = s => s.includes('多') || s.includes('埋伏') ? 'badge-cycle' : s.includes('空') || s.includes('警惕') ? 'badge-macro' : s.includes('防守') ? 'badge-policy' : 'badge-tech';
+    listEl.innerHTML = notes.map(n => `
+      <div class="shared-note-card">
+        <div class="shared-note-meta">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+            <strong style="color:var(--ink);">${esc(n.author)}</strong>
+            <span class="badge ${stanceCls(n.stance || '')}">${esc(n.stance || '观察思考')}</span>
+            ${n.source ? `<span class="badge badge-neutral">${esc(n.source)}</span>` : ''}
+          </div>
+          <span class="mono">${esc(fmtUpdatedShort(n.createdAt))}</span>
+        </div>
+        <div class="shared-note-body">${esc(n.content)}</div>
+        ${n.url ? `<div style="font-size:11.5px;"><a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">在 GitHub 查看讨论 / 回复 (${n.commentsCount || 0})</a></div>` : ''}
+      </div>
+    `).join('');
   };
 
   const renderDetail = (openMobile = false) => {
@@ -1887,10 +2210,27 @@
       <span class="mono">${esc(ev.dateDisplay)}</span>
       <span class="countdown-pill mono ${cd.cls}">${cd.text} · ${cd.phase}</span>
     `;
-    document.getElementById('detailFacts').textContent = ev.facts;
-    document.getElementById('detailMapping').textContent = ev.mapping;
-    document.getElementById('detailPlaybook').textContent = ev.playbook;
-    document.getElementById('detailAmbush').textContent = ev.ambush;
+
+    document.getElementById('detailObjective').textContent = ev.objective || '';
+    document.getElementById('detailFlowDir').textContent = ev.capitalFlow?.direction || '';
+    document.getElementById('detailFlowA').textContent = ev.capitalFlow?.aShare || '';
+    document.getElementById('detailFlowUS').textContent = ev.capitalFlow?.usStock || '';
+    document.getElementById('detailFlowCrypto').textContent = ev.capitalFlow?.crypto || '';
+    document.getElementById('detailMacro').textContent = ev.macroView || '';
+    document.getElementById('detailTech').textContent = ev.techView || '';
+    document.getElementById('detailScenBull').textContent = ev.scenarios?.bull || '';
+    document.getElementById('detailScenBase').textContent = ev.scenarios?.base || '';
+    document.getElementById('detailScenBear').textContent = ev.scenarios?.bear || '';
+
+    document.getElementById('detailSectors').innerHTML = (ev.impactTargets?.sectors || []).map(s => `<span class="badge badge-tech">${esc(s)}</span>`).join('');
+    document.getElementById('detailThemes').innerHTML = (ev.impactTargets?.themes || []).map(t => `<span class="badge badge-policy">${esc(t)}</span>`).join('');
+    document.getElementById('detailStocks').textContent = ev.impactTargets?.stocks || '';
+
+    document.getElementById('detailActWatch').textContent = ev.actionPlan?.watch || '';
+    document.getElementById('detailActAmbush').textContent = ev.actionPlan?.ambush || '';
+    document.getElementById('detailActEntry').textContent = ev.actionPlan?.entry || '';
+    document.getElementById('detailActExit').textContent = ev.actionPlan?.exit || '';
+
     document.getElementById('detailPrompts').innerHTML = (ev.prompts || []).map(p => `<li>${esc(p)}</li>`).join('');
 
     const starBtn = document.getElementById('detailStarBtn');
@@ -1902,17 +2242,237 @@
     const noteArea = document.getElementById('detailNoteInput');
     noteArea.value = notesMap[ev.id] || '';
     document.getElementById('noteSaveStatus').textContent = noteArea.value.trim()
-      ? `已保存在本地（${noteArea.value.trim().length} 字）`
-      : '输入思考或复盘笔记将自动保存';
+      ? `已保存在本机（${noteArea.value.trim().length} 字）`
+      : '输入私密笔记将自动保存在本机';
+
+    renderSharedNotesForSelected();
 
     const panel = document.getElementById('detailPanel');
     panel.scrollTop = 0;
-    if (openMobile && window.innerWidth <= 980) {
+    if (openMobile && window.innerWidth <= 1040) {
       panel.classList.add('mobile-open');
       document.body.style.overflow = 'hidden';
     }
   };
 
+  // Sub-tabs: Shared vs Private Notes
+  const setNoteTab = tab => {
+    state.noteTab = tab;
+    const isShared = tab === 'shared';
+    document.getElementById('tabSharedNotes').classList.toggle('active', isShared);
+    document.getElementById('tabSharedNotes').setAttribute('aria-selected', String(isShared));
+    document.getElementById('tabPrivateNotes').classList.toggle('active', !isShared);
+    document.getElementById('tabPrivateNotes').setAttribute('aria-selected', String(!isShared));
+    document.getElementById('paneSharedNotes').style.display = isShared ? '' : 'none';
+    document.getElementById('panePrivateNotes').style.display = isShared ? 'none' : '';
+  };
+  document.getElementById('tabSharedNotes').addEventListener('click', () => setNoteTab('shared'));
+  document.getElementById('tabPrivateNotes').addEventListener('click', () => setNoteTab('private'));
+
+  // Saved Nickname
+  const snAuthorInput = document.getElementById('snAuthor');
+  snAuthorInput.value = loadJSON(LS_NICKNAME, '');
+  snAuthorInput.addEventListener('input', () => saveJSON(LS_NICKNAME, snAuthorInput.value.trim()));
+
+  // Publish Shared Note (Supabase 1s realtime if configured, else GitHub Issue prefilled -> Actions auto sync!)
+  document.getElementById('publishSharedBtn').addEventListener('click', async () => {
+    const ev = EVENTS.find(e => e.id === state.selectedId);
+    if (!ev) return;
+    const author = snAuthorInput.value.trim() || '好友';
+    const stance = document.getElementById('snStance').value;
+    const content = document.getElementById('snContent').value.trim();
+    if (!content) {
+      showToast('请先写下你的思考内容再发布');
+      document.getElementById('snContent').focus();
+      return;
+    }
+    saveJSON(LS_NICKNAME, author);
+
+    if (supabaseCfg?.url && supabaseCfg?.key) {
+      const btn = document.getElementById('publishSharedBtn');
+      btn.disabled = true;
+      try {
+        await publishCloudNote(ev.id, author, stance, content);
+        document.getElementById('snContent').value = '';
+        renderSharedNotesForSelected();
+        renderList();
+        showToast('已实时发布，所有朋友刷新即可看到！');
+      } catch (err) {
+        showToast(`云频道发布失败（${err.message}），请检查配置`);
+      } finally {
+        btn.disabled = false;
+      }
+      return;
+    }
+
+    // Save locally immediately so author sees it right away, and open prefilled GitHub Issue for sitewide sync
+    localSharedNotes.unshift({
+      id: `loc-${Date.now()}`,
+      eventId: ev.id,
+      author,
+      stance,
+      content,
+      createdAt: new Date().toISOString(),
+      source: '本机已发'
+    });
+    saveJSON(LS_LOCAL_SHARED, localSharedNotes);
+    renderSharedNotesForSelected();
+    renderList();
+
+    const issueTitle = `[${ev.id}] ${author} · ${stance}`;
+    const issueBody = `关联事件：${ev.title}（${ev.dateDisplay}）\n昵称：${author}\n观点：${stance}\n\n${content}`;
+    const ghUrl = `https://github.com/${REPO_SLUG}/issues/new?labels=shared-note&title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
+    window.open(ghUrl, '_blank', 'noopener,noreferrer');
+    document.getElementById('snContent').value = '';
+    showToast('已打开 GitHub 提交页，点击绿色 Create 约 30 秒全站自动同步');
+  });
+
+  // Copy WeChat Share Link WITH Note
+  const copyText = async text => {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    }
+  };
+
+  document.getElementById('copyNoteShareUrlBtn').addEventListener('click', async () => {
+    const ev = EVENTS.find(e => e.id === state.selectedId);
+    if (!ev) return;
+    const author = snAuthorInput.value.trim() || '朋友';
+    const stance = document.getElementById('snStance').value;
+    const content = document.getElementById('snContent').value.trim() || (notesMap[ev.id] || '').trim();
+    if (!content) {
+      showToast('先在输入框写几句思考，再点生成带笔记分享链接');
+      document.getElementById('snContent').focus();
+      return;
+    }
+    const payload = { e: ev.id, a: author, s: stance, t: content.slice(0, 600), d: TODAY_ISO };
+    const base = `${location.origin}${location.pathname}`;
+    const shareUrl = `${base}#share=${toB64(payload)}`;
+    await copyText(shareUrl);
+    showToast('带笔记的链接已复制，直接粘贴发给微信朋友即可查看！');
+  });
+
+  document.getElementById('copyEventLinkBtn').addEventListener('click', async () => {
+    const ev = EVENTS.find(e => e.id === state.selectedId);
+    if (!ev) return;
+    const url = `${location.origin}${location.pathname}#event=${encodeURIComponent(ev.id)}`;
+    await copyText(url);
+    showToast('该事件的直达链接已复制，可发给朋友直接打开');
+  });
+
+  // Handle Incoming URL Hash (#event=... | #share=... | #invite=...)
+  let pendingIncomingShare = null;
+  const handleUrlHash = () => {
+    const hash = location.hash || '';
+    if (hash.startsWith('#invite=')) {
+      try {
+        const cfg = fromB64(hash.slice(8));
+        if (cfg?.url && cfg?.key) {
+          supabaseCfg = { url: cfg.url, key: cfg.key };
+          saveJSON(LS_SUPABASE, supabaseCfg);
+          history.replaceState(null, '', location.pathname);
+          fetchCloudNotes().then(() => { renderList(); renderDetail(false); });
+          showToast('已自动加入好友实时共享频道，直接发笔记即可秒同步！');
+        }
+      } catch {}
+    } else if (hash.startsWith('#share=')) {
+      try {
+        const p = fromB64(hash.slice(7));
+        if (p?.e && p?.t) {
+          pendingIncomingShare = {
+            id: `sh-${Date.now()}`,
+            eventId: p.e,
+            author: p.a || '好友',
+            stance: p.s || '观察思考',
+            content: p.t,
+            createdAt: p.d || TODAY_ISO,
+            source: '微信好友分享'
+          };
+          const ev = EVENTS.find(x => x.id === p.e);
+          if (ev) {
+            state.selectedId = ev.id;
+            renderList();
+            renderDetail(true);
+          }
+          document.getElementById('shareBannerTitle').textContent = `好友「${pendingIncomingShare.author}」分享了关于【${ev ? ev.title : p.e}】的观点（${pendingIncomingShare.stance}）`;
+          document.getElementById('shareBannerBody').textContent = pendingIncomingShare.content;
+          document.getElementById('shareBanner').classList.add('show');
+        }
+      } catch {}
+    } else if (hash.startsWith('#event=')) {
+      const id = decodeURIComponent(hash.slice(7));
+      if (EVENTS.some(x => x.id === id)) {
+        state.selectedId = id;
+        renderList();
+        renderDetail(true);
+      }
+    }
+  };
+
+  document.getElementById('saveIncomingShareBtn').addEventListener('click', () => {
+    if (!pendingIncomingShare) return;
+    localSharedNotes.unshift(pendingIncomingShare);
+    saveJSON(LS_LOCAL_SHARED, localSharedNotes);
+    document.getElementById('shareBanner').classList.remove('show');
+    history.replaceState(null, '', location.pathname);
+    renderSharedNotesForSelected();
+    renderList();
+    updateStorageStats();
+    showToast('已把好友观点保存到你的共享思考墙');
+  });
+  document.getElementById('dismissIncomingShareBtn').addEventListener('click', () => {
+    document.getElementById('shareBanner').classList.remove('show');
+    history.replaceState(null, '', location.pathname);
+  });
+
+  // Supabase Settings Actions
+  document.getElementById('saveSbConfigBtn').addEventListener('click', async () => {
+    const url = document.getElementById('sbUrl').value.trim();
+    const key = document.getElementById('sbKey').value.trim();
+    if (!url || !key) {
+      showToast('请同时填写 Supabase Project URL 和 Anon Public Key');
+      return;
+    }
+    supabaseCfg = { url, key };
+    saveJSON(LS_SUPABASE, supabaseCfg);
+    await fetchCloudNotes();
+    renderList();
+    renderDetail(false);
+    showToast('已保存实时云频道配置');
+  });
+
+  document.getElementById('copyFriendInviteBtn').addEventListener('click', async () => {
+    if (!supabaseCfg?.url || !supabaseCfg?.key) {
+      showToast('请先保存你的 Supabase 配置，再生成免配置好友邀请链接');
+      return;
+    }
+    const url = `${location.origin}${location.pathname}#invite=${toB64(supabaseCfg)}`;
+    await copyText(url);
+    showToast('好友专属邀请链接已复制，朋友点开一次即刻加入实时共享！');
+  });
+
+  document.getElementById('clearSbConfigBtn').addEventListener('click', () => {
+    supabaseCfg = null;
+    localStorage.removeItem(LS_SUPABASE);
+    document.getElementById('sbUrl').value = '';
+    document.getElementById('sbKey').value = '';
+    CLOUD_SHARED_NOTES = [];
+    updateCollabUI();
+    renderList();
+    renderDetail(false);
+    showToast('已断开实时云频道');
+  });
+
+  // Mobile Detail Close, Star, Private Note
   document.getElementById('closeDetailMobile').addEventListener('click', () => {
     document.getElementById('detailPanel').classList.remove('mobile-open');
     document.body.style.overflow = '';
@@ -1941,9 +2501,7 @@
       if (val.trim()) notesMap[id] = val;
       else delete notesMap[id];
       saveJSON(LS_NOTES, notesMap);
-      document.getElementById('noteSaveStatus').textContent = val.trim()
-        ? `已自动保存到本地（${val.trim().length} 字）`
-        : '笔记已清空';
+      document.getElementById('noteSaveStatus').textContent = val.trim() ? `已保存在本机（${val.trim().length} 字）` : '私密笔记已清空';
       renderList();
       updateStorageStats();
     }, 300);
@@ -1968,17 +2526,12 @@
       t.classList.toggle('active', active);
       t.setAttribute('aria-selected', String(active));
     });
-    document.querySelectorAll('.view-section').forEach(s => {
-      s.classList.toggle('active', s.id === `view-${v}`);
-    });
+    document.querySelectorAll('.view-section').forEach(s => s.classList.toggle('active', s.id === `view-${v}`));
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
+  document.querySelectorAll('.nav-tab').forEach(tab => tab.addEventListener('click', () => switchView(tab.dataset.view)));
 
-  document.querySelectorAll('.nav-tab').forEach(tab => {
-    tab.addEventListener('click', () => switchView(tab.dataset.view));
-  });
-
-  // Search & Filter Listeners
+  // Search & Filter
   const searchInput = document.getElementById('searchInput');
   const searchClear = document.getElementById('searchClear');
   searchInput.addEventListener('input', () => {
@@ -1996,8 +2549,7 @@
   });
 
   document.getElementById('filterToggleMobile').addEventListener('click', e => {
-    const rows = document.getElementById('filterRows');
-    const open = rows.classList.toggle('open');
+    const open = document.getElementById('filterRows').classList.toggle('open');
     e.currentTarget.setAttribute('aria-expanded', String(open));
   });
 
@@ -2029,22 +2581,17 @@
   document.getElementById('tierChips').addEventListener('click', e => {
     const btn = e.target.closest('.chip');
     if (!btn) return;
-    if (btn.dataset.tier) {
-      state.tier = btn.dataset.tier;
-      state.market = 'all';
-    } else if (btn.dataset.market) {
-      state.market = state.market === btn.dataset.market ? 'all' : btn.dataset.market;
-      state.tier = 'all';
-    }
+    if (btn.dataset.tier) { state.tier = btn.dataset.tier; state.market = 'all'; }
+    else if (btn.dataset.market) { state.market = state.market === btn.dataset.market ? 'all' : btn.dataset.market; state.tier = 'all'; }
     document.querySelectorAll('#tierChips .chip').forEach(c => {
-      const active = (c.dataset.tier && c.dataset.tier === state.tier && state.market === 'all')
-        || (c.dataset.market && c.dataset.market === state.market);
+      const active = (c.dataset.tier && c.dataset.tier === state.tier && state.market === 'all') || (c.dataset.market && c.dataset.market === state.market);
       c.classList.toggle('active', active);
     });
     renderList();
     renderDetail(false);
   });
 
+  // Monthly Matrix
   const renderMonthlyMatrix = () => {
     document.getElementById('monthlyMatrix').innerHTML = MONTHLY_MATRIX.map(item => `
       <div class="panel">
@@ -2055,7 +2602,7 @@
         <ul class="kv-list">
           <li><strong>常驻主线：</strong>${esc(item.hot)}</li>
           <li><strong>核心雷区：</strong>${esc(item.risk)}</li>
-          <li><strong>玩法 B 策略：</strong>${esc(item.tip)}</li>
+          <li><strong>应对策略：</strong>${esc(item.tip)}</li>
         </ul>
       </div>
     `).join('');
@@ -2066,19 +2613,17 @@
     document.getElementById('watchlistCount').textContent = watchlist.length;
     const grid = document.getElementById('watchlistGrid');
     if (!watchlist.length) {
-      grid.innerHTML = `<div class="panel empty-state" style="grid-column:1/-1;">潜伏池目前为空。可以在上方表单添加你的观察标的，或在日历详情里一键带入。</div>`;
+      grid.innerHTML = `<div class="panel empty-state" style="grid-column:1/-1;">观察池目前为空。可以在上方新建标的，或在任意事件详情里一键带入。</div>`;
       return;
     }
-
-    const stageCls = s => s === '放量主升' ? 'badge-macro' : s === '底仓潜伏' ? 'badge-cycle' : s === '已兑现复盘' ? 'badge-neutral' : 'badge-tech';
-
+    const stageCls = s => s.includes('主升') ? 'badge-macro' : s.includes('埋伏') ? 'badge-cycle' : s.includes('复盘') ? 'badge-neutral' : 'badge-tech';
     grid.innerHTML = watchlist.map(w => `
       <div class="watch-item">
         <div class="watch-head">
           <div>
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
               <span class="badge ${stageCls(w.stage)}">${esc(w.stage)}</span>
-              <span class="badge badge-neutral mono">铁律通过 ${w.checks.length}/5</span>
+              <span class="badge badge-neutral mono">风控自查 ${w.checks.length}/5</span>
             </div>
             <div style="font-size:15px;font-weight:700;">${esc(w.symbol)}</div>
           </div>
@@ -2086,11 +2631,11 @@
         </div>
         <ul class="kv-list">
           <li><strong>锚定催化：</strong>${esc(w.event)}</li>
-          <li><strong>叠加逻辑：</strong>${esc(w.logic)}</li>
+          <li><strong>核心逻辑：</strong>${esc(w.logic)}</li>
           <li><strong>空间止损：</strong>${esc(w.spaceStop || '未填写')}</li>
           <li><strong>时间止损：</strong><span class="mono">${esc(w.timeStop || '未填写')}</span></li>
           <li><strong>兑现计划：</strong>${esc(w.exitPlan || '未填写')}</li>
-          <li><strong>已勾选铁律：</strong>${w.checks.length ? w.checks.map(esc).join('、') : '尚未自查'}</li>
+          <li><strong>已勾选自查：</strong>${w.checks.length ? w.checks.map(esc).join('、') : '尚未自查'}</li>
         </ul>
       </div>
     `).join('');
@@ -2101,7 +2646,7 @@
         saveJSON(LS_WATCH, watchlist);
         renderWatchlist();
         updateStorageStats();
-        showToast('已从潜伏池移除');
+        showToast('已从观察池移除');
       });
     });
   };
@@ -2125,7 +2670,7 @@
     e.target.reset();
     renderWatchlist();
     updateStorageStats();
-    showToast(checks.length < 4 ? `已添加（提示：铁律仅满足 ${checks.length}/5，开仓请谨慎）` : '已加入潜伏观察池');
+    showToast(checks.length < 4 ? `已添加（提示：风控自查仅 ${checks.length}/5，开仓请谨慎）` : '已加入潜伏观察池');
   });
 
   document.getElementById('resetDemoWatchBtn').addEventListener('click', () => {
@@ -2133,7 +2678,7 @@
     saveJSON(LS_WATCH, watchlist);
     renderWatchlist();
     updateStorageStats();
-    showToast('已恢复示范潜伏条目');
+    showToast('已恢复示范条目');
   });
 
   // Position Calculator
@@ -2176,13 +2721,13 @@
 
     if (posPct > 100) {
       alertEl.className = 'alert-box show bad';
-      alertEl.textContent = `止损距离过窄（仅 ${stopPct.toFixed(1)}%），按当前风险预算算出的仓位已超过总本金（${posPct.toFixed(0)}%），实盘请按单票上限买入，勿盲目上杠杆。`;
+      alertEl.textContent = `止损距离过窄（仅 ${stopPct.toFixed(1)}%），按当前风险预算算出的仓位已超总本金（${posPct.toFixed(0)}%），请按单票上限控制，切勿盲目上杠杆。`;
     } else if (rr > 0 && rr < 2) {
       alertEl.className = 'alert-box show';
-      alertEl.textContent = `当前盈亏比仅 ${rr.toFixed(2)}R（低于 2R 标准），玩法 B 左侧埋伏需要高赔率覆盖落空风险，建议等待更好低吸价或放弃。`;
+      alertEl.textContent = `当前盈亏比仅 ${rr.toFixed(2)}R（低于 2R 标准），事件提前埋伏需要高赔率覆盖落空风险，建议等待更好低吸价或放弃。`;
     } else if (qty === 0 && mode === 'astock') {
       alertEl.className = 'alert-box show bad';
-      alertEl.textContent = `单手（100股）止损亏损已超过你的最大允许亏损额，建议放弃或换低价标的。`;
+      alertEl.textContent = `单手（100股）止损亏损已超过最大允许亏损额，建议放弃或换低价标的。`;
     } else {
       alertEl.className = 'alert-box show ok';
       alertEl.textContent = `风控合格：即便打掉止损，总资金回撤仅约 ${((qty * riskPerUnit) / eq * 100).toFixed(2)}%，盈亏比 ${rr.toFixed(2)}R。`;
@@ -2204,51 +2749,50 @@
   };
 
   const exportMarkdown = () => {
-    let md = `# 2026–2027 股票与加密货币事件驱动与个人思考档案\n\n`;
-    md += `> 导出日期：${TODAY_ISO} | 数据更新时间：${fmtUpdatedShort(DATA_UPDATED_AT)} | 事件总数：${EVENTS.length} | 潜伏池标的：${watchlist.length}\n\n`;
+    let md = `# 2026–2027 全球市场事件与策略研判档案\n\n`;
+    md += `> 导出日期：${TODAY_ISO} | 数据更新时间：${fmtUpdatedShort(DATA_UPDATED_AT)} | 事件总数：${EVENTS.length}\n\n`;
+    md += `## 一、潜伏观察池\n\n`;
+    watchlist.forEach((w, idx) => {
+      md += `### ${idx + 1}. ${w.symbol}（${w.stage}）\n- 锚定催化：${w.event}\n- 核心逻辑：${w.logic}\n- 空间止损：${w.spaceStop}\n- 时间止损：${w.timeStop}\n- 兑现计划：${w.exitPlan}\n\n`;
+    });
 
-    md += `## 一、我的玩法 B 潜伏观察池\n\n`;
-    if (!watchlist.length) {
-      md += `（暂无条目）\n\n`;
-    } else {
-      watchlist.forEach((w, idx) => {
-        md += `### ${idx + 1}. ${w.symbol}（${w.stage}）\n`;
-        md += `- **锚定催化**：${w.event}\n- **叠加逻辑**：${w.logic}\n- **空间止损**：${w.spaceStop}\n- **时间止损**：${w.timeStop}\n- **兑现计划**：${w.exitPlan}\n- **铁律通过**：${w.checks.join('、') || '无'} (${w.checks.length}/5)\n\n`;
-      });
-    }
-
-    md += `## 二、全景事件日历与我的笔记\n\n`;
-    let lastP = '';
+    md += `## 二、全景事件深度研判与思考笔记\n\n`;
     const sorted = EVENTS.slice().sort((a, b) => {
       const ka = getPeriodSortKey(getEffectivePeriod(a));
       const kb = getPeriodSortKey(getEffectivePeriod(b));
       return ka !== kb ? ka - kb : a.date.localeCompare(b.date);
     });
+    let lastP = '';
     sorted.forEach(ev => {
       const ep = getEffectivePeriod(ev);
-      if (ep !== lastP) {
-        lastP = ep;
-        md += `### ${getPeriodLabel(lastP)}\n\n`;
+      if (ep !== lastP) { lastP = ep; md += `### ${getPeriodLabel(lastP)}\n\n`; }
+      md += `#### ${ev.dateDisplay} | [${(CAT_META[ev.category] || CAT_META.cycle).label}] ${ev.title}${starsMap[ev.id] ? ' [重点]' : ''}\n`;
+      md += `- **客观描述**：${ev.objective}\n`;
+      md += `- **资金流向**：${ev.capitalFlow?.direction}（A股：${ev.capitalFlow?.aShare} / 美股：${ev.capitalFlow?.usStock} / 加密：${ev.capitalFlow?.crypto}）\n`;
+      md += `- **宏观视角**：${ev.macroView}\n- **技术/筹码面**：${ev.techView}\n`;
+      md += `- **剧本推演**：偏多：${ev.scenarios?.bull} | 基准：${ev.scenarios?.base} | 风险：${ev.scenarios?.bear}\n`;
+      md += `- **板块与代表标的**：板块[${ev.impactTargets?.sectors?.join('、')}] · 题材[${ev.impactTargets?.themes?.join('、')}] · 参考：${ev.impactTargets?.stocks}\n`;
+      md += `- **实操建议**：观望：${ev.actionPlan?.watch} | 埋伏：${ev.actionPlan?.ambush} | 入场：${ev.actionPlan?.entry} | 兑现止损：${ev.actionPlan?.exit}\n`;
+      const shNotes = getAllSharedNotesForEvent(ev.id);
+      if (shNotes.length) {
+        md += `- **好友共享思考**：\n` + shNotes.map(n => `  - [${n.author} · ${n.stance}] ${n.content}`).join('\n') + `\n`;
       }
-      const star = starsMap[ev.id] ? ' [重点]' : '';
-      md += `#### ${ev.dateDisplay} | [${(CAT_META[ev.category] || CAT_META.cycle).label}] ${ev.title}${star}\n`;
-      md += `- **事实与看点**：${ev.facts}\n- **市场映射**：${ev.mapping}\n- **博弈剧本**：${ev.playbook}\n- **埋伏窗口**：${ev.ambush}\n`;
       if (notesMap[ev.id] && notesMap[ev.id].trim()) {
-        md += `- **我的思考笔记**：\n  > ${notesMap[ev.id].trim().replace(/\n/g, '\n  > ')}\n`;
+        md += `- **我的私密笔记**：\n  > ${notesMap[ev.id].trim().replace(/\n/g, '\n  > ')}\n`;
       }
       md += `\n`;
     });
 
-    downloadFile(`市场事件与思考笔记_${TODAY_ISO}.md`, md, 'text/markdown;charset=utf-8');
-    showToast('已导出完整 Markdown 文档');
+    downloadFile(`市场事件深度研判档案_${TODAY_ISO}.md`, md, 'text/markdown;charset=utf-8');
+    showToast('已导出完整 Markdown 研判档案');
   };
 
   document.getElementById('exportMdBtn').addEventListener('click', exportMarkdown);
   document.getElementById('quickExportMd').addEventListener('click', exportMarkdown);
 
   document.getElementById('exportJsonBtn').addEventListener('click', () => {
-    const payload = { version: 1, exportedAt: TODAY_ISO, notesMap, starsMap, watchlist };
-    downloadFile(`playb_backup_${TODAY_ISO}.json`, JSON.stringify(payload, null, 2), 'application/json');
+    const payload = { version: 2, exportedAt: TODAY_ISO, notesMap, starsMap, watchlist, localSharedNotes };
+    downloadFile(`market_calendar_backup_${TODAY_ISO}.json`, JSON.stringify(payload, null, 2), 'application/json');
     showToast('已导出 JSON 备份文件');
   });
 
@@ -2262,6 +2806,7 @@
         if (data.notesMap) { notesMap = data.notesMap; saveJSON(LS_NOTES, notesMap); }
         if (data.starsMap) { starsMap = data.starsMap; saveJSON(LS_STARS, starsMap); }
         if (Array.isArray(data.watchlist)) { watchlist = data.watchlist; saveJSON(LS_WATCH, watchlist); }
+        if (Array.isArray(data.localSharedNotes)) { localSharedNotes = data.localSharedNotes; saveJSON(LS_LOCAL_SHARED, localSharedNotes); }
         renderList();
         renderDetail(false);
         renderWatchlist();
@@ -2276,9 +2821,10 @@
   });
 
   const updateStorageStats = () => {
-    const noteCnt = Object.keys(notesMap).length;
+    const privCnt = Object.keys(notesMap).length;
     const starCnt = Object.keys(starsMap).length;
-    document.getElementById('storageStats').textContent = `已写事件笔记 ${noteCnt} 条 · 重点标星 ${starCnt} 项 · 潜伏池标的 ${watchlist.length} 只`;
+    const shCnt = REMOTE_SHARED_NOTES.length + CLOUD_SHARED_NOTES.length + localSharedNotes.length;
+    document.getElementById('storageStats').textContent = `私密笔记 ${privCnt} 条 · 共享思考 ${shCnt} 条 · 重点标星 ${starCnt} 项 · 观察池 ${watchlist.length} 只`;
   };
 
   // Async Data Loader
@@ -2287,9 +2833,10 @@
     btn.disabled = true;
     try {
       const bust = `?t=${Date.now()}`;
-      const [evRes, liveRes] = await Promise.all([
+      const [evRes, liveRes, shRes] = await Promise.all([
         fetch(`./data/events.json${bust}`, { cache: 'no-cache' }),
-        fetch(`./data/live_pulse.json${bust}`, { cache: 'no-cache' }).catch(() => null)
+        fetch(`./data/live_pulse.json${bust}`, { cache: 'no-cache' }).catch(() => null),
+        fetch(`./data/shared_notes.json${bust}`, { cache: 'no-cache' }).catch(() => null)
       ]);
       if (!evRes.ok) throw new Error(`events.json HTTP ${evRes.status}`);
       const evJson = await evRes.json();
@@ -2297,9 +2844,13 @@
       MONTHLY_MATRIX = evJson.monthlyMatrix || [];
       DATA_UPDATED_AT = evJson.updatedAt || '';
 
-      if (liveRes && liveRes.ok) {
-        LIVE_PULSE = await liveRes.json();
+      if (liveRes && liveRes.ok) LIVE_PULSE = await liveRes.json();
+      if (shRes && shRes.ok) {
+        const shJson = await shRes.json();
+        REMOTE_SHARED_NOTES = (shJson.notes || []).map(n => ({ ...n, source: '全站共享' }));
       }
+
+      await fetchCloudNotes();
 
       document.getElementById('updatedMeta').textContent = `更新于 ${fmtUpdatedShort(LIVE_PULSE?.updatedAt || DATA_UPDATED_AT)}`;
       renderLivePulse();
@@ -2308,15 +2859,15 @@
       renderList();
       renderDetail(false);
       renderMonthlyMatrix();
-      if (manual) showToast('已刷新至最新数据');
+      updateStorageStats();
+      handleUrlHash();
+      refreshBrowserCryptoLive();
+      if (manual) showToast('已同步最新行情、快讯与共享笔记');
     } catch (err) {
-      const isFileProto = window.location.protocol === 'file:';
       document.getElementById('eventList').innerHTML = `
         <div class="empty-state">
           <div style="font-weight:600;color:var(--macro);margin-bottom:6px;">数据加载失败（${esc(err.message)}）</div>
-          <div>${isFileProto
-            ? '浏览器限制直接双击本地 file:// 读取 JSON。请用本地服务器打开（npx serve . 或 python -m http.server 8080）或访问 GitHub Pages 在线链接。'
-            : '请检查网络连接后点击重试。'}</div>
+          <div>请检查网络连接后重试；本地预览请使用 HTTP 服务器而非直接双击打开。</div>
           <button class="btn btn-primary btn-sm" style="margin-top:12px;" id="retryLoadBtn">重新加载</button>
         </div>
       `;
@@ -2328,25 +2879,20 @@
 
   document.getElementById('refreshDataBtn').addEventListener('click', () => loadData(true));
 
-  // Register Service Worker (PWA + update prompt)
+  // Service Worker Registration
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('./sw.js').then(reg => {
         const promptUpdate = worker => {
-          const banner = document.getElementById('updateBanner');
-          banner.classList.add('show');
-          document.getElementById('applySwUpdate').onclick = () => {
-            worker.postMessage({ type: 'SKIP_WAITING' });
-          };
+          document.getElementById('updateBanner').classList.add('show');
+          document.getElementById('applySwUpdate').onclick = () => worker.postMessage({ type: 'SKIP_WAITING' });
         };
         if (reg.waiting) promptUpdate(reg.waiting);
         reg.addEventListener('updatefound', () => {
           const nw = reg.installing;
           if (!nw) return;
           nw.addEventListener('statechange', () => {
-            if (nw.state === 'installed' && navigator.serviceWorker.controller) {
-              promptUpdate(nw);
-            }
+            if (nw.state === 'installed' && navigator.serviceWorker.controller) promptUpdate(nw);
           });
         });
         navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
@@ -2355,6 +2901,7 @@
   }
 
   // Boot
+  updateCollabUI();
   renderHalvingClock();
   renderWatchlist();
   runCalc();

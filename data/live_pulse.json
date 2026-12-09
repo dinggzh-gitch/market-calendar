@@ -1,23 +1,23 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:42:01+08:00",
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-09T09:41:01+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3624.63,
-      "changePct": -0.41,
+      "price": 3625.28,
+      "changePct": -0.39,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2308.79,
-      "changePct": -1.16,
+      "price": 2308.6,
+      "changePct": -1.17,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1372.7,
-      "changePct": 0.48,
+      "price": 1371.54,
+      "changePct": 0.39,
       "source": "Tencent"
     },
     "hstech": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3776.8,
-      "changePct": 0.16,
+      "price": 3780.5,
+      "changePct": 0.25,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 160.88,
+      "price": 160.89,
       "changePct": 0.19,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
       "price": 104.76,
-      "changePct": -0.26,
+      "changePct": -0.27,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47405,
+      "price": 47401,
       "changePct": 1.26,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1426.13,
-      "changePct": -0.39,
+      "price": 1425.89,
+      "changePct": -0.55,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.76,
-      "changePct": 1,
+      "price": 59.74,
+      "changePct": 0.93,
       "source": "CoinGecko"
     }
   },
@@ -88,6 +88,56 @@
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
+  "cnFlash": [
+    {
+      "time": "12-09 09:40",
+      "text": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比下降约0.05个百分点。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:38",
+      "text": "国家统计局：11月扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:37",
+      "text": "国家统计局：11月PPI由上月上涨0.7%转为下降0.3%",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:35",
+      "text": "A股量子科技概念再度活跃，电科网安5连板，长虹美菱4连板，天融信、星光股份、三未信安、浙江东方、盛邦安全涨幅居前。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:31",
+      "text": "中国11月CPI同比增长0.6%，前值0.7%。 中国11月CPI环比下降0.2%。 中国11月PPI同比增长5.3%，前值5.7%。 中国11月PPI环比下降0.3%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:30",
+      "text": "宁德时代股价跌破200元，创一年多以来新低。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:29",
+      "text": "中证转债指数开盘下跌0.12%。微导转债、艾录转债、裕兴转债、精测转2、肇民转债跌幅居前，分别下跌1.98%、1.93%、1.49%、1.43%、1.37%。山石转债、翔26转债、漱玉转债、本川转债、特纸转债涨幅居前，分别上涨4.05%、3.00%、1.74%、1.71%、1.6",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 09:29",
+      "text": "国债期货开盘，30年期主力合约跌0.03%，10年期主力合约跌0.01%，5年期主力合约跌0.02%，2年期主力合约与昨日持平。",
+      "important": false,
+      "source": "华尔街见闻"
+    }
+  ],
   "headlines": [
     {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",

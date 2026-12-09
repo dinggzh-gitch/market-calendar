@@ -2,10 +2,10 @@ name: Auto Update Live Pulse & Calendar
 
 on:
   schedule:
-    # 北京时间 00:15（每日归档过期事件 + 刷新行情）
+    # 每 2 小时自动刷新全球行情、7x24 快讯、美联储动态与好友共享笔记
+    - cron: "0 */2 * * *"
+    # 北京时间 00:15 精准归档当日已过事件
     - cron: "15 16 * * *"
-    # 北京时间 10:00、16:00、22:00（覆盖 A 股早盘/收盘、美股与加密活跃时段）
-    - cron: "0 2,8,14 * * *"
   workflow_dispatch:
 
 permissions:
@@ -33,8 +33,13 @@ jobs:
         with:
           node-version: 24
 
-      - name: Fetch live market pulse & Fed RSS
+      - name: Fetch live market pulse, 7x24 flash & Fed RSS
         run: npm run fetch-live
+
+      - name: Sync shared friend notes from GitHub Issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run sync-notes
 
       - name: Maintain event statuses (Beijing time)
         run: npm run maintain
@@ -52,9 +57,9 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json data/live_pulse.json
+          git add data/events.json data/live_pulse.json data/shared_notes.json
           BJ_TIME=$(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M')
-          git commit -m "chore(data): auto update market pulse & calendar (${BJ_TIME} CST)"
+          git commit -m "chore(data): auto update market pulse, flash & notes (${BJ_TIME} CST)"
           git push
           echo "pushed=true" >> "$GITHUB_OUTPUT"
 

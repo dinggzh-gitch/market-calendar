@@ -4,14 +4,13 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
 
-function getBeijingIso() {
-  const now = new Date();
+function getBeijingIso(date = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Asia/Shanghai',
     year: 'numeric', month: '2-digit', day: '2-digit',
     hour: '2-digit', minute: '2-digit', second: '2-digit',
     hour12: false
-  }).formatToParts(now);
+  }).formatToParts(date);
   const m = Object.fromEntries(parts.map(p => [p.type, p.value]));
   const hh = m.hour === '24' ? '00' : m.hour;
   return `${m.year}-${m.month}-${m.day}T${hh}:${m.minute}:${m.second}+08:00`;
@@ -22,7 +21,7 @@ async function fetchWithTimeout(url, opts = {}, ms = 9000) {
     ...opts,
     signal: AbortSignal.timeout(ms),
     headers: {
-      'User-Agent': 'Mozilla/5.0 (compatible; MarketCalendarBot/1.0)',
+      'User-Agent': 'Mozilla/5.0 (compatible; MarketCalendarBot/2.0)',
       ...(opts.headers || {})
     }
   });
@@ -30,13 +29,12 @@ async function fetchWithTimeout(url, opts = {}, ms = 9000) {
   return res;
 }
 
-// Load existing pulse as fallback so a transient API error never wipes valid data
-let prev = { markets: {}, crypto: {}, sentiment: null, headlines: [] };
+let prev = { markets: {}, crypto: {}, sentiment: null, headlines: [], cnFlash: [] };
 if (fs.existsSync(LIVE_PATH)) {
   try { prev = JSON.parse(fs.readFileSync(LIVE_PATH, 'utf8')); } catch {}
 }
 
-// 1. A-Share & Hong Kong via Tencent Quote (fast, free, GBK encoded)
+// 1. A-Share & Hong Kong via Tencent Quote
 async function fetchChinaIndices() {
   const codes = [
     { key: 'sh', code: 'sh000001', name: '上证指数' },
@@ -44,8 +42,7 @@ async function fetchChinaIndices() {
     { key: 'kc50', code: 'sh000688', name: '科创50' },
     { key: 'hstech', code: 'hkHSTECH', name: '恒生科技' }
   ];
-  const url = `https://qt.gtimg.cn/q=${codes.map(c => c.code).join(',')}`;
-  const res = await fetchWithTimeout(url);
+  const res = await fetchWithTimeout(`https://qt.gtimg.cn/q=${codes.map(c => c.code).join(',')}`);
   const buf = await res.arrayBuffer();
   const text = new TextDecoder('gbk').decode(buf);
   const out = {};
@@ -67,7 +64,7 @@ async function fetchChinaIndices() {
   return out;
 }
 
-// 2. Global Macro Benchmarks via Yahoo Finance chart API (free public JSON)
+// 2. Global Macro Benchmarks via Yahoo Finance
 async function fetchYahooSymbol(symbol, name) {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=5d&interval=1d`;
   const res = await fetchWithTimeout(url);
@@ -97,17 +94,15 @@ async function fetchGlobalMacro() {
   const settled = await Promise.allSettled(targets.map(([sym, , name]) => fetchYahooSymbol(sym, name)));
   const out = {};
   settled.forEach((r, i) => {
-    const key = targets[i][1];
-    if (r.status === 'fulfilled' && r.value) out[key] = r.value;
+    if (r.status === 'fulfilled' && r.value) out[targets[i][1]] = r.value;
   });
   return out;
 }
 
-// 3. Crypto Spot via CoinGecko (fallback: OKX public API)
+// 3. Crypto Spot via CoinGecko (fallback: OKX)
 async function fetchCryptoPrices() {
   try {
-    const url = 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_24hr_change=true';
-    const res = await fetchWithTimeout(url);
+    const res = await fetchWithTimeout('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_24hr_change=true');
     const j = await res.json();
     if (j?.bitcoin?.usd) {
       return {
@@ -118,7 +113,6 @@ async function fetchCryptoPrices() {
     }
   } catch {}
 
-  // Fallback: OKX Public Tickers
   const pairs = [['BTC-USDT', 'btc', 'BTC'], ['ETH-USDT', 'eth', 'ETH'], ['SOL-USDT', 'sol', 'SOL']];
   const out = {};
   const settled = await Promise.allSettled(pairs.map(([inst]) =>
@@ -160,20 +154,54 @@ async function fetchFearGreed() {
   };
 }
 
-// 5. Official Macro RSS Headlines (Federal Reserve Monetary Policy + Press Releases)
-function parseRssItems(xml, sourceName, max = 4) {
+// 5. Chinese 7x24 Financial Flash (WallstreetCN primary, Sina Finance fallback)
+async function fetchChineseFlash() {
+  try {
+    const res = await fetchWithTimeout('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=global-channel&limit=10');
+    const j = await res.json();
+    const items = j?.data?.items || [];
+    const parsed = items
+      .map(it => {
+        const text = (it.title || it.content_text || '').replace(/\s+/g, ' ').trim();
+        const ts = it.display_time ? getBeijingIso(new Date(it.display_time * 1000)).slice(5, 16).replace('T', ' ') : '';
+        return {
+          time: ts,
+          text: text.slice(0, 140),
+          important: (it.score || 1) >= 2,
+          source: '华尔街见闻'
+        };
+      })
+      .filter(x => x.text.length > 6)
+      .slice(0, 8);
+    if (parsed.length) return parsed;
+  } catch {}
+
+  try {
+    const res = await fetchWithTimeout('https://zhibo.sina.com.cn/api/zhibo/feed?page=1&page_size=8&zhibo_id=152&type=0');
+    const j = await res.json();
+    const items = j?.result?.data?.feed?.list || [];
+    return items.map(it => ({
+      time: (it.create_time || '').slice(5, 16),
+      text: (it.rich_text || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim().slice(0, 140),
+      important: false,
+      source: '新浪7×24'
+    })).filter(x => x.text.length > 6);
+  } catch {
+    return [];
+  }
+}
+
+// 6. Official Federal Reserve RSS Headlines
+function parseRssItems(xml, sourceName, max = 3) {
   const items = [];
   const itemRegex = /<item>([\s\S]*?)<\/item>/gi;
+  const decodeEntities = (str) => str
+    .replace(/&#39;/g, "'").replace(/&apos;/g, "'")
+    .replace(/&quot;/g, '"').replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>');
   let m;
   while ((m = itemRegex.exec(xml)) !== null && items.length < max) {
     const block = m[1];
-    const decodeEntities = (str) => str
-      .replace(/&#39;/g, "'")
-      .replace(/&apos;/g, "'")
-      .replace(/&quot;/g, '"')
-      .replace(/&amp;/g, '&')
-      .replace(/&lt;/g, '<')
-      .replace(/&gt;/g, '>');
     const getTag = (tag) => {
       const r = block.match(new RegExp(`<${tag}[^>]*>(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?<\\/${tag}>`, 'i'));
       return r ? decodeEntities(r[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()) : '';
@@ -209,11 +237,12 @@ async function fetchOfficialHeadlines() {
 }
 
 async function main() {
-  const [chinaR, globalR, cryptoR, fngR, rssR] = await Promise.allSettled([
+  const [chinaR, globalR, cryptoR, fngR, cnFlashR, rssR] = await Promise.allSettled([
     fetchChinaIndices(),
     fetchGlobalMacro(),
     fetchCryptoPrices(),
     fetchFearGreed(),
+    fetchChineseFlash(),
     fetchOfficialHeadlines()
   ]);
 
@@ -221,25 +250,24 @@ async function main() {
   const global = globalR.status === 'fulfilled' && Object.keys(globalR.value).length ? globalR.value : {};
   const crypto = cryptoR.status === 'fulfilled' && Object.keys(cryptoR.value).length ? cryptoR.value : {};
   const sentiment = fngR.status === 'fulfilled' && fngR.value ? fngR.value : prev.sentiment;
+  const cnFlash = cnFlashR.status === 'fulfilled' && cnFlashR.value.length ? cnFlashR.value : (prev.cnFlash || []);
   const headlines = rssR.status === 'fulfilled' && rssR.value.length ? rssR.value : (prev.headlines || []);
 
-  const mergedMarkets = { ...(prev.markets || {}), ...china, ...global };
-  const mergedCrypto = { ...(prev.crypto || {}), ...crypto };
-
   const live = {
-    schemaVersion: 1,
+    schemaVersion: 2,
     updatedAt: getBeijingIso(),
-    markets: mergedMarkets,
-    crypto: mergedCrypto,
+    markets: { ...(prev.markets || {}), ...china, ...global },
+    crypto: { ...(prev.crypto || {}), ...crypto },
     sentiment,
+    cnFlash,
     headlines
   };
 
   fs.writeFileSync(LIVE_PATH, JSON.stringify(live, null, 2) + '\n', 'utf8');
-  console.log(`📡 实时水位抓取完成：A股/宏观 ${Object.keys(mergedMarkets).length} 项 · 加密 ${Object.keys(mergedCrypto).length} 项 · 情绪 ${sentiment ? sentiment.value : 'N/A'} · 官方动态 ${headlines.length} 条`);
+  console.log(`📡 实时水位抓取完成：A股/宏观 ${Object.keys(live.markets).length} 项 · 加密 ${Object.keys(live.crypto).length} 项 · 情绪 ${sentiment ? sentiment.value : 'N/A'} · 7×24快讯 ${cnFlash.length} 条 · 美联储动态 ${headlines.length} 条`);
 }
 
 main().catch(err => {
-  console.error('⚠️ 实时水位抓取异常（不影响已有数据）:', err.message);
+  console.error('⚠️ 实时水位抓取异常（保留已有快照）:', err.message);
   process.exit(0);
 });

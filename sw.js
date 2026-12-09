@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'market-calendar-v1';
+const CACHE_VERSION = 'market-calendar-v2';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -34,7 +34,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Data files (events.json, live_pulse.json): Network-First so users always get latest updates
+  // Data files (events.json, live_pulse.json, shared_notes.json): Network-First
   if (url.pathname.includes('/data/') && url.pathname.endsWith('.json')) {
     event.respondWith(
       fetch(event.request)
@@ -50,7 +50,23 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // App shell & icons: Stale-While-Revalidate (instant open + background refresh)
+  // App shell: Network-First for index.html so UI upgrades appear right away, fallback to cache offline
+  if (url.pathname.endsWith('/') || url.pathname.endsWith('/index.html')) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_VERSION).then((cache) => cache.put(event.request, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // Icons & manifest: Stale-While-Revalidate
   event.respondWith(
     caches.match(event.request).then((cached) => {
       const networkFetch = fetch(event.request)
