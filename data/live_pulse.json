@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T09:50:28+08:00",
+  "updatedAt": "2026-12-09T22:14:07+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3621.18,
-      "changePct": -0.51,
+      "price": 3635.07,
+      "changePct": -0.12,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2311.67,
-      "changePct": -1.03,
+      "price": 2304.29,
+      "changePct": -1.35,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1372.03,
-      "changePct": 0.43,
+      "price": 1381,
+      "changePct": 1.09,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3515.41,
-      "changePct": -0.94,
+      "price": 3523.02,
+      "changePct": -0.73,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,46 +40,46 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3774,
-      "changePct": 0.08,
+      "price": 3804.7,
+      "changePct": 0.57,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 160.87,
-      "changePct": 0.18,
+      "price": 161.26,
+      "changePct": 0.43,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 104.76,
+      "price": 104.61,
       "changePct": -0.27,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 5,
-      "changePct": -1.42,
+      "price": 4.97,
+      "changePct": -1.99,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47502,
-      "changePct": 1.48,
+      "price": 49575,
+      "changePct": 4.13,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1428.99,
-      "changePct": -0.05,
+      "price": 1476.3,
+      "changePct": 1.95,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.83,
-      "changePct": 1.38,
+      "price": 62.07,
+      "changePct": 3.64,
       "source": "CoinGecko"
     }
   },
@@ -90,51 +90,51 @@
   },
   "cnFlash": [
     {
-      "time": "12-09 09:47",
-      "text": "日本内阁官房长官木原稔：不对汇率走势置评，汇率走势由多种因素决定。 正以高度紧迫感密切关注汇率走势。 日本央行的货币政策并非以外汇市场为目标。 期待日本央行在与政府密切合作的情况下实施适当的货币政策，以可持续且稳定地实现2%的通胀目标。 将依据日美联合声明监测外汇市场走势。 货币",
+      "time": "12-09 22:12",
+      "text": "据美国纽约联储数据，上个交易日（12月8日，美联储政策会议开幕当天）担保隔夜融资利率（SOFR）报3.91%，之前一天报3.91%。 上个交易日有效的联邦基金利率报3.89%，之前一天报3.89%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 09:44",
-      "text": "A股机器人概念股异动拉升，征和工业、快克智能双双涨停，宁波东力触及涨停，新坐标、日发精机、天元智能涨超7%。",
+      "time": "12-09 22:11",
+      "text": "美联储：FOMC货币政策会议进入第二天。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 09:41",
-      "text": "国家统计局：11月鲜菜价格同比下降23.6%，猪肉价格下降9.0%",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-09 09:40",
-      "text": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比下降约0.05个百分点。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-09 09:38",
-      "text": "国家统计局：11月扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。",
+      "time": "12-09 22:10",
+      "text": "美国参议院Warren：呼吁美联储主席沃什公开与总统特朗普的通话内容。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 09:37",
-      "text": "国家统计局：11月PPI由上月上涨0.7%转为下降0.3%",
+      "time": "12-09 22:08",
+      "text": "港交所集团行政总裁陈翊庭：投资中国已成国际投资者的必选项",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 09:35",
-      "text": "A股量子科技概念再度活跃，电科网安5连板，长虹美菱4连板，天融信、星光股份、三未信安、浙江东方、盛邦安全涨幅居前。",
+      "time": "12-09 22:05",
+      "text": "国际调解院与中国政府签署东道国协议",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 09:31",
-      "text": "中国11月CPI同比增长0.6%，前值0.7%。 中国11月CPI环比下降0.2%。 中国11月PPI同比增长5.3%，前值5.7%。 中国11月PPI环比下降0.3%。",
-      "important": true,
+      "time": "12-09 22:05",
+      "text": "“特斯拉劲敌”Rivian美股盘前涨3.7%。 该公司宣布，与优步（Uber）实现第二个投资里程碑，打算在2028年通过后者推出D2无人驾驶服务。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 22:03",
+      "text": "世卫报告说全球防控疟疾进展放缓",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-09 22:01",
+      "text": "乌克兰称乌欧美代表正在布鲁塞尔举行会谈",
+      "important": false,
       "source": "华尔街见闻"
     }
   ],
