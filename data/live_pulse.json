@@ -1,85 +1,85 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T22:14:07+08:00",
+  "updatedAt": "2026-12-10T14:05:34+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3635.07,
-      "changePct": -0.12,
+      "price": 3653.43,
+      "changePct": 0.51,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2304.29,
-      "changePct": -1.35,
+      "price": 2333.87,
+      "changePct": 1.28,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1381,
-      "changePct": 1.09,
+      "price": 1395.15,
+      "changePct": 1.02,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3523.02,
-      "changePct": -0.73,
+      "price": 3549.95,
+      "changePct": 0.76,
       "source": "Tencent"
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24026.1,
-      "changePct": -3.12,
+      "price": 24063.38,
+      "changePct": -2.53,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7257.08,
-      "changePct": -1.99,
+      "price": 7258.07,
+      "changePct": -1.93,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
       "price": 3804.7,
-      "changePct": 0.57,
+      "changePct": 0.53,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.26,
-      "changePct": 0.43,
+      "price": 160.94,
+      "changePct": 0,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 104.61,
-      "changePct": -0.27,
+      "price": 104.67,
+      "changePct": 0.02,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.97,
-      "changePct": -1.99,
+      "price": 4.94,
+      "changePct": -2.74,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49575,
-      "changePct": 4.13,
+      "price": 48801,
+      "changePct": 2.75,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1476.3,
-      "changePct": 1.95,
+      "price": 1483.07,
+      "changePct": 4.55,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 62.07,
-      "changePct": 3.64,
+      "price": 60.99,
+      "changePct": 2.45,
       "source": "CoinGecko"
     }
   },
@@ -90,55 +90,67 @@
   },
   "cnFlash": [
     {
-      "time": "12-09 22:12",
-      "text": "据美国纽约联储数据，上个交易日（12月8日，美联储政策会议开幕当天）担保隔夜融资利率（SOFR）报3.91%，之前一天报3.91%。 上个交易日有效的联邦基金利率报3.89%，之前一天报3.89%。",
+      "time": "12-10 14:05",
+      "text": "“新美联储通讯社”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环比下降，核心通胀预计也将有所放缓，涨幅可能低于过去几个月的水平。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 22:11",
-      "text": "美联储：FOMC货币政策会议进入第二天。",
+      "time": "12-10 14:01",
+      "text": "小鹏汽车：小鹏GX正式迎来第40000台交付。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 22:10",
-      "text": "美国参议院Warren：呼吁美联储主席沃什公开与总统特朗普的通话内容。",
+      "time": "12-10 14:00",
+      "text": "我国新能源汽车月度新车销量占比持续提升",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 22:08",
-      "text": "港交所集团行政总裁陈翊庭：投资中国已成国际投资者的必选项",
+      "time": "12-10 13:47",
+      "text": "【科创半导体ETF华泰柏瑞成交额创新高】继科创半导体ETF华夏（588170）成交额创新高后，科创半导体ETF华泰柏瑞（588710）成交额超过54亿元也创下最高成交记录，此前最高为2026年11月30日的50.49亿元。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-10 13:45",
+      "text": "日本央行拟在12月会议上将利率上调至1.5%。（日经新闻）",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-10 13:41",
+      "text": "科创半导体ETF华夏（588170）午后成交额突破210亿元，刷新2026年11月30日创出的204.3亿元的历史天量，该ETF盘中一度涨超15%，现涨幅收窄至不足5%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-10 13:36",
+      "text": "台交所加权股价指数收涨0.64%，报38880.12点。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-09 22:05",
-      "text": "国际调解院与中国政府签署东道国协议",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-09 22:05",
-      "text": "“特斯拉劲敌”Rivian美股盘前涨3.7%。 该公司宣布，与优步（Uber）实现第二个投资里程碑，打算在2028年通过后者推出D2无人驾驶服务。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-09 22:03",
-      "text": "世卫报告说全球防控疟疾进展放缓",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-09 22:01",
-      "text": "乌克兰称乌欧美代表正在布鲁塞尔举行会谈",
+      "time": "12-10 13:34",
+      "text": "台积电美股夜盘下跌0.7%。",
       "important": false,
       "source": "华尔街见闻"
     }
   ],
   "headlines": [
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-09",
+      "source": "美联储货币政策"
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "date": "2026-12-09",
+      "source": "美联储货币政策"
+    },
     {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
@@ -162,18 +174,6 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
       "date": "2026-11-20",
       "source": "美联储官员讲话"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-      "date": "2026-11-18",
-      "source": "美联储货币政策"
-    },
-    {
-      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-      "date": "2026-11-12",
-      "source": "美联储货币政策"
     }
   ]
 }
