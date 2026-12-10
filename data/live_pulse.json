@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T14:05:34+08:00",
+  "updatedAt": "2026-12-10T14:15:02+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3653.43,
-      "changePct": 0.51,
+      "price": 3655.88,
+      "changePct": 0.57,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2333.87,
-      "changePct": 1.28,
+      "price": 2333.65,
+      "changePct": 1.27,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1395.15,
-      "changePct": 1.02,
+      "price": 1389.94,
+      "changePct": 0.65,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3549.95,
-      "changePct": 0.76,
+      "price": 3556.11,
+      "changePct": 0.94,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3804.7,
-      "changePct": 0.53,
+      "price": 3801.5,
+      "changePct": 0.44,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 160.94,
-      "changePct": 0,
+      "price": 160.95,
+      "changePct": 0.01,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 104.67,
-      "changePct": 0.02,
+      "price": 104.64,
+      "changePct": 0,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 48801,
-      "changePct": 2.75,
+      "price": 48660,
+      "changePct": 2.35,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1483.07,
-      "changePct": 4.55,
+      "price": 1480.41,
+      "changePct": 4.28,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.99,
-      "changePct": 2.45,
+      "price": 60.82,
+      "changePct": 1.9,
       "source": "CoinGecko"
     }
   },
@@ -90,9 +90,27 @@
   },
   "cnFlash": [
     {
+      "time": "12-10 14:13",
+      "text": "美国民主党拟成立AI特别委员会 为行业发展设监管护栏",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-10 14:07",
+      "text": "科创50涨幅收窄至1%以内，此前一度涨近7%，沪指、深成指、创业板指、北证50涨幅集体收窄。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-10 14:05",
+      "text": "标普将鸿海、工业富联评级上调至“A”，展望稳定。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
       "time": "12-10 14:05",
       "text": "“新美联储通讯社”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环比下降，核心通胀预计也将有所放缓，涨幅可能低于过去几个月的水平。",
-      "important": false,
+      "important": true,
       "source": "华尔街见闻"
     },
     {
@@ -117,24 +135,6 @@
       "time": "12-10 13:45",
       "text": "日本央行拟在12月会议上将利率上调至1.5%。（日经新闻）",
       "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-10 13:41",
-      "text": "科创半导体ETF华夏（588170）午后成交额突破210亿元，刷新2026年11月30日创出的204.3亿元的历史天量，该ETF盘中一度涨超15%，现涨幅收窄至不足5%。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-10 13:36",
-      "text": "台交所加权股价指数收涨0.64%，报38880.12点。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-10 13:34",
-      "text": "台积电美股夜盘下跌0.7%。",
-      "important": false,
       "source": "华尔街见闻"
     }
   ],
