@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T16:02:48+08:00",
+  "updatedAt": "2026-12-12T01:37:05+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -22,64 +22,64 @@
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3559.76,
-      "changePct": 0.3,
+      "price": 3560.25,
+      "changePct": 0.31,
       "source": "Tencent"
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 23334.34,
-      "changePct": -5.81,
+      "price": 23602.71,
+      "changePct": -2.41,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7046.57,
-      "changePct": -4.85,
+      "price": 7096.24,
+      "changePct": -2.75,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3716.9,
-      "changePct": -1.79,
+      "price": 3736.2,
+      "changePct": -1.28,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.2,
-      "changePct": 0.29,
+      "price": 161.35,
+      "changePct": 0.38,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 105.28,
-      "changePct": 0.61,
+      "price": 105.55,
+      "changePct": 0.87,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.93,
-      "changePct": -1.85,
+      "price": 4.88,
+      "changePct": -2.54,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46267,
-      "changePct": -4.52,
+      "price": 46787,
+      "changePct": -1.6,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1432.95,
-      "changePct": -3.25,
+      "price": 1440.02,
+      "changePct": -2.17,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 56.68,
-      "changePct": -6.49,
+      "price": 56.66,
+      "changePct": -4.26,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-11 16:02",
-      "text": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
+      "time": "12-12 01:33",
+      "text": "投资人查诺斯：AI顾虑将蔓延至新云（neoclouds）之外。（彭博电视）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 16:01",
-      "text": "欧洲斯托克50指数开盘跌1.8%，德国DAX指数跌1.8%，英国富时100指数跌1.4%，法国CAC 40指数跌1.6%。",
+      "time": "12-12 01:32",
+      "text": "避免美国政府停摆的草案在参议院扫清关键障碍",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 16:00",
-      "text": "现货黄金日内涨幅达0.5%，报3702.15美元/盎司。",
+      "time": "12-12 01:30",
+      "text": "法国总统马克龙：确认3月欧盟预算峰会无法被用于讨论（成员国的）预算。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 15:52",
-      "text": "世界黄金协会：金价或将创下十多年来最大跌幅",
+      "time": "12-12 01:25",
+      "text": "克里姆林宫：俄罗斯总统普京提议1月6-8日东正教圣诞节休战。 普京提议在12月15-16日左右进行换囚。 普京提议12月31日至1月2日休战。 普京发起与特朗普的通话，通话持续45分钟。（国际文传通讯社）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 15:46",
-      "text": "广西发行10年期一般债地方债，规模5.2000亿元，发行利率1.5500%，边际倍数1.04倍，倍数预期1.55； 广西发行20年期社会事业专项地方债，规模34.9300亿元，发行利率2.0400%，边际倍数1.87倍，倍数预期2.09； 广西发行30年期轨交专项地方债，规模28",
+      "time": "12-12 01:20",
+      "text": "秘鲁央行首席经济学家Adrian Armas：厄尔尼诺展望恐怕会造成通胀回归目标的时间被推后。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 15:45",
-      "text": "法国11月调和CPI环比终值 -0.8%，预期 -0.7%，初值 -0.7%。",
+      "time": "12-12 01:06",
+      "text": "特朗普称与普京达成节假日停火安排",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 15:45",
-      "text": "法国11月CPI同比终值 2.8%，预期 2.9%，初值 2.9%。",
-      "important": true,
+      "time": "12-12 01:05",
+      "text": "奥地利打算在2027年发行380亿-420亿欧元债券。",
+      "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 15:45",
-      "text": "法国11月调和CPI同比终值 3.1%，预期 3.2%，初值 3.2%。",
+      "time": "12-12 01:04",
+      "text": "铝合金夜盘收跌超3.1%",
       "important": false,
       "source": "华尔街见闻"
     }
