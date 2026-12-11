@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T21:48:40+08:00",
+  "updatedAt": "2026-12-11T09:03:55+08:00",
   "eventsCount": 65,
   "events": [
     {
@@ -967,8 +967,8 @@
       "id": "2026-12-fomc-cpi",
       "date": "2026-12-10",
       "dateDisplay": "2026-12-10 凌晨03:00 & 当晚",
-      "period": "2026-dec",
-      "status": "confirmed",
+      "period": "2026-past",
+      "status": "done",
       "category": "macro",
       "markets": [
         "美股",

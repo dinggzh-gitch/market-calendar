@@ -1,85 +1,85 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T14:15:02+08:00",
+  "updatedAt": "2026-12-11T09:03:54+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3655.88,
-      "changePct": 0.57,
+      "price": 3652.71,
+      "changePct": 0.49,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2333.65,
-      "changePct": 1.27,
+      "price": 2339.31,
+      "changePct": 1.52,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1389.94,
-      "changePct": 0.65,
+      "price": 1387.14,
+      "changePct": 0.44,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3556.11,
-      "changePct": 0.94,
+      "price": 3549.1,
+      "changePct": 0.74,
       "source": "Tencent"
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24063.38,
-      "changePct": -2.53,
+      "price": 23334.34,
+      "changePct": -5.81,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7258.07,
-      "changePct": -1.93,
+      "price": 7046.57,
+      "changePct": -4.85,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3801.5,
-      "changePct": 0.44,
+      "price": 3697.9,
+      "changePct": -2.3,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 160.95,
-      "changePct": 0.01,
+      "price": 161.55,
+      "changePct": 0.5,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 104.64,
-      "changePct": 0,
+      "price": 105.6,
+      "changePct": 0.92,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.94,
-      "changePct": -2.74,
+      "price": 4.93,
+      "changePct": -1.85,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 48660,
-      "changePct": 2.35,
+      "price": 47331,
+      "changePct": -4.72,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1480.41,
-      "changePct": 4.28,
+      "price": 1463.23,
+      "changePct": -2.07,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.82,
-      "changePct": 1.9,
+      "price": 58.62,
+      "changePct": -4.41,
       "source": "CoinGecko"
     }
   },
@@ -90,51 +90,51 @@
   },
   "cnFlash": [
     {
-      "time": "12-10 14:13",
-      "text": "美国民主党拟成立AI特别委员会 为行业发展设监管护栏",
+      "time": "12-11 09:02",
+      "text": "台湾证交所加权股价指数下跌4%至37,324.11点。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-10 14:07",
-      "text": "科创50涨幅收窄至1%以内，此前一度涨近7%，沪指、深成指、创业板指、北证50涨幅集体收窄。",
+      "time": "12-11 09:02",
+      "text": "MSCI亚太指数下跌2.1%至239.42点。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-10 14:05",
-      "text": "标普将鸿海、工业富联评级上调至“A”，展望稳定。",
+      "time": "12-11 09:00",
+      "text": "台湾证交所加权股价指数低开2.9%，报37,758.85点。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 09:00",
+      "text": "商品期货开盘，沪银主力合约跌超6%，钯跌近5%，铂跌超4%，沪锡、沪铝、铝合金、沪金、烧碱跌超2%。聚丙烯、聚乙烯、瓶片、丙烯、纸浆、多晶硅涨超2%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 09:00",
+      "text": "富时中国A50指数期货盘初跌0.82%，上一个交易日夜盘收跌0.81%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-10 14:05",
-      "text": "“新美联储通讯社”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环比下降，核心通胀预计也将有所放缓，涨幅可能低于过去几个月的水平。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-10 14:01",
-      "text": "小鹏汽车：小鹏GX正式迎来第40000台交付。",
+      "time": "12-11 08:47",
+      "text": "两市融资余额增加87.11亿元",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-10 14:00",
-      "text": "我国新能源汽车月度新车销量占比持续提升",
+      "time": "12-11 08:46",
+      "text": "日本财务大臣片山皋月：美日双方对日元一直处于被低估状态有着共同认知。 如有必要，将毫不犹豫地采取果断行动。 日元被低估不是好事。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-10 13:47",
-      "text": "【科创半导体ETF华泰柏瑞成交额创新高】继科创半导体ETF华夏（588170）成交额创新高后，科创半导体ETF华泰柏瑞（588710）成交额超过54亿元也创下最高成交记录，此前最高为2026年11月30日的50.49亿元。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-10 13:45",
-      "text": "日本央行拟在12月会议上将利率上调至1.5%。（日经新闻）",
-      "important": true,
+      "time": "12-11 08:42",
+      "text": "韩国12月1-10日出口同比增长83.4%，进口增长28.7%。",
+      "important": false,
       "source": "华尔街见闻"
     }
   ],
