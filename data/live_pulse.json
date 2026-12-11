@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T09:03:54+08:00",
+  "updatedAt": "2026-12-11T16:02:48+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3652.71,
-      "changePct": 0.49,
+      "price": 3629.1,
+      "changePct": -0.65,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2339.31,
-      "changePct": 1.52,
+      "price": 2316.96,
+      "changePct": -0.96,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1387.14,
-      "changePct": 0.44,
+      "price": 1347.97,
+      "changePct": -2.82,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3549.1,
-      "changePct": 0.74,
+      "price": 3559.76,
+      "changePct": 0.3,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3697.9,
-      "changePct": -2.3,
+      "price": 3716.9,
+      "changePct": -1.79,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.55,
-      "changePct": 0.5,
+      "price": 161.2,
+      "changePct": 0.29,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 105.6,
-      "changePct": 0.92,
+      "price": 105.28,
+      "changePct": 0.61,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47331,
-      "changePct": -4.72,
+      "price": 46267,
+      "changePct": -4.52,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1463.23,
-      "changePct": -2.07,
+      "price": 1432.95,
+      "changePct": -3.25,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.62,
-      "changePct": -4.41,
+      "price": 56.68,
+      "changePct": -6.49,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-11 09:02",
-      "text": "台湾证交所加权股价指数下跌4%至37,324.11点。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-11 09:02",
-      "text": "MSCI亚太指数下跌2.1%至239.42点。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-11 09:00",
-      "text": "台湾证交所加权股价指数低开2.9%，报37,758.85点。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-11 09:00",
-      "text": "商品期货开盘，沪银主力合约跌超6%，钯跌近5%，铂跌超4%，沪锡、沪铝、铝合金、沪金、烧碱跌超2%。聚丙烯、聚乙烯、瓶片、丙烯、纸浆、多晶硅涨超2%。",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-11 09:00",
-      "text": "富时中国A50指数期货盘初跌0.82%，上一个交易日夜盘收跌0.81%。",
+      "time": "12-11 16:02",
+      "text": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 08:47",
-      "text": "两市融资余额增加87.11亿元",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-11 08:46",
-      "text": "日本财务大臣片山皋月：美日双方对日元一直处于被低估状态有着共同认知。 如有必要，将毫不犹豫地采取果断行动。 日元被低估不是好事。",
+      "time": "12-11 16:01",
+      "text": "欧洲斯托克50指数开盘跌1.8%，德国DAX指数跌1.8%，英国富时100指数跌1.4%，法国CAC 40指数跌1.6%。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-11 08:42",
-      "text": "韩国12月1-10日出口同比增长83.4%，进口增长28.7%。",
+      "time": "12-11 16:00",
+      "text": "现货黄金日内涨幅达0.5%，报3702.15美元/盎司。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 15:52",
+      "text": "世界黄金协会：金价或将创下十多年来最大跌幅",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 15:46",
+      "text": "广西发行10年期一般债地方债，规模5.2000亿元，发行利率1.5500%，边际倍数1.04倍，倍数预期1.55； 广西发行20年期社会事业专项地方债，规模34.9300亿元，发行利率2.0400%，边际倍数1.87倍，倍数预期2.09； 广西发行30年期轨交专项地方债，规模28",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 15:45",
+      "text": "法国11月调和CPI环比终值 -0.8%，预期 -0.7%，初值 -0.7%。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 15:45",
+      "text": "法国11月CPI同比终值 2.8%，预期 2.9%，初值 2.9%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-11 15:45",
+      "text": "法国11月调和CPI同比终值 3.1%，预期 3.2%，初值 3.2%。",
       "important": false,
       "source": "华尔街见闻"
     }
