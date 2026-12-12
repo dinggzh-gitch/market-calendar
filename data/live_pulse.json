@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T01:37:05+08:00",
+  "updatedAt": "2026-12-12T16:11:59+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,117 +28,123 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 23602.71,
-      "changePct": -2.41,
+      "price": 23587.96,
+      "changePct": -2.48,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7096.24,
-      "changePct": -2.75,
+      "price": 7066.17,
+      "changePct": -3.16,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3736.2,
-      "changePct": -1.28,
+      "price": 3743.7,
+      "changePct": -1.09,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.35,
-      "changePct": 0.38,
+      "price": 161.37,
+      "changePct": 0.39,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 105.55,
-      "changePct": 0.87,
+      "price": 105.49,
+      "changePct": 0.82,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
       "price": 4.88,
-      "changePct": -2.54,
+      "changePct": -2.42,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46787,
-      "changePct": -1.6,
+      "price": 47499,
+      "changePct": 2.41,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1440.02,
-      "changePct": -2.17,
+      "price": 1459.41,
+      "changePct": 1.71,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 56.66,
-      "changePct": -4.26,
+      "price": 57.88,
+      "changePct": 1.73,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 5,
+    "value": 7,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-12 01:33",
-      "text": "投资人查诺斯：AI顾虑将蔓延至新云（neoclouds）之外。（彭博电视）",
+      "time": "12-12 16:08",
+      "text": "【塞尔维亚爆炸被曝多人死亡】路透社今天（12月12日）援引塞尔维亚内政部紧急情况部门负责人的话报道，首都贝尔格莱德西南郊区巴里奇地区的爆炸造成700人受伤，另有多人死亡。（CCTV国际时讯）",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:32",
-      "text": "避免美国政府停摆的草案在参议院扫清关键障碍",
-      "important": true,
-      "source": "华尔街见闻"
+      "time": "12-12 16:05",
+      "text": "亚马逊旗下Amazon.com Services LLC向美国国家公路交通安全管理局（NHTSA）提交召回申请，涉及1298辆美国车辆。",
+      "important": false,
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:30",
-      "text": "法国总统马克龙：确认3月欧盟预算峰会无法被用于讨论（成员国的）预算。",
+      "time": "12-12 16:03",
+      "text": "【受雨雪降温影响，秦岭峪口实施封闭管理，多景区临时闭园】新一轮雨雪降温天气来袭，陕西西安长安、临潼、鄠邑、蓝田等区县12月11日晚启动封山控峪，管控期限持续至本轮天气过程结束。除公务、救护、抢险等应急人员和车辆外，其他无关人员、车辆禁止进入山区。受天气影响，太平国家森林公园、终南",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:25",
-      "text": "克里姆林宫：俄罗斯总统普京提议1月6-8日东正教圣诞节休战。 普京提议在12月15-16日左右进行换囚。 普京提议12月31日至1月2日休战。 普京发起与特朗普的通话，通话持续45分钟。（国际文传通讯社）",
+      "time": "12-12 16:00",
+      "text": "【长春经银川至芒市航线开通 搭建东北通往滇西空中走廊】12月12日，长龙航空GJ8019航班搭载150余名旅客从银川河东国际机场起飞奔赴云南省德宏傣族景颇族自治州首府芒市，标志着长春-银川-芒市往返航线正式首航。宁夏机场公司携手长龙航空举办首航仪式，为顺利通航保驾护航，宁夏联通东",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:20",
-      "text": "秘鲁央行首席经济学家Adrian Armas：厄尔尼诺展望恐怕会造成通胀回归目标的时间被推后。",
+      "time": "12-12 15:59",
+      "text": "特斯拉：特斯拉FSD监督版登陆南美洲，该功能将很快在智利、哥伦比亚、乌拉圭和阿根廷推出。",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:06",
-      "text": "特朗普称与普京达成节假日停火安排",
+      "time": "12-12 15:58",
+      "text": "【2026年粤澳合作联席会议今日举行】2026年粤澳合作联席会议今日（12日）在横琴粤澳深度合作区举行，澳门特区行政长官岑浩辉和广东省省长孟凡利分别率领两地政府代表团出席会议。双方回顾在粤澳两地政府共同努力下，粤澳协同发展取得阶段性成果，粤港澳大湾区建设稳步迈向高质量发展，一批标",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:05",
-      "text": "奥地利打算在2027年发行380亿-420亿欧元债券。",
+      "time": "12-12 15:58",
+      "text": "【塞尔维亚爆炸已致600多人受伤】今天（12月12日），塞尔维亚看守政府卫生部通报称，首都贝尔格莱德西南郊区巴里奇地区发生爆炸后，已有600多名伤者在各医疗中心接受救治。贝尔格莱德的各医疗机构启动了紧急工作模式，以确保所有受伤人员都能得到及时和妥善的医疗救助。（CCTV国际时讯）",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-12 01:04",
-      "text": "铝合金夜盘收跌超3.1%",
+      "time": "12-12 15:57",
+      "text": "安盛香港和澳门：事件未影响我们的客户服务，服务照常进行。",
       "important": false,
-      "source": "华尔街见闻"
+      "source": "新浪7×24"
     }
   ],
   "headlines": [
+    {
+      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "date": "2026-12-11",
+      "source": "美联储官员讲话"
+    },
     {
       "title": "Federal Reserve issues FOMC statement",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -166,12 +172,6 @@
     {
       "title": "Cook, The U.S. Economy in Global Context",
       "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "date": "2026-11-20",
-      "source": "美联储官员讲话"
-    },
-    {
-      "title": "Waller, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
       "date": "2026-11-20",
       "source": "美联储官员讲话"
     }
