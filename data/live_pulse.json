@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T17:09:34+08:00",
+  "updatedAt": "2026-12-13T09:47:51+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47593,
-      "changePct": 2.56,
+      "price": 47806,
+      "changePct": 0.88,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1464.63,
-      "changePct": 1.93,
+      "price": 1464.95,
+      "changePct": 0.63,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.82,
-      "changePct": 1.89,
+      "price": 57.35,
+      "changePct": -0.46,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-12 16:20",
-      "text": "多家追觅系公司股权遭冻结，追觅回应：属诉讼保全，不影响经营",
+      "time": "12-13 09:46",
+      "text": "普京将以视频方式出席G20会议",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 16:14",
-      "text": "塞尔维亚首都郊区爆炸致人员死亡 700多人受伤",
+      "time": "12-13 09:08",
+      "text": "华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 15:53",
-      "text": "四川电网首次对直流控制保护系统实施改造",
+      "time": "12-13 08:43",
+      "text": "俄罗斯副外长：欧洲若不改变 俄欧关系无法回到过去",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 15:30",
-      "text": "英国宣布紧急调查公民信息可能遭泄露事件",
+      "time": "12-13 08:42",
+      "text": "以色列总理任命新任驻美大使",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 15:22",
-      "text": "农业农村部：抓实农业基础研究、关键核心技术攻关和技术集成推广",
+      "time": "12-13 08:42",
+      "text": "也门胡塞武装称对沙特实施五次军事行动",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 15:08",
-      "text": "供应压力仍存，本周生猪均价继续下探",
+      "time": "12-13 08:41",
+      "text": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 15:01",
-      "text": "中信证券：对美股科技股持谨慎的观点",
+      "time": "12-13 08:40",
+      "text": "特朗普签署短期拨款法案 避免美国政府停摆",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-12 14:26",
-      "text": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全。（英国金融时报）",
+      "time": "12-13 08:39",
+      "text": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
       "important": false,
       "source": "华尔街见闻"
     }

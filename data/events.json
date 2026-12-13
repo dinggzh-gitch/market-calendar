@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T09:03:55+08:00",
+  "updatedAt": "2026-12-13T09:47:52+08:00",
   "eventsCount": 65,
   "events": [
     {
@@ -1021,8 +1021,8 @@
       "id": "2026-12-cewc",
       "date": "2026-12-12",
       "dateDisplay": "2026-12月上中旬（待官宣）",
-      "period": "2026-dec",
-      "status": "habit",
+      "period": "2026-past",
+      "status": "done",
       "category": "policy",
       "markets": [
         "A股"
