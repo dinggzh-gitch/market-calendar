@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T09:47:51+08:00",
+  "updatedAt": "2026-12-13T14:23:57+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -41,7 +41,7 @@
     "gold": {
       "name": "COMEX黄金",
       "price": 3743.7,
-      "changePct": -1.09,
+      "changePct": -1.41,
       "source": "Yahoo"
     },
     "usdjpy": {
@@ -53,7 +53,7 @@
     "dxy": {
       "name": "美元指数",
       "price": 105.49,
-      "changePct": 0.82,
+      "changePct": 0.72,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47806,
-      "changePct": 0.88,
+      "price": 48536,
+      "changePct": 2,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1464.95,
-      "changePct": 0.63,
+      "price": 1491.02,
+      "changePct": 2.08,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.35,
-      "changePct": -0.46,
+      "price": 58.09,
+      "changePct": 0.15,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-13 09:46",
-      "text": "普京将以视频方式出席G20会议",
+      "time": "12-13 14:01",
+      "text": "香港2027至28年度财政预算案展开公众咨询",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 09:08",
-      "text": "华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模",
+      "time": "12-13 13:55",
+      "text": "王兴减持理想超1866万股，黄峥拟减持拼多多380万股",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 08:43",
-      "text": "俄罗斯副外长：欧洲若不改变 俄欧关系无法回到过去",
+      "time": "12-13 13:18",
+      "text": "胡塞武装称也门一水泥厂遭沙特多次空袭",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 08:42",
-      "text": "以色列总理任命新任驻美大使",
+      "time": "12-13 13:17",
+      "text": "海南省人民医院完成省内首批全侵入式脑机接口植入手术",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 08:42",
-      "text": "也门胡塞武装称对沙特实施五次军事行动",
+      "time": "12-13 13:14",
+      "text": "沙特主导联军称拦截并摧毁一架无人机",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 08:41",
-      "text": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
+      "time": "12-13 11:46",
+      "text": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 08:40",
-      "text": "特朗普签署短期拨款法案 避免美国政府停摆",
+      "time": "12-13 11:46",
+      "text": "拓展临近空间应用，国产新型太阳能无人机亮相航展",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 08:39",
-      "text": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+      "time": "12-13 10:52",
+      "text": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
       "important": false,
       "source": "华尔街见闻"
     }
