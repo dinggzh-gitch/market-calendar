@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T09:47:52+08:00",
+  "updatedAt": "2026-12-14T14:03:03+08:00",
   "eventsCount": 65,
   "events": [
     {
@@ -913,8 +913,8 @@
       "date": "2026-12-07",
       "endDate": "2026-12-13",
       "dateDisplay": "2026-12-07 ~ 13",
-      "period": "2026-dec",
-      "status": "confirmed",
+      "period": "2026-past",
+      "status": "done",
       "category": "tech",
       "markets": [
         "A股"

@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T23:30:22+08:00",
+  "updatedAt": "2026-12-14T14:03:02+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3629.1,
-      "changePct": -0.65,
+      "price": 3631.33,
+      "changePct": 0.06,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2316.96,
-      "changePct": -0.96,
+      "price": 2313.95,
+      "changePct": -0.13,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1347.97,
-      "changePct": -2.82,
+      "price": 1323.47,
+      "changePct": -1.82,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3560.25,
-      "changePct": 0.31,
+      "price": 3608.5,
+      "changePct": 1.36,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3743.7,
-      "changePct": -1.41,
+      "price": 3727,
+      "changePct": -1.97,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.37,
-      "changePct": 0.39,
+      "price": 161.55,
+      "changePct": 0.76,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 105.49,
-      "changePct": 0.72,
+      "price": 105.52,
+      "changePct": 0.84,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,74 +66,74 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47865,
-      "changePct": -0.61,
+      "price": 47478,
+      "changePct": -2.01,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1480.85,
-      "changePct": 0.49,
+      "price": 1478.5,
+      "changePct": -0.66,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.54,
-      "changePct": -0.73,
+      "price": 57.97,
+      "changePct": -0.14,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 7,
+    "value": 6,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-13 22:09",
-      "text": "美国贸易代表格里尔：我们已为G20峰会敲定了一些贸易协议。 越南将把所有美国商品的关税降至零。",
+      "time": "12-14 14:02",
+      "text": "日本首相高市早苗：能够维持市场信任的债券发行规模。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 22:05",
-      "text": "冻雨＋暴雪！湖南进入低温雨雪冰冻天气模式",
+      "time": "12-14 13:47",
+      "text": "国债期货午后拉升，30年期主力合约盘中涨0.30%，10年期涨0.10%，5年期涨0.06%，2年期涨0.03%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 22:00",
-      "text": "特朗普定于12月16日出席商业峰会并与科技公司首席执行官会面。 特朗普在结束与CEO的会面后，将紧接着接待外国领导人到访。（福克斯新闻）",
+      "time": "12-14 13:42",
+      "text": "欧盟准备好与以色列“重启”关系",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 21:45",
-      "text": "哥伦比亚东北部发生无人机袭击事件 致6名军人死亡",
+      "time": "12-14 13:40",
+      "text": "A股三大指数集体翻绿，科创50指数午后跌超2%，摩尔线程跌超7%，华海清科、盛科通信、华虹宏力均下挫。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-14 13:35",
+      "text": "台交所加权股价指数收涨0.58%，报37028.17点。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 21:35",
-      "text": "媒体组织呼吁以色列允许记者进入加沙",
+      "time": "12-14 13:35",
+      "text": "山东发布软件产业新计划：五年培育省级首版次高端软件1000个以上",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 21:14",
-      "text": "以色列外长称将履行加沙停火计划",
+      "time": "12-14 13:29",
+      "text": "创业板指午后翻绿，早盘一度涨近1.5%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-13 20:59",
-      "text": "国家粮食和物资储备局向河南、湖北、湖南调运1.5万件中央救灾物资",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-13 20:59",
-      "text": "农业农村部部署推进应对超强厄尔尼诺夺农业丰收行动",
+      "time": "12-14 13:18",
+      "text": "A股电力板块午后持续走高，闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停，西昌电力、华银电力、乐山电力、立新能源等涨超5%。",
       "important": false,
       "source": "华尔街见闻"
     }
