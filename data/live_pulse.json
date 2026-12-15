@@ -1,139 +1,139 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T14:23:25+08:00",
+  "updatedAt": "2026-12-15T12:28:09+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3637.49,
-      "changePct": 0.23,
+      "price": 3626.56,
+      "changePct": -0.17,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2318.32,
-      "changePct": 0.06,
+      "price": 2309.35,
+      "changePct": -0.57,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1330.86,
-      "changePct": -1.27,
+      "price": 1341.51,
+      "changePct": 0.63,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3627.65,
-      "changePct": 1.89,
+      "price": 3576.04,
+      "changePct": -1.56,
       "source": "Tencent"
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 23587.96,
-      "changePct": -2.48,
+      "price": 23308.75,
+      "changePct": -2.17,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7066.17,
-      "changePct": -3.16,
+      "price": 6984.58,
+      "changePct": -3.29,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3728.7,
-      "changePct": -1.92,
+      "price": 3718.9,
+      "changePct": -2.18,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.57,
-      "changePct": 0.78,
+      "price": 161.75,
+      "changePct": 0.64,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 105.56,
-      "changePct": 0.87,
+      "price": 105.95,
+      "changePct": 1.24,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.88,
-      "changePct": -2.42,
+      "price": 4.86,
+      "changePct": -2.9,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47493,
-      "changePct": -2.17,
+      "price": 44769,
+      "changePct": -5.19,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1482.4,
-      "changePct": -0.59,
+      "price": 1375.29,
+      "changePct": -6.39,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.1,
-      "changePct": 0.06,
+      "price": 55.02,
+      "changePct": -4.74,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 6,
+    "value": 5,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-14 14:21",
-      "text": "印度最大航空公司IndiGo取消12%的航班 受微软Azure存储服务故障影响",
+      "time": "12-15 12:14",
+      "text": "广东发行10年期一般债地方债，规模25.9900亿元，发行利率1.5300%，边际倍数2.36倍，倍数预期1.53； 广东发行20年期普通专项地方债，规模1.1900亿元，发行利率1.9700%，边际倍数1.34倍，倍数预期1.99； 广东发行20年期普通专项地方债，规模47.4",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-14 14:20",
-      "text": "Meta旗下Instagram、Facebook和WhatsApp出现大范围服务中断",
+      "time": "12-15 12:12",
+      "text": "韩国首尔综指日内跌幅扩大至4%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-15 11:44",
+      "text": "沙特与美国敲定240亿美元军购协议，购买48架F-35战机",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-14 14:18",
-      "text": "摩根士丹利放弃对土耳其银行股的战术性看多观点。",
+      "time": "12-15 11:42",
+      "text": "韩元兑美元跌幅扩大至1%，表现逊于其他亚洲新兴市场货币。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-14 14:17",
-      "text": "中国大模型调用量连续33周霸榜，Token价格一年下降了84%",
+      "time": "12-15 11:31",
+      "text": "上证指数早盘收报3626.56点，跌0.17%。 深证成指早盘收报10704.92点，跌0.41%。 创业板指早盘收报2309.35点，跌0.57%。 沪深300早盘收报3983.97点，跌0.36%。 科创50早盘收报1341.51点，涨0.63%。 中证500早盘收报6531",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-14 14:12",
-      "text": "美越料于周一签署贸易协议 越南寻求避免35%的高关税",
+      "time": "12-15 11:30",
+      "text": "12月15日午间收评：创业板指半日跌0.57%，机器人概念股集体走强",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-15 11:30",
+      "text": "机构：预计2027年第二季度Mobile NAND将迎来价格拐点",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-14 14:09",
-      "text": "港股智谱午后拉升，现涨超9%。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-14 14:09",
-      "text": "SAP ERP私有云上线阿里云",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-14 14:08",
-      "text": "日本国会批准消费税下调计划 高市早苗兑现关键政策承诺",
+      "time": "12-15 11:30",
+      "text": "国债期货早盘收盘，30年期主力合约跌0.07%，10年期主力合约涨0.01%，5年期主力合约涨0.01%，2年期主力合约涨0.01%。",
       "important": false,
       "source": "华尔街见闻"
     }
