@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T12:28:09+08:00",
+  "updatedAt": "2026-12-15T20:38:31+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3626.56,
-      "changePct": -0.17,
+      "price": 3627.56,
+      "changePct": -0.14,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2309.35,
-      "changePct": -0.57,
+      "price": 2329.16,
+      "changePct": 0.28,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1341.51,
-      "changePct": 0.63,
+      "price": 1343.8,
+      "changePct": 0.8,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3576.04,
-      "changePct": -1.56,
+      "price": 3596.52,
+      "changePct": -1,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3718.9,
-      "changePct": -2.18,
+      "price": 3724.9,
+      "changePct": -0.56,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.75,
-      "changePct": 0.64,
+      "price": 162,
+      "changePct": 0.79,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 105.95,
-      "changePct": 1.24,
+      "price": 106.07,
+      "changePct": 0.37,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 44769,
-      "changePct": -5.19,
+      "price": 45758,
+      "changePct": -2.16,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1375.29,
-      "changePct": -6.39,
+      "price": 1401.62,
+      "changePct": -3.32,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 55.02,
-      "changePct": -4.74,
+      "price": 56.33,
+      "changePct": -1.48,
       "source": "CoinGecko"
     }
   },
@@ -90,55 +90,61 @@
   },
   "cnFlash": [
     {
-      "time": "12-15 12:14",
-      "text": "广东发行10年期一般债地方债，规模25.9900亿元，发行利率1.5300%，边际倍数2.36倍，倍数预期1.53； 广东发行20年期普通专项地方债，规模1.1900亿元，发行利率1.9700%，边际倍数1.34倍，倍数预期1.99； 广东发行20年期普通专项地方债，规模47.4",
+      "time": "12-15 20:37",
+      "text": "DeepSeek再次出现API部分中断，服务现已恢复",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 12:12",
-      "text": "韩国首尔综指日内跌幅扩大至4%。",
+      "time": "12-15 20:30",
+      "text": "美国银行调查：投资者情绪远未达到通常预示股市见底的悲观水平",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-15 20:27",
+      "text": "多家银行美元存款利率接近5%",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-15 20:17",
+      "text": "【宇树科技：拟使用不超35亿元闲置募集资金进行阶段性现金管理】宇树科技公告，公司募投项目拟分二至三年投入，计划使用不超过35亿元的部分闲置募集资金(含超募资金)进行现金管理，用于购买安全性高、流动性好的保本型产品，产品期限不超过12个月。该事项已获董事会审议通过，无需提交股东会审",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 11:44",
-      "text": "沙特与美国敲定240亿美元军购协议，购买48架F-35战机",
+      "time": "12-15 20:09",
+      "text": "桥水全天候策略遇“冷风”",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 11:42",
-      "text": "韩元兑美元跌幅扩大至1%，表现逊于其他亚洲新兴市场货币。",
+      "time": "12-15 20:08",
+      "text": "京东集团：向Ceconomy AG作出公开退市收购要约",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 11:31",
-      "text": "上证指数早盘收报3626.56点，跌0.17%。 深证成指早盘收报10704.92点，跌0.41%。 创业板指早盘收报2309.35点，跌0.57%。 沪深300早盘收报3983.97点，跌0.36%。 科创50早盘收报1341.51点，涨0.63%。 中证500早盘收报6531",
+      "time": "12-15 20:03",
+      "text": "BP预计2027年资本支出约140亿至150亿美元，2027—2030年资本支出为130亿至150亿美元。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 11:30",
-      "text": "12月15日午间收评：创业板指半日跌0.57%，机器人概念股集体走强",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-15 11:30",
-      "text": "机构：预计2027年第二季度Mobile NAND将迎来价格拐点",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-15 11:30",
-      "text": "国债期货早盘收盘，30年期主力合约跌0.07%，10年期主力合约涨0.01%，5年期主力合约涨0.01%，2年期主力合约涨0.01%。",
+      "time": "12-15 20:03",
+      "text": "日本鸡蛋价格涨至有统计以来最高值",
       "important": false,
       "source": "华尔街见闻"
     }
   ],
   "headlines": [
+    {
+      "title": "Bowman, Introductory Remarks",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+      "date": "2026-12-15",
+      "source": "美联储官员讲话"
+    },
     {
       "title": "Cook, Continuous Improvement in Financial Stability Analysis",
       "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
@@ -168,12 +174,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-24",
       "source": "美联储货币政策"
-    },
-    {
-      "title": "Cook, The U.S. Economy in Global Context",
-      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-      "date": "2026-11-20",
-      "source": "美联储官员讲话"
     }
   ]
 }
