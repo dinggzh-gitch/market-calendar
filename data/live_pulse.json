@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T21:09:34+08:00",
+  "updatedAt": "2026-12-17T06:01:50+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,58 +28,58 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 23106.43,
-      "changePct": -3.83,
+      "price": 23448.5,
+      "changePct": -2.56,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 6893.46,
-      "changePct": -5.01,
+      "price": 6974.08,
+      "changePct": -3.91,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3679.1,
-      "changePct": -1.73,
+      "price": 3678.2,
+      "changePct": -1.75,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.01,
-      "changePct": 0.57,
+      "price": 162.15,
+      "changePct": 0.65,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.3,
-      "changePct": 0.74,
+      "price": 106.58,
+      "changePct": 1.02,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.84,
-      "changePct": -1.99,
+      "price": 4.89,
+      "changePct": -0.69,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 43980,
-      "changePct": -3.95,
+      "price": 43918,
+      "changePct": -2.58,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1373.25,
-      "changePct": -1.9,
+      "price": 1349.01,
+      "changePct": -3.31,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 55.15,
-      "changePct": -1.88,
+      "price": 53.97,
+      "changePct": -2.55,
       "source": "CoinGecko"
     }
   },
@@ -90,55 +90,61 @@
   },
   "cnFlash": [
     {
-      "time": "12-16 21:09",
-      "text": "AppLovin美股盘前涨幅收窄至1.5%，公司此前拟以每股27.50美元收购Criteo。",
+      "time": "12-17 05:58",
+      "text": "周三（12月16日）纽约尾盘，现货黄金跌1.17%，报3658.58美元/盎司，亚太盘初以来持续下挫、北京时间00:36跌至3613.67美元（逼近11月25日底部3426.77美元），之后有所回升。 现货白银跌0.9%，报42.4293美元/盎司，00:36曾跌至41.3650",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 21:03",
-      "text": "沙特财富基金将EA并入Savvy，打造游戏巨头。（彭博）",
+      "time": "12-17 05:53",
+      "text": "明晟公司MSCI新兴市场股票指数涨0.3%，发展中国家外汇指数跌0.1%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 21:02",
-      "text": "数据及人工智能公司Databricks正以2360亿美元估值融资40亿美元。（华尔街日报）",
+      "time": "12-17 05:45",
+      "text": "美国财政部正研究如何回应巴西的新版数字税。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 21:01",
-      "text": "夜盘期货开盘，液化石油气涨逾3%，燃油、低硫燃油、原油、沥青、甲醇涨逾2%，纯苯、聚乙烯、棕榈油涨逾1%。",
+      "time": "12-17 05:45",
+      "text": "新西兰三季度GDP同比 1.7%，预期 2.1%，前值 2.6%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 05:45",
+      "text": "新西兰三季度GDP季环比 0.3%，预期 0.5%，前值 0.2%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 05:29",
+      "text": "美国财长：不担心AI建设热潮引发债务或金融稳定问题",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 21:01",
-      "text": "波罗的海干散货指数跌0.93%，至3193点。",
+      "time": "12-17 05:23",
+      "text": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。 尽管如此，美联储前景的明朗化或对终端利率的信心，最终应该会让货币市场基金有信心重新拉长其久期。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 21:00",
-      "text": "Ramp在Coatue领投的融资轮中估值达到780亿美元。（彭博）",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-16 20:59",
-      "text": "美国四州联合起诉OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-16 20:49",
-      "text": "法国总统马克龙：必须努力将停火转化为可持续的休战。",
+      "time": "12-17 05:22",
+      "text": "富国银行：美国国债增发背景下，一季度或现融资摩擦",
       "important": false,
       "source": "华尔街见闻"
     }
   ],
   "headlines": [
+    {
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "date": "2026-12-16",
+      "source": "美联储官员讲话"
+    },
     {
       "title": "Bowman, Introductory Remarks",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
@@ -162,12 +168,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "date": "2026-12-09",
       "source": "美联储货币政策"
-    },
-    {
-      "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-      "date": "2026-11-25",
-      "source": "美联储官员讲话"
     },
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
