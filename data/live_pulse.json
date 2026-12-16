@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T15:41:19+08:00",
+  "updatedAt": "2026-12-16T21:09:34+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -22,8 +22,8 @@
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3555.47,
-      "changePct": -1.14,
+      "price": 3556.93,
+      "changePct": -1.1,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3705.6,
-      "changePct": -1.02,
+      "price": 3679.1,
+      "changePct": -1.73,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.03,
-      "changePct": 0.58,
+      "price": 162.01,
+      "changePct": 0.57,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.05,
-      "changePct": 0.51,
+      "price": 106.3,
+      "changePct": 0.74,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 44201,
-      "changePct": -0.17,
+      "price": 43980,
+      "changePct": -3.95,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1390.78,
-      "changePct": 1.63,
+      "price": 1373.25,
+      "changePct": -1.9,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 55.35,
-      "changePct": 0.29,
+      "price": 55.15,
+      "changePct": -1.88,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-16 15:38",
-      "text": "上海市新增12款已完成备案的生成式人工智能服务",
+      "time": "12-16 21:09",
+      "text": "AppLovin美股盘前涨幅收窄至1.5%，公司此前拟以每股27.50美元收购Criteo。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:38",
-      "text": "外交部：中方将建设新兴技术治理联合研究中心",
+      "time": "12-16 21:03",
+      "text": "沙特财富基金将EA并入Savvy，打造游戏巨头。（彭博）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:37",
-      "text": "外交部：中美应维护双方经贸关系稳定发展态势",
+      "time": "12-16 21:02",
+      "text": "数据及人工智能公司Databricks正以2360亿美元估值融资40亿美元。（华尔街日报）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:35",
-      "text": "火山引擎谭待谈办公Agent竞争：接入飞书不等于深度协作",
+      "time": "12-16 21:01",
+      "text": "夜盘期货开盘，液化石油气涨逾3%，燃油、低硫燃油、原油、沥青、甲醇涨逾2%，纯苯、聚乙烯、棕榈油涨逾1%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:35",
-      "text": "香港高院驳回普华永道国际剔除被告申请的上诉许可",
+      "time": "12-16 21:01",
+      "text": "波罗的海干散货指数跌0.93%，至3193点。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:33",
-      "text": "媒体报道称特朗普致力于深化与中方领导人关系，外交部：没有更多信息可补充",
+      "time": "12-16 21:00",
+      "text": "Ramp在Coatue领投的融资轮中估值达到780亿美元。（彭博）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:32",
-      "text": "外交部：保护能源基础设施是国际社会的共同责任",
+      "time": "12-16 20:59",
+      "text": "美国四州联合起诉OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-16 15:20",
-      "text": "澳元跌至18个月低点 对冲基金押注还有进一步下行空间",
+      "time": "12-16 20:49",
+      "text": "法国总统马克龙：必须努力将停火转化为可持续的休战。",
       "important": false,
       "source": "华尔街见闻"
     }
