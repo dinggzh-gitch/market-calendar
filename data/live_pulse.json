@@ -1,139 +1,139 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T20:38:31+08:00",
+  "updatedAt": "2026-12-16T09:52:48+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3627.56,
-      "changePct": -0.14,
+      "price": 3614.28,
+      "changePct": -0.37,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2329.16,
-      "changePct": 0.28,
+      "price": 2308.99,
+      "changePct": -0.87,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1343.8,
-      "changePct": 0.8,
+      "price": 1331.25,
+      "changePct": -0.93,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3596.52,
-      "changePct": -1,
+      "price": 3510.36,
+      "changePct": -2.4,
       "source": "Tencent"
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 23308.75,
-      "changePct": -2.17,
+      "price": 23106.43,
+      "changePct": -3.83,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 6984.58,
-      "changePct": -3.29,
+      "price": 6893.46,
+      "changePct": -5.01,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3724.9,
-      "changePct": -0.56,
+      "price": 3706.6,
+      "changePct": -1.05,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162,
-      "changePct": 0.79,
+      "price": 161.7,
+      "changePct": 0.38,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.07,
-      "changePct": 0.37,
+      "price": 105.83,
+      "changePct": 0.16,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.86,
-      "changePct": -2.9,
+      "price": 4.84,
+      "changePct": -1.99,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45758,
-      "changePct": -2.16,
+      "price": 44474,
+      "changePct": -2.56,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1401.62,
-      "changePct": -3.32,
+      "price": 1384.65,
+      "changePct": -0.46,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 56.33,
-      "changePct": -1.48,
+      "price": 54.98,
+      "changePct": -1.18,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 5,
+    "value": 6,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-15 20:37",
-      "text": "DeepSeek再次出现API部分中断，服务现已恢复",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-15 20:30",
-      "text": "美国银行调查：投资者情绪远未达到通常预示股市见底的悲观水平",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-15 20:27",
-      "text": "多家银行美元存款利率接近5%",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-15 20:17",
-      "text": "【宇树科技：拟使用不超35亿元闲置募集资金进行阶段性现金管理】宇树科技公告，公司募投项目拟分二至三年投入，计划使用不超过35亿元的部分闲置募集资金(含超募资金)进行现金管理，用于购买安全性高、流动性好的保本型产品，产品期限不超过12个月。该事项已获董事会审议通过，无需提交股东会审",
+      "time": "12-16 09:37",
+      "text": "创业板指跌超1%。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 20:09",
-      "text": "桥水全天候策略遇“冷风”",
+      "time": "12-16 09:35",
+      "text": "恒生科技指数日内跌幅扩大至2%，蔚来跌7%，百度、比亚迪股份跌4%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-16 09:30",
+      "text": "A股华为算力概念继续调整，常山北明、浙大网新、荣联科技2连跌停，云鼎科技、直真科技、天源迪科、创意信息跟跌。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 20:08",
-      "text": "京东集团：向Ceconomy AG作出公开退市收购要约",
+      "time": "12-16 09:29",
+      "text": "国债期货开盘，30年期主力合约涨0.28%，10年期主力合约涨0.07%，5年期主力合约涨0.04%，2年期主力合约涨0.02%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 20:03",
-      "text": "BP预计2027年资本支出约140亿至150亿美元，2027—2030年资本支出为130亿至150亿美元。",
+      "time": "12-16 09:25",
+      "text": "上证指数开盘报3608.43点，跌0.53%。 深证成指开盘报10694.15点，跌0.72%。 创业板指开盘报2309.03点，跌0.86%。 沪深300开盘报3967.76点，跌0.59%。 科创50开盘报1331.11点，跌0.94%。 中证500开盘报6523.94点，跌",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-15 20:03",
-      "text": "日本鸡蛋价格涨至有统计以来最高值",
+      "time": "12-16 09:23",
+      "text": "中国央行公开市场开展535亿元隔夜逆回购操作，操作利率1.25%。 中国央行公开市场今日净回笼1,280亿元人民币。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-16 09:21",
+      "text": "恒指低开1.44%，报21807.98点；恒生科技指数跌1.45%。比亚迪电子、万国数据跌超3%，小鹏集团、蔚来、百度等跌超2%。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-16 09:21",
+      "text": "中国10年期国债收益率续创新低",
       "important": false,
       "source": "华尔街见闻"
     }
