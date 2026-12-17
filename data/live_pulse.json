@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T07:01:28+08:00",
+  "updatedAt": "2026-12-17T12:35:26+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3622.14,
-      "changePct": -0.15,
+      "price": 3617.75,
+      "changePct": -0.12,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2359.21,
-      "changePct": 1.29,
+      "price": 2363.88,
+      "changePct": 0.2,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1343.79,
-      "changePct": 0,
+      "price": 1337.83,
+      "changePct": -0.44,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3556.93,
-      "changePct": -1.1,
+      "price": 3550.27,
+      "changePct": -0.19,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3676.5,
-      "changePct": -1.8,
+      "price": 3700.8,
+      "changePct": -1.15,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.22,
-      "changePct": 0.7,
+      "price": 162.16,
+      "changePct": 0.37,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.57,
-      "changePct": 1,
+      "price": 106.49,
+      "changePct": 0.93,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,74 +66,74 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 43936,
-      "changePct": -2.43,
+      "price": 45017,
+      "changePct": 0.06,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1354.82,
-      "changePct": -3.26,
+      "price": 1396.95,
+      "changePct": -0.64,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 54.4,
-      "changePct": -2.25,
+      "price": 55.51,
+      "changePct": -0.62,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 6,
+    "value": 8,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-17 06:57",
-      "text": "Robinhood申请在美国成为国家信托银行",
+      "time": "12-17 12:30",
+      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 12:27",
+      "text": "SpaceX：锁定期豁免适用于转入“特朗普账户”（Trump Accounts）账户的股份，锁定期豁免将于12月18日生效；马斯克将为12月31日前认领的每个账户出资提供1股。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 06:55",
-      "text": "分析称多重积极信号汇聚，A股有望迎来跨年行情",
+      "time": "12-17 11:51",
+      "text": "壁仞科技刘扬：国产GPU迈过能用门槛，交付成新分水岭",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 06:55",
-      "text": "美国：与哥伦比亚完成对等贸易协议磋商。 哥伦比亚将对美方农产品出口撤销非关税壁垒。 哥伦比亚承诺简化美国药品和医疗器械出口的监管审批流程。",
+      "time": "12-17 11:32",
+      "text": "日本预计2027财年将新发行约40万亿日元国债。（彭博）",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 11:31",
+      "text": "上证指数早盘收报3617.75点，跌0.12%。 深证成指早盘收报10823.90点，涨0.16%。 创业板指早盘收报2363.88点，涨0.20%。 沪深300早盘收报3995.62点，涨0.01%。 科创50早盘收报1337.83点，跌0.44%。 中证500早盘收报6559",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 06:53",
-      "text": "哥伦比亚总统Abelardo de la Espriella：美国将对我国鲜花等某些商品取消12.5%的关税。",
+      "time": "12-17 11:30",
+      "text": "12月17日午间收评：创业板指冲高回落涨0.2%，消费电子、网络安全概念走强",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 11:30",
+      "text": "重阳投资王庆：当下机会明显大于风险，2027年应转为“纺锤策略”",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 06:48",
-      "text": "支付牌照缩至150张，年内13家机构“离场”",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-17 06:40",
-      "text": "头部险企透露2027年布局主线：向“新”发力，向“安”聚焦，向“老”深耕",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-17 06:39",
-      "text": "A股半导体主题ETF突破2000亿元，设备赛道资金与景气度共振",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-17 06:38",
-      "text": "产业趋势向好叠加资金助推，机构看好国产自主可控板块",
+      "time": "12-17 11:30",
+      "text": "国债期货早盘收盘，30年期主力合约与昨日持平，10年期主力合约涨0.07%，5年期主力合约涨0.05%，2年期主力合约涨0.02%。",
       "important": false,
       "source": "华尔街见闻"
     }
