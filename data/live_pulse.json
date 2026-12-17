@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T12:35:26+08:00",
+  "updatedAt": "2026-12-17T20:20:29+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3617.75,
-      "changePct": -0.12,
+      "price": 3616.04,
+      "changePct": -0.17,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2363.88,
-      "changePct": 0.2,
+      "price": 2366.47,
+      "changePct": 0.31,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1337.83,
-      "changePct": -0.44,
+      "price": 1340.12,
+      "changePct": -0.27,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3550.27,
-      "changePct": -0.19,
+      "price": 3553.97,
+      "changePct": -0.08,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3700.8,
-      "changePct": -1.15,
+      "price": 3699.1,
+      "changePct": 0.26,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.16,
-      "changePct": 0.37,
+      "price": 161.85,
+      "changePct": 0.18,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.49,
-      "changePct": 0.93,
+      "price": 106.35,
+      "changePct": 0.4,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45017,
-      "changePct": 0.06,
+      "price": 45714,
+      "changePct": 4.08,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1396.95,
-      "changePct": -0.64,
+      "price": 1437.33,
+      "changePct": 5.09,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 55.51,
-      "changePct": -0.62,
+      "price": 57.11,
+      "changePct": 3.61,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-17 12:30",
-      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "time": "12-17 20:15",
+      "text": "速腾聚创机器人动力及感知模组合作落地，将于CES 2027发布新一代空间相机",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 20:11",
+      "text": "英国计划以选举产生的参议院取代上议院。（彭博）",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 12:27",
-      "text": "SpaceX：锁定期豁免适用于转入“特朗普账户”（Trump Accounts）账户的股份，锁定期豁免将于12月18日生效；马斯克将为12月31日前认领的每个账户出资提供1股。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-17 11:51",
-      "text": "壁仞科技刘扬：国产GPU迈过能用门槛，交付成新分水岭",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-17 11:32",
-      "text": "日本预计2027财年将新发行约40万亿日元国债。（彭博）",
+      "time": "12-17 20:11",
+      "text": "英国拟入股英国人工智能公司和项目。英国计划优先生产人工智能芯片。（彭博）",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 11:31",
-      "text": "上证指数早盘收报3617.75点，跌0.12%。 深证成指早盘收报10823.90点，涨0.16%。 创业板指早盘收报2363.88点，涨0.20%。 沪深300早盘收报3995.62点，涨0.01%。 科创50早盘收报1337.83点，跌0.44%。 中证500早盘收报6559",
+      "time": "12-17 20:08",
+      "text": "伊朗称击落一架美军MQM-170型无人机",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 11:30",
-      "text": "12月17日午间收评：创业板指冲高回落涨0.2%，消费电子、网络安全概念走强",
+      "time": "12-17 20:07",
+      "text": "英国央行意外维持利率不变 并为明年2月加息留下空间",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 11:30",
-      "text": "重阳投资王庆：当下机会明显大于风险，2027年应转为“纺锤策略”",
+      "time": "12-17 20:07",
+      "text": "中国金融债券面向全球投资者直投发行首单落地",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-17 11:30",
-      "text": "国债期货早盘收盘，30年期主力合约与昨日持平，10年期主力合约涨0.07%，5年期主力合约涨0.05%，2年期主力合约涨0.02%。",
+      "time": "12-17 20:06",
+      "text": "天齐锂业：TLH、TLEA分别收到澳大利亚税务局《修订评税通知书》，认定应纳税款2.39亿澳元、6.77亿澳元",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-17 20:06",
+      "text": "国家发改委召开支持民营企业参与场景建设对接会",
       "important": false,
       "source": "华尔街见闻"
     }
