@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T04:32:45+08:00",
+  "updatedAt": "2026-12-18T07:20:22+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,32 +28,32 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24399.92,
-      "changePct": 4.57,
+      "price": 24420.18,
+      "changePct": 4.65,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7189.75,
-      "changePct": 2.03,
+      "price": 7196.6,
+      "changePct": 2.13,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3726.2,
-      "changePct": 0.99,
+      "price": 3712.9,
+      "changePct": 0.63,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.48,
-      "changePct": -0.05,
+      "price": 161.47,
+      "changePct": -0.06,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.04,
-      "changePct": 0.11,
+      "price": 106.03,
+      "changePct": 0.1,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46027,
-      "changePct": 5.07,
+      "price": 45377,
+      "changePct": 3.28,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1488.79,
-      "changePct": 10.08,
+      "price": 1461.01,
+      "changePct": 7.77,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.85,
-      "changePct": 7.43,
+      "price": 56.79,
+      "changePct": 4.64,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-18 04:31",
-      "text": "商品货币澳元/美元日内涨幅达1.0%，报0.6451。",
+      "time": "12-18 07:13",
+      "text": "工业和信息化部：我国加快构建自主可控低空装备产业体系",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:29",
-      "text": "英国央行货币政策委员会（MPC）成员Mann：央行收紧货币政策，可能会带来“企业涨价、修复利润”的风险。",
+      "time": "12-18 07:03",
+      "text": "周五亚太盘初，纳斯达克100股指期货跌0.7%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:26",
-      "text": "美元指数跌超0.5%，日元涨超0.4%、美股盘前短线显著上涨",
+      "time": "12-18 07:02",
+      "text": "多只细分行业ETF相继成立",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:24",
-      "text": "报道：三星将停止墨西哥烤箱生产，并重新评估当地新增投资",
+      "time": "12-18 07:00",
+      "text": "11月份证券类App月活止跌回升",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:23",
-      "text": "CMA CGM与洛杉矶港将各投5亿美元扩建美国集装箱码头",
+      "time": "12-18 06:59",
+      "text": "年内银行二永债发行规模突破2.2万亿元",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:22",
-      "text": "英国850亿英镑主权房地产面临重组潮",
+      "time": "12-18 06:56",
+      "text": "并购贷款成上市公司产业整合重要融资选项",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:17",
-      "text": "两年期美债收益率涨超8个基点",
+      "time": "12-18 06:42",
+      "text": "人民日报金社平：做好投资工作的“加减乘除”",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 04:16",
-      "text": "伊朗外长：不会向敌人的经济压力屈服",
+      "time": "12-18 06:41",
+      "text": "加拿大石油重镇：网络攻击者已泄露个人信息",
       "important": false,
       "source": "华尔街见闻"
     }
