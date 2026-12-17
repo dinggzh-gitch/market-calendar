@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T14:03:03+08:00",
+  "updatedAt": "2026-12-18T02:49:51+08:00",
   "eventsCount": 65,
   "events": [
     {
@@ -1074,8 +1074,8 @@
       "id": "2026-12-ecb-boj",
       "date": "2026-12-17",
       "dateDisplay": "2026-12-16 ~ 18",
-      "period": "2026-dec",
-      "status": "confirmed",
+      "period": "2026-past",
+      "status": "done",
       "category": "macro",
       "markets": [
         "美股",
