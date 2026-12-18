@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T07:20:22+08:00",
+  "updatedAt": "2026-12-18T11:52:03+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3616.04,
-      "changePct": -0.17,
+      "price": 3626.22,
+      "changePct": 0.28,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2366.47,
-      "changePct": 0.31,
+      "price": 2364.06,
+      "changePct": -0.1,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1340.12,
-      "changePct": -0.27,
+      "price": 1350.16,
+      "changePct": 0.75,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3553.97,
-      "changePct": -0.08,
+      "price": 3557.38,
+      "changePct": 0.1,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3712.9,
-      "changePct": 0.63,
+      "price": 3695.5,
+      "changePct": 0.16,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.47,
-      "changePct": -0.06,
+      "price": 161.07,
+      "changePct": -0.21,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.03,
-      "changePct": 0.1,
+      "price": 105.95,
+      "changePct": 0.03,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45377,
-      "changePct": 3.28,
+      "price": 44709,
+      "changePct": -0.66,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1461.01,
-      "changePct": 7.77,
+      "price": 1427.12,
+      "changePct": 2.26,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 56.79,
-      "changePct": 4.64,
+      "price": 55.54,
+      "changePct": 0.29,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-18 07:13",
-      "text": "工业和信息化部：我国加快构建自主可控低空装备产业体系",
+      "time": "12-18 11:45",
+      "text": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-18 11:44",
+      "text": "湖北发布暴雪黄色省级预警 注意防范",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 07:03",
-      "text": "周五亚太盘初，纳斯达克100股指期货跌0.7%。",
+      "time": "12-18 11:42",
+      "text": "中国财政部发行3年期债券，规模1100亿元，发行利率1.0289%，边际利率1.0686%，预期1.0600%，投标倍数2.64倍，边际倍数5.43倍； 中国财政部发行10年期债券，规模800亿元，发行利率1.4488%，边际利率1.4647%，预期1.4900%，投标倍数4.0",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 07:02",
-      "text": "多只细分行业ETF相继成立",
+      "time": "12-18 11:31",
+      "text": "上证指数早盘收报3626.22点，涨0.28%。 深证成指早盘收报10801.29点，跌0.11%。 创业板指早盘收报2364.06点，跌0.10%。 沪深300早盘收报3997.33点，涨0.12%。 科创50早盘收报1350.16点，涨0.75%。 中证500早盘收报6527",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 07:00",
-      "text": "11月份证券类App月活止跌回升",
+      "time": "12-18 11:30",
+      "text": "12月18日午间收评：沪指半日涨0.28%，海南板块集体走强",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-18 11:30",
+      "text": "但斌透露最新持仓动向：硬件仅留英伟达和英特尔 已重点转向重仓AI应用",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 06:59",
-      "text": "年内银行二永债发行规模突破2.2万亿元",
+      "time": "12-18 11:30",
+      "text": "国债期货早盘收盘，30年期主力合约跌0.38%，10年期主力合约跌0.16%，5年期主力合约跌0.12%，2年期主力合约跌0.05%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-18 06:56",
-      "text": "并购贷款成上市公司产业整合重要融资选项",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-18 06:42",
-      "text": "人民日报金社平：做好投资工作的“加减乘除”",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-18 06:41",
-      "text": "加拿大石油重镇：网络攻击者已泄露个人信息",
+      "time": "12-18 11:23",
+      "text": "马杜罗再次主张享有司法豁免权 要求美方撤销起诉",
       "important": false,
       "source": "华尔街见闻"
     }
