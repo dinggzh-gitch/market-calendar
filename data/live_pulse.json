@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T04:29:27+08:00",
+  "updatedAt": "2026-12-19T05:34:12+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,32 +28,32 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24828.51,
-      "changePct": 5.26,
+      "price": 24888.18,
+      "changePct": 5.51,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7300.25,
-      "changePct": 3.31,
+      "price": 7301.33,
+      "changePct": 3.33,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3673.7,
-      "changePct": -0.43,
+      "price": 3668,
+      "changePct": -0.59,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.7,
-      "changePct": 0.18,
+      "price": 161.81,
+      "changePct": 0.25,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.3,
-      "changePct": 0.36,
+      "price": 106.44,
+      "changePct": 0.5,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45618,
-      "changePct": -1.04,
+      "price": 45563,
+      "changePct": -0.88,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1497.67,
-      "changePct": 0.39,
+      "price": 1498.14,
+      "changePct": 0.51,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.42,
-      "changePct": -0.97,
+      "price": 57.25,
+      "changePct": -1.16,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-19 04:26",
-      "text": "美国得州州长Abbott：特斯拉扩张意味着80亿美元资本投资，将新增500个就业岗位。",
+      "time": "12-19 05:32",
+      "text": "美国总统特朗普：再过两周，伊朗将没有石油。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 04:22",
-      "text": "法国政府采用预算草案，此前总理Lecornu通过了国会的多轮不信任投票。",
+      "time": "12-19 05:31",
+      "text": "OpenAI安全主管将向首席研究官报告。（华尔街日报）",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 05:28",
+      "text": "美国总统特朗普：没有看到商务部长卢特尼克将责任归咎于贸易团队。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 05:27",
+      "text": "曼吉奥内因枪杀联合健康的医保高管而获刑逾35年",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 05:23",
+      "text": "【OpenAI：我们的研究人员往往无法判断其AI工具做出了什么决定】OpenAI表示，其研究人员往往无法判断自己的AI工具在代表他们运行实验时做出了什么决定，即使是在研究人员认为最重要的选择上。在针对他们认为最重要的决策问题时，研究人员在尝试作答的情况下，回答准确率为51%，而随",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 04:18",
-      "text": "周五（12月18日）纽约尾盘，美元兑日元涨0.1%，报161.68日元，本周累计上涨0.19%，交投区间为162.26-160.78日元，12月17日北京时间20:30显著跳水。 本周，欧元兑日元累跌0.73%，英镑兑日元累跌0.87%，日元兑离岸人民币累涨0.18%。",
+      "time": "12-19 05:22",
+      "text": "美国总统特朗普谈人工智能（AI）护栏：我们将以两党合作的方式推进。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 04:17",
-      "text": "韩国总统：政策独立性不能作为央行豁免搬迁的理由",
+      "time": "12-19 05:18",
+      "text": "LifeMD扩大与诺和诺德的合作，提供新获批的Glemway®。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 04:13",
-      "text": "周五（12月18日）纽约尾盘，ICE美元指数涨0.23%，报106.293点，本周累涨0.75%，交投区间为105.450-106.650点。 彭博美元指数涨0.23%，报1269.30点，本周累涨0.68%，日内交投区间为1260.01-1272.87点。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 04:09",
-      "text": "芝加哥小麦期货本周跌超1.5%，大豆油涨超3.1%",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 03:34",
-      "text": "美国航空管理部门新AI工具遭举报，被指增加飞机相撞风险",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 03:30",
-      "text": "WTI 1月原油期货收跌0.26美元，跌幅0.32%，报81.25美元/桶，（主力合约）本周累计上涨超5.24%。 布伦特2月原油期货收涨0.36美元，涨幅0.4%，报90.02美元/桶。 NYMEX 1月天然气期货收报3.3316美元/百万英热单位。 NYMEX 1月汽油期货收",
+      "time": "12-19 05:17",
+      "text": "Anthropic在纳入纳斯达克100指数前一交易日大涨",
       "important": false,
       "source": "华尔街见闻"
     }
