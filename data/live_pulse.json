@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T08:59:59+08:00",
+  "updatedAt": "2026-12-19T15:25:47+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -40,8 +40,8 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3675.1,
-      "changePct": -0.39,
+      "price": 3677.9,
+      "changePct": -0.32,
       "source": "Yahoo"
     },
     "usdjpy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46140,
-      "changePct": 2.16,
+      "price": 47130,
+      "changePct": 5.17,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1540.54,
-      "changePct": 6.31,
+      "price": 1566.64,
+      "changePct": 9.6,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.12,
-      "changePct": 4.81,
+      "price": 60.11,
+      "changePct": 8.1,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-19 08:59",
-      "text": "【尊界V800汽车制动踏板总成支架断裂问题调查情况公布】工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮",
+      "time": "12-19 15:24",
+      "text": "付鹏：明年美国市场的最优组合，可能是高增长、高通胀、高投资、高利率",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 15:22",
+      "text": "付鹏：AI能不能持续赚钱，资本市场最多等到明年年中",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 15:08",
+      "text": "国家能源局：2026年11月份全社会用电量同比增长4.3%",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 08:43",
-      "text": "亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 08:35",
-      "text": "电池级碳酸锂价格迎阶段性修复",
+      "time": "12-19 14:48",
+      "text": "月之暗面徐天天：未来职场人的核心竞争力，是判断力、经验规则化和系统功底",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 08:30",
-      "text": "首批主动ETF上市近一月，部分基金持仓结构变动快",
+      "time": "12-19 14:42",
+      "text": "欧盟开启乌克兰入盟最后两领域谈判",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 08:12",
-      "text": "曼吉奥内因枪杀联合健康的医保高管而获刑逾35年",
+      "time": "12-19 14:20",
+      "text": "月之暗面徐天天：Agent已能自主修复线上Bug，人类只需把握三个关键环节",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 07:52",
-      "text": "报道：英伟达黄敏珊展现魅力，以重塑父亲地位",
+      "time": "12-19 14:19",
+      "text": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 07:32",
-      "text": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 07:27",
-      "text": "华尔街监管机构废除股票交易穿透规则",
+      "time": "12-19 14:14",
+      "text": "月之暗面徐天天：AI推理成本下降，企业Token开支仍在成倍增长",
       "important": false,
       "source": "华尔街见闻"
     }
