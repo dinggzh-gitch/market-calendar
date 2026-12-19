@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T15:25:47+08:00",
+  "updatedAt": "2026-12-19T21:50:08+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47130,
-      "changePct": 5.17,
+      "price": 47235,
+      "changePct": 7.44,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1566.64,
-      "changePct": 9.6,
+      "price": 1559.33,
+      "changePct": 9.49,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.11,
-      "changePct": 8.1,
+      "price": 60.16,
+      "changePct": 9.77,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-19 15:24",
-      "text": "付鹏：明年美国市场的最优组合，可能是高增长、高通胀、高投资、高利率",
+      "time": "12-19 21:46",
+      "text": "荣耀X90 Pro Max开启预约",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 15:22",
-      "text": "付鹏：AI能不能持续赚钱，资本市场最多等到明年年中",
+      "time": "12-19 21:38",
+      "text": "​2026年贺岁档总票房破13亿元",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 15:08",
-      "text": "国家能源局：2026年11月份全社会用电量同比增长4.3%",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 14:48",
-      "text": "月之暗面徐天天：未来职场人的核心竞争力，是判断力、经验规则化和系统功底",
+      "time": "12-19 21:37",
+      "text": "也门胡塞武装宣布破获一个效力于沙特情报机构的间谍组织。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 14:42",
-      "text": "欧盟开启乌克兰入盟最后两领域谈判",
+      "time": "12-19 21:34",
+      "text": "航行警告：南海海域实弹射击",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 14:20",
-      "text": "月之暗面徐天天：Agent已能自主修复线上Bug，人类只需把握三个关键环节",
+      "time": "12-19 21:27",
+      "text": "胡塞武装称袭击沙特贾赞三座发电站",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 14:19",
-      "text": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾",
+      "time": "12-19 21:08",
+      "text": "王毅发布中方支持世界人工智能合作组织发展务实举措",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 14:14",
-      "text": "月之暗面徐天天：AI推理成本下降，企业Token开支仍在成倍增长",
+      "time": "12-19 21:06",
+      "text": "媒体调查：美国DSA立场选民与其他民主党人政策优先事项分歧明显",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 20:54",
+      "text": "印度东方煤田公司：一处煤矿的水下又发现8具遗体。救援人员正在搜寻。",
       "important": false,
       "source": "华尔街见闻"
     }
