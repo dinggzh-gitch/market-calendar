@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T03:48:08+08:00",
+  "updatedAt": "2026-12-20T06:45:40+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46989,
-      "changePct": 3.02,
+      "price": 47146,
+      "changePct": 2.82,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1547.6,
-      "changePct": 3.23,
+      "price": 1558.86,
+      "changePct": 2.48,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.84,
-      "changePct": 3.48,
+      "price": 60.22,
+      "changePct": 3.95,
       "source": "CoinGecko"
     }
   },
