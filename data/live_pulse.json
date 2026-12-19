@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T05:34:12+08:00",
+  "updatedAt": "2026-12-19T08:59:59+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3668,
-      "changePct": -0.59,
+      "price": 3675.1,
+      "changePct": -0.39,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.81,
-      "changePct": 0.25,
+      "price": 161.78,
+      "changePct": 0.23,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
       "price": 106.44,
-      "changePct": 0.5,
+      "changePct": 0.49,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,74 +66,74 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45563,
-      "changePct": -0.88,
+      "price": 46140,
+      "changePct": 2.16,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1498.14,
-      "changePct": 0.51,
+      "price": 1540.54,
+      "changePct": 6.31,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.25,
-      "changePct": -1.16,
+      "price": 59.12,
+      "changePct": 4.81,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 10,
+    "value": 12,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-19 05:32",
-      "text": "美国总统特朗普：再过两周，伊朗将没有石油。",
+      "time": "12-19 08:59",
+      "text": "【尊界V800汽车制动踏板总成支架断裂问题调查情况公布】工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。 结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 08:43",
+      "text": "亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-19 08:35",
+      "text": "电池级碳酸锂价格迎阶段性修复",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 05:31",
-      "text": "OpenAI安全主管将向首席研究官报告。（华尔街日报）",
+      "time": "12-19 08:30",
+      "text": "首批主动ETF上市近一月，部分基金持仓结构变动快",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 05:28",
-      "text": "美国总统特朗普：没有看到商务部长卢特尼克将责任归咎于贸易团队。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 05:27",
+      "time": "12-19 08:12",
       "text": "曼吉奥内因枪杀联合健康的医保高管而获刑逾35年",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 05:23",
-      "text": "【OpenAI：我们的研究人员往往无法判断其AI工具做出了什么决定】OpenAI表示，其研究人员往往无法判断自己的AI工具在代表他们运行实验时做出了什么决定，即使是在研究人员认为最重要的选择上。在针对他们认为最重要的决策问题时，研究人员在尝试作答的情况下，回答准确率为51%，而随",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-19 05:22",
-      "text": "美国总统特朗普谈人工智能（AI）护栏：我们将以两党合作的方式推进。",
+      "time": "12-19 07:52",
+      "text": "报道：英伟达黄敏珊展现魅力，以重塑父亲地位",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 05:18",
-      "text": "LifeMD扩大与诺和诺德的合作，提供新获批的Glemway®。",
+      "time": "12-19 07:32",
+      "text": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-19 05:17",
-      "text": "Anthropic在纳入纳斯达克100指数前一交易日大涨",
+      "time": "12-19 07:27",
+      "text": "华尔街监管机构废除股票交易穿透规则",
       "important": false,
       "source": "华尔街见闻"
     }
