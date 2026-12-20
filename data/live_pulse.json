@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T03:58:53+08:00",
+  "updatedAt": "2026-12-21T07:02:16+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -46,8 +46,8 @@
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.78,
-      "changePct": 0.23,
+      "price": 161.66,
+      "changePct": 0.16,
       "source": "Yahoo"
     },
     "dxy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46889,
-      "changePct": 0,
+      "price": 45950,
+      "changePct": -2.48,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1555.49,
-      "changePct": 0.8,
+      "price": 1524.44,
+      "changePct": -2.35,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.37,
-      "changePct": 1.01,
+      "price": 58.64,
+      "changePct": -2.58,
       "source": "CoinGecko"
     }
   },
@@ -90,6 +90,42 @@
   },
   "cnFlash": [
     {
+      "time": "12-21 07:02",
+      "text": "金价回落催生“添金”热，羊年生肖金饰销量走高",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 06:30",
+      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 06:29",
+      "text": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 04:20",
+      "text": "以防长：若90天内哈马斯未能解除武装 以方将自行采取行动",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 02:37",
+      "text": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 01:15",
+      "text": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
       "time": "12-20 22:24",
       "text": "牛津经济研究院最新报告表示，全球主要经济体的消费周期缺乏同步性，各自走出不同曲线。美国高低收入群体的薪资与支出增速差距正在收敛，正从“K型”转向“E型”，乃至显露“C型”苗头；欧元区受高储蓄率拖累仍停留在“U型”底部，英国则在能源账单滞后调价与房贷重定价压力下延续相对浅层的“K型",
       "important": false,
@@ -99,42 +135,6 @@
       "time": "12-20 22:22",
       "text": "商务部：加快培育银发经济、体验消费、文旅康养等消费增长点",
       "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 22:04",
-      "text": "北京人形中试验证平台实现“机器人造机器人”",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 21:53",
-      "text": "讯兔科技创始人李罗丹：Token只是阶段性过渡模式，价值将锚定在决策本身",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 21:51",
-      "text": "美国参议院共和党人以特朗普提名的上诉法院法官候选人结束法官批准竞跑。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 21:49",
-      "text": "以总理警告内塔尼亚胡：不允许通过制造暴力推进政治议程",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 21:48",
-      "text": "伊朗总统：伊朗正规划替代路线以维持石油出口",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 21:45",
-      "text": "美参议院拒绝推进国防授权法案",
-      "important": true,
       "source": "华尔街见闻"
     }
   ],
