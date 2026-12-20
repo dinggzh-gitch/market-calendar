@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T02:49:51+08:00",
+  "updatedAt": "2026-12-21T03:46:28+08:00",
   "eventsCount": 65,
   "events": [
     {
@@ -1125,8 +1125,8 @@
       "id": "2026-12-ambush-window",
       "date": "2026-12-20",
       "dateDisplay": "2026-12月中下旬",
-      "period": "2026-dec",
-      "status": "habit",
+      "period": "2026-past",
+      "status": "done",
       "category": "cycle",
       "markets": [
         "A股",
