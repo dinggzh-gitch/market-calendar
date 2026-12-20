@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T11:35:19+08:00",
+  "updatedAt": "2026-12-20T17:54:20+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -41,7 +41,7 @@
     "gold": {
       "name": "COMEX黄金",
       "price": 3677.9,
-      "changePct": -0.32,
+      "changePct": -1.61,
       "source": "Yahoo"
     },
     "usdjpy": {
@@ -53,7 +53,7 @@
     "dxy": {
       "name": "美元指数",
       "price": 106.44,
-      "changePct": 0.49,
+      "changePct": 0.68,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46460,
-      "changePct": -0.91,
+      "price": 46488,
+      "changePct": -1.11,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1545.04,
-      "changePct": -0.72,
+      "price": 1549.47,
+      "changePct": -1.09,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.22,
-      "changePct": -0.41,
+      "price": 59.7,
+      "changePct": -0.85,
       "source": "CoinGecko"
     }
   },
@@ -90,51 +90,51 @@
   },
   "cnFlash": [
     {
-      "time": "12-20 11:32",
-      "text": "苹果Siri团队正研发新一代AI智能体",
+      "time": "12-20 17:19",
+      "text": "全国首列锂电池通用箱专列开行",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-20 11:14",
-      "text": "韩文秀：关注就业结构性矛盾，加强对人工智能就业影响监测应对",
+      "time": "12-20 17:09",
+      "text": "伊朗议会批准Hamid Bovard出任石油部长。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-20 16:51",
+      "text": "中国社科院：基准情形下明年我国GDP增速约为4.5%-4.6%",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-20 11:03",
-      "text": "韩文秀：涉企重大政策调整要充分听取地方和企业的意见",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 11:02",
-      "text": "既是“超级卖家”也是“超级买家”，我国中间品出口比重达到约50%",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 10:52",
-      "text": "韩文秀：2027年财政政策要从量和质两方面更好发力",
+      "time": "12-20 16:47",
+      "text": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查，60人已被采取刑事强制措施",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-20 10:39",
-      "text": "蔚来李斌：有信心实现全年Non-GAAP盈利",
+      "time": "12-20 16:46",
+      "text": "今年几无可能通过了！美国参议院未能推进对国防授权法（NDAA）投票，打破56年传统",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-20 16:15",
+      "text": "沙特主导联军称吉达一天然气公司遭胡塞武装袭击",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-20 10:39",
-      "text": "蔚来李斌回应车企供应链难题：消除浪费就能节约成本",
+      "time": "12-20 16:02",
+      "text": "国家文物局原党组成员、副局长胡冰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（新华社）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-20 10:14",
-      "text": "李斌回应蔚来出海：长期规划、周密准备、保持耐心",
-      "important": false,
+      "time": "12-20 15:51",
+      "text": "蔚来李斌：芯片价格涨了好几倍，还得感谢人家愿意供货",
+      "important": true,
       "source": "华尔街见闻"
     }
   ],
