@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T11:53:14+08:00",
+  "updatedAt": "2026-12-21T19:29:47+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3632.42,
-      "changePct": 0.35,
+      "price": 3624.26,
+      "changePct": 0.12,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2376.97,
-      "changePct": 1.65,
+      "price": 2365.32,
+      "changePct": 1.15,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1346.39,
-      "changePct": 0.19,
+      "price": 1329.98,
+      "changePct": -1.04,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3654.71,
-      "changePct": 2.87,
+      "price": 3642.78,
+      "changePct": 2.53,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3669.2,
-      "changePct": -1.84,
+      "price": 3662.8,
+      "changePct": 0.66,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.74,
-      "changePct": -0.01,
+      "price": 161.53,
+      "changePct": -0.15,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.3,
-      "changePct": 0.55,
+      "price": 106.14,
+      "changePct": -0.45,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45569,
-      "changePct": -1.81,
+      "price": 45104,
+      "changePct": -2.95,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1504.18,
-      "changePct": -2.7,
+      "price": 1493.61,
+      "changePct": -3.59,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.99,
-      "changePct": -0.56,
+      "price": 57.85,
+      "changePct": -3.22,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-21 11:48",
-      "text": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
+      "time": "12-21 19:28",
+      "text": "紫金黄金国际：订立2027年奥同克销售协议 上限4吨黄金",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 11:44",
-      "text": "北京：到2030年布局建设一批具有影响力的京津冀协同创新联合体",
+      "time": "12-21 19:27",
+      "text": "上周新增4家IPO受理企业",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 11:39",
-      "text": "三星电子外资持股比例创17年新低",
+      "time": "12-21 19:22",
+      "text": "中丹清洁能源联合工作组第三次会议在丹麦哥本哈根召开",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 11:31",
-      "text": "上证指数早盘收报3632.42点，涨0.35%。 深证成指早盘收报10862.37点，涨1.30%。 创业板指早盘收报2376.97点，涨1.65%。 沪深300早盘收报3997.52点，涨0.17%。 科创50早盘收报1346.39点，涨0.19%。 中证500早盘收报6585",
+      "time": "12-21 19:18",
+      "text": "佰维存储：科创50ETF华夏持股比例增至5%",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 11:30",
-      "text": "12月21日午间收评：创业板指半日涨1.65%，网络安全、量子科技概念集体爆发",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-21 11:14",
-      "text": "深圳发行15年期轨交专项地方债，规模164.5700亿元，发行利率1.8300%，边际倍数1.88倍，倍数预期1.80； 深圳发行10年期轨交专项地方债，规模5.0000亿元，发行利率1.5100%，边际倍数1.44倍，倍数预期1.51。",
+      "time": "12-21 19:13",
+      "text": "法国外长进入加沙地带",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 11:01",
-      "text": "隔夜SHIBOR报1.3050%，下降1.10个基点。 7天SHIBOR报1.3350%，上涨0.40个基点。 3个月SHIBOR报1.3800%，上涨0.00个基点。",
+      "time": "12-21 19:09",
+      "text": "电力生产商Vistra美股盘前上涨5.5%，此前公司宣布与亚马逊支持的X-energy公司签署联合开发协议，以推进其位于宾夕法尼亚州比弗谷电站的拟议核电项目。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 10:58",
-      "text": "商务部：自阿根廷进口的牛肉已达到规定数量的90%",
+      "time": "12-21 19:06",
+      "text": "报道：美国监管机构搁置流动性规则改革计划",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 19:04",
+      "text": "腾讯混元Hy4.1 flash开放公测",
       "important": false,
       "source": "华尔街见闻"
     }
