@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T19:29:47+08:00",
+  "updatedAt": "2026-12-22T04:46:23+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,58 +28,58 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24888.18,
-      "changePct": 5.51,
+      "price": 24966.61,
+      "changePct": 7.11,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7301.33,
-      "changePct": 3.33,
+      "price": 7344.09,
+      "changePct": 5.15,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3662.8,
-      "changePct": 0.66,
+      "price": 3634.1,
+      "changePct": -0.13,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.53,
-      "changePct": -0.15,
+      "price": 161.66,
+      "changePct": -0.06,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.14,
-      "changePct": -0.45,
+      "price": 106.19,
+      "changePct": -0.41,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 4.98,
-      "changePct": 2.47,
+      "price": 5.01,
+      "changePct": 3.53,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45104,
-      "changePct": -2.95,
+      "price": 44567,
+      "changePct": -4.67,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1493.61,
-      "changePct": -3.59,
+      "price": 1463.87,
+      "changePct": -5.53,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.85,
-      "changePct": -3.22,
+      "price": 56.8,
+      "changePct": -5.85,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-21 19:28",
-      "text": "紫金黄金国际：订立2027年奥同克销售协议 上限4吨黄金",
+      "time": "12-22 04:41",
+      "text": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:27",
-      "text": "上周新增4家IPO受理企业",
+      "time": "12-22 04:41",
+      "text": "美堪萨斯州宣布进入灾难紧急状态，应对州劳工部遭网络攻击",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:22",
-      "text": "中丹清洁能源联合工作组第三次会议在丹麦哥本哈根召开",
+      "time": "12-22 04:40",
+      "text": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前Anthropic发布两款AI模型的最新版本。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:18",
-      "text": "佰维存储：科创50ETF华夏持股比例增至5%",
+      "time": "12-22 04:36",
+      "text": "苏丹东部一金矿坍塌致35人死亡",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:13",
-      "text": "法国外长进入加沙地带",
+      "time": "12-22 04:34",
+      "text": "苏丹西南部无人机袭击死亡人数升至43人",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:09",
-      "text": "电力生产商Vistra美股盘前上涨5.5%，此前公司宣布与亚马逊支持的X-energy公司签署联合开发协议，以推进其位于宾夕法尼亚州比弗谷电站的拟议核电项目。",
+      "time": "12-22 04:34",
+      "text": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:06",
-      "text": "报道：美国监管机构搁置流动性规则改革计划",
+      "time": "12-22 04:33",
+      "text": "OpenAI在Daybreak中推出GPT-6.2 Cyber及Cyber-Critical模型。 将Daybreak Blue计划扩展至更多个人和组织，用于GPT-6 Astra和GPT-6.1 Sol的测试。 GPT‑6.2 Cyber的设计用途是协助开展合规授权的攻击性测试",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 19:04",
-      "text": "腾讯混元Hy4.1 flash开放公测",
+      "time": "12-22 04:25",
+      "text": "伊朗驻巴士拉总领事：三名伊公民在伊拉克南部车辆爆炸中死亡",
       "important": false,
       "source": "华尔街见闻"
     }
