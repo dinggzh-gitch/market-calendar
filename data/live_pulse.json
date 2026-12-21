@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T07:02:16+08:00",
+  "updatedAt": "2026-12-21T11:53:14+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3619.74,
-      "changePct": 0.1,
+      "price": 3632.42,
+      "changePct": 0.35,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2338.39,
-      "changePct": -1.19,
+      "price": 2376.97,
+      "changePct": 1.65,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1343.9,
-      "changePct": 0.28,
+      "price": 1346.39,
+      "changePct": 0.19,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3552.74,
-      "changePct": -0.03,
+      "price": 3654.71,
+      "changePct": 2.87,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3677.9,
-      "changePct": -1.61,
+      "price": 3669.2,
+      "changePct": -1.84,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.66,
-      "changePct": 0.16,
+      "price": 161.74,
+      "changePct": -0.01,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.44,
-      "changePct": 0.68,
+      "price": 106.3,
+      "changePct": 0.55,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,74 +66,74 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45950,
-      "changePct": -2.48,
+      "price": 45569,
+      "changePct": -1.81,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1524.44,
-      "changePct": -2.35,
+      "price": 1504.18,
+      "changePct": -2.7,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.64,
-      "changePct": -2.58,
+      "price": 58.99,
+      "changePct": -0.56,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 13,
+    "value": 14,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-21 07:02",
-      "text": "金价回落催生“添金”热，羊年生肖金饰销量走高",
+      "time": "12-21 11:48",
+      "text": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 06:30",
-      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "time": "12-21 11:44",
+      "text": "北京：到2030年布局建设一批具有影响力的京津冀协同创新联合体",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 11:39",
+      "text": "三星电子外资持股比例创17年新低",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 11:31",
+      "text": "上证指数早盘收报3632.42点，涨0.35%。 深证成指早盘收报10862.37点，涨1.30%。 创业板指早盘收报2376.97点，涨1.65%。 沪深300早盘收报3997.52点，涨0.17%。 科创50早盘收报1346.39点，涨0.19%。 中证500早盘收报6585",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-21 11:30",
+      "text": "12月21日午间收评：创业板指半日涨1.65%，网络安全、量子科技概念集体爆发",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 06:29",
-      "text": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+      "time": "12-21 11:14",
+      "text": "深圳发行15年期轨交专项地方债，规模164.5700亿元，发行利率1.8300%，边际倍数1.88倍，倍数预期1.80； 深圳发行10年期轨交专项地方债，规模5.0000亿元，发行利率1.5100%，边际倍数1.44倍，倍数预期1.51。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 04:20",
-      "text": "以防长：若90天内哈马斯未能解除武装 以方将自行采取行动",
+      "time": "12-21 11:01",
+      "text": "隔夜SHIBOR报1.3050%，下降1.10个基点。 7天SHIBOR报1.3350%，上涨0.40个基点。 3个月SHIBOR报1.3800%，上涨0.00个基点。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-21 02:37",
-      "text": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-21 01:15",
-      "text": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 22:24",
-      "text": "牛津经济研究院最新报告表示，全球主要经济体的消费周期缺乏同步性，各自走出不同曲线。美国高低收入群体的薪资与支出增速差距正在收敛，正从“K型”转向“E型”，乃至显露“C型”苗头；欧元区受高储蓄率拖累仍停留在“U型”底部，英国则在能源账单滞后调价与房贷重定价压力下延续相对浅层的“K型",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-20 22:22",
-      "text": "商务部：加快培育银发经济、体验消费、文旅康养等消费增长点",
+      "time": "12-21 10:58",
+      "text": "商务部：自阿根廷进口的牛肉已达到规定数量的90%",
       "important": false,
       "source": "华尔街见闻"
     }
