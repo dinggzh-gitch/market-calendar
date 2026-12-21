@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T04:46:23+08:00",
+  "updatedAt": "2026-12-22T06:59:30+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,32 +28,32 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24966.61,
-      "changePct": 7.11,
+      "price": 25017.28,
+      "changePct": 7.33,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7344.09,
-      "changePct": 5.15,
+      "price": 7349.16,
+      "changePct": 5.22,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3634.1,
-      "changePct": -0.13,
+      "price": 3634.6,
+      "changePct": -0.12,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.66,
-      "changePct": -0.06,
+      "price": 161.77,
+      "changePct": 0,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.19,
-      "changePct": -0.41,
+      "price": 106.13,
+      "changePct": -0.46,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 44567,
-      "changePct": -4.67,
+      "price": 45109,
+      "changePct": -1.81,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1463.87,
-      "changePct": -5.53,
+      "price": 1485.38,
+      "changePct": -2.52,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 56.8,
-      "changePct": -5.85,
+      "price": 58.03,
+      "changePct": -1.05,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-22 04:41",
-      "text": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
+      "time": "12-22 06:54",
+      "text": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 04:41",
-      "text": "美堪萨斯州宣布进入灾难紧急状态，应对州劳工部遭网络攻击",
+      "time": "12-22 06:47",
+      "text": "巴克莱银行：：2027年布伦特原油每桶88美元的预测价格面临的风险偏向上行。 需求韧性以及潜在的战略石油储备（SPR）回补，可能使明年的实物石油市场比预期更加吃紧。 近期油价已企稳，尽管市场持仓情绪依然低迷。 在截至12月11日的一周内，通过霍尔木兹海峡的直接原油和成品油净出口量",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 04:40",
-      "text": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前Anthropic发布两款AI模型的最新版本。",
+      "time": "12-22 06:28",
+      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 06:20",
+      "text": "中方将全力支持代理联合国秘书长",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 04:36",
-      "text": "苏丹东部一金矿坍塌致35人死亡",
+      "time": "12-22 06:13",
+      "text": "周一（12月21日）纽约尾盘，标普500股指期货最终涨0.6%，道指期货涨0.46%，纳斯达克100股指期货涨0.19%。 罗素2000股指期货涨0.41%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 04:34",
-      "text": "苏丹西南部无人机袭击死亡人数升至43人",
+      "time": "12-22 06:12",
+      "text": "周一（12月21日）纽约尾盘（周二北京时间05:59），离岸人民币（CNH）兑美元报6.7091元，较上周五纽约尾盘涨38点，日内整体交投于6.7160-6.7077元区间。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 04:34",
-      "text": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
+      "time": "12-22 06:11",
+      "text": "伊朗伊斯兰革命卫队称，两艘油轮在霍尔木兹海峡触雷。（伊朗媒体IRNA）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 04:33",
-      "text": "OpenAI在Daybreak中推出GPT-6.2 Cyber及Cyber-Critical模型。 将Daybreak Blue计划扩展至更多个人和组织，用于GPT-6 Astra和GPT-6.1 Sol的测试。 GPT‑6.2 Cyber的设计用途是协助开展合规授权的攻击性测试",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 04:25",
-      "text": "伊朗驻巴士拉总领事：三名伊公民在伊拉克南部车辆爆炸中死亡",
+      "time": "12-22 06:05",
+      "text": "德国商业银行CEO及三名董事会成员同意辞职，裕信银行取得控制权",
       "important": false,
       "source": "华尔街见闻"
     }
