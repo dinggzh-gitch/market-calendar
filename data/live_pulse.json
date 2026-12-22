@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T18:58:45+08:00",
+  "updatedAt": "2026-12-23T02:44:31+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,58 +28,58 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 25017.28,
-      "changePct": 7.33,
+      "price": 24725.69,
+      "changePct": 7.01,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7349.16,
-      "changePct": 5.22,
+      "price": 7314.1,
+      "changePct": 6.1,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3603.8,
-      "changePct": -3.5,
+      "price": 3605.8,
+      "changePct": -3.45,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.55,
-      "changePct": -0.15,
+      "price": 161.68,
+      "changePct": -0.07,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
       "price": 106.13,
-      "changePct": 0.08,
+      "changePct": 0.07,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
       "price": 5.01,
-      "changePct": 3.53,
+      "changePct": 2.37,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45575,
-      "changePct": 0.97,
+      "price": 45212,
+      "changePct": 0.99,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1477.2,
-      "changePct": -0.98,
+      "price": 1469.77,
+      "changePct": -0.57,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.74,
-      "changePct": -0.2,
+      "price": 57.31,
+      "changePct": 0.02,
       "source": "CoinGecko"
     }
   },
@@ -90,51 +90,51 @@
   },
   "cnFlash": [
     {
-      "time": "12-22 18:55",
-      "text": "以军称摧毁加沙地带两处武器制造设施",
+      "time": "12-23 02:43",
+      "text": "美国芝加哥期权交易所（CBOE）提议，将禁止某些破坏性的交易活动纳入法律。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:50",
-      "text": "中国石油集团董事长戴厚良会见中国移动通信集团董事长陈忠岳",
+      "time": "12-23 02:30",
+      "text": "上期所原油期货2702合约夜盘收涨2.96%，报598元人民币/桶。 沪金夜盘收跌0.83%，沪银收跌1.84%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:49",
-      "text": "云南锗业：拟定增募资不超过36.25亿元，用于年产100万片（6英寸当量）磷化铟单晶片建设项目、收购云南鑫耀8.3333%股权及补充流动资金。",
+      "time": "12-23 02:16",
+      "text": "阿根廷众议院投票批准超级RIGI计划。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:48",
-      "text": "章源钨业：控股股东崇义章源投资控股有限公司提前终止减持计划，本次减持计划期间未减持公司股份，原因为自身投资项目调整，同时对公司矿山资源潜力、技术创新实力及公司长期发展前景充满信心。",
+      "time": "12-23 02:16",
+      "text": "周三（8月6日），美联储隔夜逆回购协议（RRP）使用规模为2.62亿美元（交易对手4家），上个交易日报2.96亿美元。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:42",
-      "text": "蔚蓝锂芯：12月22日首次回购9万股，占总股本0.01%，成交总金额93.13万元（不含交易费用等），最高成交价10.37元/股，最低成交价10.34元/股。",
+      "time": "12-23 02:15",
+      "text": "个人养老金基金增至355只，“固收+”产品达30只",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:39",
-      "text": "朱昌日被推荐为朝鲜最高人民会议常任委员会委员长",
+      "time": "12-23 02:08",
+      "text": "巴西候任财长Trabuco即将在本周宣布其团队成员。 预计将任命George Santoro为副财长，料将任命Samuel Pessoa为经济政策秘书、料将任命Felipe Salto为国库秘书。（彭博）",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:35",
-      "text": "源杰科技：收到C客户大功率激光器芯片产品采购订单，订单金额约24.6亿元（不含税），以美元计价。",
-      "important": true,
+      "time": "12-23 02:07",
+      "text": "高盛交易员：预计养老基金和CTA买盘将支撑标普500指数反弹",
+      "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 18:33",
-      "text": "Anthropic放缓前沿AI研发的承诺被指流于形式 实际进度未受影响",
-      "important": true,
+      "time": "12-23 02:02",
+      "text": "美国财政部拍卖20年期国债，得标利率5.44%，投标倍数2.8。",
+      "important": false,
       "source": "华尔街见闻"
     }
   ],
