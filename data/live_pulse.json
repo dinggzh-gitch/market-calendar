@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T06:59:30+08:00",
+  "updatedAt": "2026-12-22T10:59:42+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3624.26,
-      "changePct": 0.12,
+      "price": 3616.54,
+      "changePct": -0.21,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2365.32,
-      "changePct": 1.15,
+      "price": 2338.67,
+      "changePct": -1.13,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1329.98,
-      "changePct": -1.04,
+      "price": 1317.86,
+      "changePct": -0.91,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3642.78,
-      "changePct": 2.53,
+      "price": 3610.55,
+      "changePct": -0.88,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3634.6,
-      "changePct": -0.12,
+      "price": 3630.7,
+      "changePct": -0.22,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
       "price": 161.77,
-      "changePct": 0,
+      "changePct": -0.01,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.13,
-      "changePct": -0.46,
+      "price": 106.27,
+      "changePct": -0.33,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,74 +66,74 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45109,
-      "changePct": -1.81,
+      "price": 45420,
+      "changePct": -0.36,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1485.38,
-      "changePct": -2.52,
+      "price": 1501.02,
+      "changePct": 0.3,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.03,
-      "changePct": -1.05,
+      "price": 57.83,
+      "changePct": -1.51,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 14,
+    "value": 12,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-22 06:54",
-      "text": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
+      "time": "12-22 10:55",
+      "text": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 06:47",
-      "text": "巴克莱银行：：2027年布伦特原油每桶88美元的预测价格面临的风险偏向上行。 需求韧性以及潜在的战略石油储备（SPR）回补，可能使明年的实物石油市场比预期更加吃紧。 近期油价已企稳，尽管市场持仓情绪依然低迷。 在截至12月11日的一周内，通过霍尔木兹海峡的直接原油和成品油净出口量",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 06:28",
-      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "time": "12-22 10:39",
+      "text": "创业板指、科创50均跌超1%，沪指跌0.24%，深成指跌0.6%，网络安全、量子科技、影视传媒、算力硬件等方向跌幅居前，沪深京三市下跌个股超3700只。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 06:20",
-      "text": "中方将全力支持代理联合国秘书长",
+      "time": "12-22 10:34",
+      "text": "截至早盘收盘，日经225指数涨0.1%，日本东证指数涨0.6%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 06:13",
-      "text": "周一（12月21日）纽约尾盘，标普500股指期货最终涨0.6%，道指期货涨0.46%，纳斯达克100股指期货涨0.19%。 罗素2000股指期货涨0.41%。",
+      "time": "12-22 10:32",
+      "text": "量子科技概念震荡调整，电科数字、神州信息跌停，格尔软件、高伟达、楚天龙、盛邦安全等多股跌超7%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 06:12",
-      "text": "周一（12月21日）纽约尾盘（周二北京时间05:59），离岸人民币（CNH）兑美元报6.7091元，较上周五纽约尾盘涨38点，日内整体交投于6.7160-6.7077元区间。",
+      "time": "12-22 10:31",
+      "text": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报91900元/吨，较上日16:30价格上涨500元/吨。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 06:11",
-      "text": "伊朗伊斯兰革命卫队称，两艘油轮在霍尔木兹海峡触雷。（伊朗媒体IRNA）",
+      "time": "12-22 10:29",
+      "text": "中电信人工智能公司完成二轮增资引战",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 06:05",
-      "text": "德国商业银行CEO及三名董事会成员同意辞职，裕信银行取得控制权",
+      "time": "12-22 10:20",
+      "text": "月之暗面发布首个Flash模型Kimi K3.2 Flash",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 10:04",
+      "text": "食品饮料板块异动拉升，来伊份、良品铺子双双涨停，元祖股份、桂发祥、东鹏饮料、三只松鼠、好想你跟涨。",
       "important": false,
       "source": "华尔街见闻"
     }
