@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T02:44:31+08:00",
+  "updatedAt": "2026-12-23T05:25:42+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,31 +28,31 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24725.69,
-      "changePct": 7.01,
+      "price": 24745.98,
+      "changePct": 7.1,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7314.1,
-      "changePct": 6.1,
+      "price": 7318.07,
+      "changePct": 6.16,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3605.8,
-      "changePct": -3.45,
+      "price": 3616.5,
+      "changePct": -3.16,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.68,
-      "changePct": -0.07,
+      "price": 161.67,
+      "changePct": -0.08,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.13,
+      "price": 106.12,
       "changePct": 0.07,
       "source": "Yahoo"
     },
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45212,
-      "changePct": 0.99,
+      "price": 47550,
+      "changePct": 6.02,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1469.77,
-      "changePct": -0.57,
+      "price": 1531.04,
+      "changePct": 3.82,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.31,
-      "changePct": 0.02,
+      "price": 60.37,
+      "changePct": 5.21,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-23 02:43",
-      "text": "美国芝加哥期权交易所（CBOE）提议，将禁止某些破坏性的交易活动纳入法律。",
+      "time": "12-23 05:20",
+      "text": "提醒：北京时间05:30，美国石油协会（API）将发布行业版原油库存周报，非API会员最早可在05:32前后获得数据详情。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 02:30",
-      "text": "上期所原油期货2702合约夜盘收涨2.96%，报598元人民币/桶。 沪金夜盘收跌0.83%，沪银收跌1.84%。",
+      "time": "12-23 05:15",
+      "text": "富时A50期指连续夜盘收涨0.44%，报22386点。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 02:16",
-      "text": "阿根廷众议院投票批准超级RIGI计划。",
+      "time": "12-23 05:14",
+      "text": "比特币短线大涨，Anthropic在GitHub发布量子报告",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-23 05:10",
+      "text": "美军称在阿曼湾打击一艘试图突破封锁的商船",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 02:16",
-      "text": "周三（8月6日），美联储隔夜逆回购协议（RRP）使用规模为2.62亿美元（交易对手4家），上个交易日报2.96亿美元。",
+      "time": "12-23 05:10",
+      "text": "周二（12月22日），美股行业ETF涨跌各异，半导体ETF收跌4.73%，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ETF至多跌2.39%，能源业ETF涨1.47%。 标普500指数的11个板块中，信息技术/科技板块收跌2.06%——成分股中铿腾电子、高意",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 02:15",
-      "text": "个人养老金基金增至355只，“固收+”产品达30只",
+      "time": "12-23 05:05",
+      "text": "Adnoc寻求购买两艘老旧LNG运输船以执行霍尔木兹海峡航线",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 02:08",
-      "text": "巴西候任财长Trabuco即将在本周宣布其团队成员。 预计将任命George Santoro为副财长，料将任命Samuel Pessoa为经济政策秘书、料将任命Felipe Salto为国库秘书。（彭博）",
-      "important": false,
+      "time": "12-23 05:04",
+      "text": "美国最大电力拍卖价格创纪录，电力缺口扩大",
+      "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 02:07",
-      "text": "高盛交易员：预计养老基金和CTA买盘将支撑标普500指数反弹",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-23 02:02",
-      "text": "美国财政部拍卖20年期国债，得标利率5.44%，投标倍数2.8。",
+      "time": "12-23 05:03",
+      "text": "Anthropic最近两个交易日合计下跌11%，创该公司美国IPO以来最差连续两天表现。",
       "important": false,
       "source": "华尔街见闻"
     }
