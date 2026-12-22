@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T10:59:42+08:00",
+  "updatedAt": "2026-12-22T18:58:45+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3616.54,
-      "changePct": -0.21,
+      "price": 3603.06,
+      "changePct": -0.58,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2338.67,
-      "changePct": -1.13,
+      "price": 2284.84,
+      "changePct": -3.4,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1317.86,
-      "changePct": -0.91,
+      "price": 1280.35,
+      "changePct": -3.73,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3610.55,
-      "changePct": -0.88,
+      "price": 3545.74,
+      "changePct": -2.66,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3630.7,
-      "changePct": -0.22,
+      "price": 3603.8,
+      "changePct": -3.5,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.77,
-      "changePct": -0.01,
+      "price": 161.55,
+      "changePct": -0.15,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.27,
-      "changePct": -0.33,
+      "price": 106.13,
+      "changePct": 0.08,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 45420,
-      "changePct": -0.36,
+      "price": 45575,
+      "changePct": 0.97,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1501.02,
-      "changePct": 0.3,
+      "price": 1477.2,
+      "changePct": -0.98,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 57.83,
-      "changePct": -1.51,
+      "price": 57.74,
+      "changePct": -0.2,
       "source": "CoinGecko"
     }
   },
@@ -90,51 +90,51 @@
   },
   "cnFlash": [
     {
-      "time": "12-22 10:55",
-      "text": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
+      "time": "12-22 18:55",
+      "text": "以军称摧毁加沙地带两处武器制造设施",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 10:39",
-      "text": "创业板指、科创50均跌超1%，沪指跌0.24%，深成指跌0.6%，网络安全、量子科技、影视传媒、算力硬件等方向跌幅居前，沪深京三市下跌个股超3700只。",
+      "time": "12-22 18:50",
+      "text": "中国石油集团董事长戴厚良会见中国移动通信集团董事长陈忠岳",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 18:49",
+      "text": "云南锗业：拟定增募资不超过36.25亿元，用于年产100万片（6英寸当量）磷化铟单晶片建设项目、收购云南鑫耀8.3333%股权及补充流动资金。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 18:48",
+      "text": "章源钨业：控股股东崇义章源投资控股有限公司提前终止减持计划，本次减持计划期间未减持公司股份，原因为自身投资项目调整，同时对公司矿山资源潜力、技术创新实力及公司长期发展前景充满信心。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 18:42",
+      "text": "蔚蓝锂芯：12月22日首次回购9万股，占总股本0.01%，成交总金额93.13万元（不含交易费用等），最高成交价10.37元/股，最低成交价10.34元/股。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 18:39",
+      "text": "朱昌日被推荐为朝鲜最高人民会议常任委员会委员长",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-22 18:35",
+      "text": "源杰科技：收到C客户大功率激光器芯片产品采购订单，订单金额约24.6亿元（不含税），以美元计价。",
       "important": true,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-22 10:34",
-      "text": "截至早盘收盘，日经225指数涨0.1%，日本东证指数涨0.6%。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 10:32",
-      "text": "量子科技概念震荡调整，电科数字、神州信息跌停，格尔软件、高伟达、楚天龙、盛邦安全等多股跌超7%。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 10:31",
-      "text": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报91900元/吨，较上日16:30价格上涨500元/吨。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 10:29",
-      "text": "中电信人工智能公司完成二轮增资引战",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 10:20",
-      "text": "月之暗面发布首个Flash模型Kimi K3.2 Flash",
+      "time": "12-22 18:33",
+      "text": "Anthropic放缓前沿AI研发的承诺被指流于形式 实际进度未受影响",
       "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-22 10:04",
-      "text": "食品饮料板块异动拉升，来伊份、良品铺子双双涨停，元祖股份、桂发祥、东鹏饮料、三只松鼠、好想你跟涨。",
-      "important": false,
       "source": "华尔街见闻"
     }
   ],
