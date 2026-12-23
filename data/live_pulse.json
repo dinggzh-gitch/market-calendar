@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T05:17:21+08:00",
+  "updatedAt": "2026-12-24T06:33:03+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -40,14 +40,14 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3637.6,
-      "changePct": 0.84,
+      "price": 3641.4,
+      "changePct": 0.95,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.82,
-      "changePct": 0.14,
+      "price": 161.77,
+      "changePct": 0.11,
       "source": "Yahoo"
     },
     "dxy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46894,
-      "changePct": -0.81,
+      "price": 47120,
+      "changePct": -3,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1514.15,
-      "changePct": -0.86,
+      "price": 1526.82,
+      "changePct": -2.38,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.88,
-      "changePct": -1.96,
+      "price": 59.16,
+      "changePct": -3.69,
       "source": "CoinGecko"
     }
   },
@@ -90,164 +90,164 @@
   },
   "cnFlash": [
     {
-      "time": "12-24 05:15",
-      "text": "富时A50期指连续夜盘收涨0.3%，报12770点。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1342926.shtml",
+      "time": "12-24 06:32",
+      "text": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
+      "link": "https://wallstreetcn.com/livenews/3220036",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 06:31",
+      "text": "市场消息：英伟达在投资者诉讼中胜诉，该诉讼要求英伟达披露与特朗普相关交易的信息。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1267378.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 05:11",
-      "text": "【乌拉圭将于2027年1月1日起对中国公民免签】据乌拉圭政府23日发表声明，从2027年1月1日起，对持有带电子芯片普通护照、从该国5个主要口岸入境的中国公民实施免签政策。根据声明，从乌拉圭的卡拉斯科国际机场、拉古纳-德尔绍斯国际机场、蒙得维的亚港、科洛尼亚…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1340875.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 05:11",
-      "text": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0.26%，能源业ETF涨0.15%。",
-      "link": "https://wallstreetcn.com/livenews/3220007",
+      "time": "12-24 06:30",
+      "text": "【提醒：日内请重点关注（以下均为北京时间）】 ① 时间待定 日本央行行长植田和男加息会议后首次讲话； ② 全天 澳大利亚、德国、法国、英国、美国、加拿大等多国将提前结束股市交易，印尼、菲律宾、丹麦、希腊、意大利、挪威、瑞士、波兰、巴西、委内瑞拉等国休市； ③…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7444933.shtml",
       "ashare": true,
       "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:11",
-      "text": "美国能源部提议制定规则，以保护美国电力基础设施。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1340566.shtml",
-      "ashare": false,
-      "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 05:09",
-      "text": "俄罗斯国防部表示，其部队正在遵守现已生效的停火，并承诺若发现乌克兰方面违反停火，将作出回应。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7518292.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 05:09",
-      "text": "Freedom Holding Corp.披露计划向英伟达下达4亿美元设备订单，并在哈萨克斯坦建设人工智能（AI）基础设施。 计划部署432台英伟达B300服务器，并于2027年推出GPU云服务。",
-      "link": "https://wallstreetcn.com/livenews/3220006",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:07",
-      "text": "标普500指数的11个板块中，信息技术/科技板块水手长1.35%，工业板块涨1.31%，能源板块涨0.16%表现倒数第二。",
-      "link": "https://wallstreetcn.com/livenews/3220005",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:07",
-      "text": "Freedom Holding Corp计划部署432台英伟达B300服务器，并于2027年推出GPU云服务。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7517094.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 05:05",
-      "text": "美光科技对Wolfspeed持股9.6%。",
-      "link": "https://wallstreetcn.com/livenews/3220004",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:05",
-      "text": "【俄罗斯国防部宣布24日至26日特别军事行动全线临时停火】俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。（新华社）",
-      "link": "https://wallstreetcn.com/livenews/3220003",
+      "time": "12-24 06:29",
+      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "link": "https://wallstreetcn.com/livenews/3220035",
       "ashare": false,
       "important": true,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 05:04",
-      "text": "钯金期货日内涨3%，现报923.00美元/盎司。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1336956.shtml",
+      "time": "12-24 06:26",
+      "text": "【波兰军备部门签署合同采购46部火控雷达】据波兰媒体报道，波兰军备局23日签署一项价值约83亿兹罗提（约合20亿美元）的合同，采购46部多功能火控雷达，用于“纳雷夫”防空系统建设。在当天举行的签约仪式上，波兰国防部副部长玛格达莱娜·索布科维亚克-恰尔内茨卡表…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7441967.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 06:23",
+      "text": "标普道琼斯指数公司正就道琼斯伊斯兰债券投资级精选10%上限指数总回报指数的潜在调整与市场参与者进行咨询。",
+      "link": "https://wallstreetcn.com/livenews/3220034",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 06:23",
+      "text": "动静极大！中情局局长当众手戳一美国高官胸口，扬言：我会毁了你",
+      "link": "https://wallstreetcn.com/livenews/3220033",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 06:23",
+      "text": "市场消息：众议院民主党领袖杰弗里斯今天与美国总统特朗普通话，商议明年 1 月举行面谈。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1260909.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 06:18",
+      "text": "【美CIA局长当众手戳一美国高官胸口 扬言：我会毁了你】据Politico报道，美国中央情报局（CIA）局长拉特克利夫当地时间周二晚在位于佛州的特朗普海湖庄园内，与联邦住房金融局局长、前代理国家情报总监普尔特发生激烈冲突。据知情人士描述，拉特克利夫突然冲进了…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7435663.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 06:15",
+      "text": "美国参议院Gallego喊话马斯克：多张传票来了。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1255193.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 06:12",
+      "text": "周三（12月23日）纽约尾盘，现货黄金涨涨0.72%，报2625.58美元/盎司，全天呈现出W形反转行情，北京时间21:30发布美国PCE通胀指标时微幅上扬至2608.55美元，随后走低、23:18刷新日低至3568.30美元，之后持续走高。 现货白银涨1.…",
+      "link": "https://wallstreetcn.com/livenews/3220031",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 06:06",
+      "text": "周三（12月23日）纽约尾盘，标普500股指期货最终涨0.94%，道指期货涨0.77%，纳斯达克100股指期货涨1.41%。 罗素2000股指期货涨0.62%。",
+      "link": "https://wallstreetcn.com/livenews/3220030",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 06:06",
+      "text": "【钢市冬储转向“风险共担” 产业链聚焦明年需求兑现】年末冬储窗口期来临，相较往年，本轮冬储落地偏晚、成交难以放量，钢厂普遍采用点价、后结算等风险共担方案，市场主动囤货意愿回落，价格博弈转向按需定储。伴随成本偏强、需求减弱，近年来钢企利润持续承压，煤钢焦产业链…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1248189.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 06:05",
+      "text": "【估值回归拥挤度降温 小微盘ETF份额逆市抬升】下半年以来，在部分赛道交易拥挤度较高的背景下，不少资金悄然转向“低拥挤”领域。据证券时报记者统计，小微盘特征显著的36只中证1000、中证2000相关ETF下半年以来获资金踊跃认购，其中35只实现份额增长，龙头…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7426746.shtml",
       "ashare": true,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 05:03",
-      "text": "美国证券交易委员会文件显示，截至2026年12月18日，美光科技持有Wolfspeed Inc 9.6%的被动股权。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7515452.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 05:02",
-      "text": "ANTHROPIC股价收盘上涨11%，结束两连跌。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7514510.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 05:02",
-      "text": "Anthropic收涨11%，结束此前连跌两个交易日的表现。 英伟达收涨4.4%，在标普500指数成分股中点数涨幅最大。",
-      "link": "https://wallstreetcn.com/livenews/3220002",
+      "time": "12-24 06:05",
+      "text": "周三（12月23日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7089元，较周二纽约尾盘涨16点，日内整体交投于6.7140-6.7060元区间。",
+      "link": "https://wallstreetcn.com/livenews/3220029",
       "ashare": true,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 05:01",
-      "text": "俄罗斯和乌克兰开始为期48小时的节日停火。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfekrx6454639.shtml",
+      "time": "12-24 06:04",
+      "text": "美国总统特朗普签署美国农业法案，使其成为法律。",
+      "link": "https://wallstreetcn.com/livenews/3220028",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 06:02",
+      "text": "【美联储明年1月加息25个基点的概率为85%】据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为3.7%，累计加息25个基点的概率为32%，累计加息50个基点的概率为64.3%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1245277.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 05:01",
-      "text": "纽约期金突破3640美元/盎司，日内涨0.91%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfekrx6454606.shtml",
+      "time": "12-24 06:01",
+      "text": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%。",
+      "link": "https://wallstreetcn.com/livenews/3220026",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 05:59",
+      "text": "特朗普：各州必须核实食品券申领人的资格。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1243229.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 05:01",
-      "text": "OpenAI首席执行官Altman：随着超级智能问世，联邦政府给出清晰指引，将惠及美国民众以及整个行业。统一的安全标准尤其重要，能够引导前沿领域的决策与风险管理，让产业生态的运行更具可预期性。为此，我们提议设立一家联邦机构，承担双重职责：保护民众免受人工智能…",
-      "link": "https://wallstreetcn.com/livenews/3220001",
+      "time": "12-24 05:58",
+      "text": "特朗普：将签署行政令，开展专项行动打击食品券欺诈。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyt7097785.shtml",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:01",
-      "text": "OpenAI首席执行官Altman：OpenAI 的安全承诺并不取决于政府是否、以及如何监管人工智能。我们主动大幅放缓能力迭代速度，优先聚焦安全保障。我们认为，无论是 OpenAI 还是整个行业，继续研发更高智能的模型，核心前提是其安全论证具备可信度。",
-      "link": "https://wallstreetcn.com/livenews/3220000",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:01",
-      "text": "OpenAI首席执行官Altman：OpenAI对安全的承诺不取决于政府是否监管人工智能，也不取决于政府如何监管。",
-      "link": "https://wallstreetcn.com/livenews/3219999",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:00",
-      "text": "OpenAI首席执行官Altman：我们提出如下原则。 1、该机构应只针对少数研发最先进人工智能系统的企业，并且仅监管那些具备造成灾难性伤害潜力的系统。 2、为顶尖人工智能系统设定统一的能力上限；若要突破上限，必须提交安全论证（评估维度可包含模型综合智能水平…",
-      "link": "https://wallstreetcn.com/livenews/3219998",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
+      "source": "新浪7×24"
     }
   ],
   "headlines": [
