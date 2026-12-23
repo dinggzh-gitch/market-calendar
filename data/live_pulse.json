@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T00:59:55+08:00",
+  "updatedAt": "2026-12-24T05:17:21+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,58 +28,58 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24815.35,
-      "changePct": 0.28,
+      "price": 25028.96,
+      "changePct": 1.14,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7330.29,
-      "changePct": 0.17,
+      "price": 7378.44,
+      "changePct": 0.82,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3601.7,
-      "changePct": -0.16,
+      "price": 3637.6,
+      "changePct": 0.84,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.88,
-      "changePct": 0.18,
+      "price": 161.82,
+      "changePct": 0.14,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.41,
-      "changePct": 0.28,
+      "price": 106.34,
+      "changePct": 0.21,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 5.04,
-      "changePct": 0.58,
+      "price": 5.03,
+      "changePct": 0.34,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 46795,
-      "changePct": 3.2,
+      "price": 46894,
+      "changePct": -0.81,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1504.14,
-      "changePct": 2.37,
+      "price": 1514.15,
+      "changePct": -0.86,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.63,
-      "changePct": 2.03,
+      "price": 58.88,
+      "changePct": -1.96,
       "source": "CoinGecko"
     }
   },
@@ -90,164 +90,164 @@
   },
   "cnFlash": [
     {
-      "time": "12-24 00:56",
-      "text": "英国中长期收益率涨约2个基点",
-      "link": "https://wallstreetcn.com/livenews/3219920",
+      "time": "12-24 05:15",
+      "text": "富时A50期指连续夜盘收涨0.3%，报12770点。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1342926.shtml",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-24 00:50",
-      "text": "受AI担忧影响，新兴市场股票恐创2020年以来最差单季表现",
-      "link": "https://wallstreetcn.com/livenews/3219919",
+      "time": "12-24 05:11",
+      "text": "【乌拉圭将于2027年1月1日起对中国公民免签】据乌拉圭政府23日发表声明，从2027年1月1日起，对持有带电子芯片普通护照、从该国5个主要口岸入境的中国公民实施免签政策。根据声明，从乌拉圭的卡拉斯科国际机场、拉古纳-德尔绍斯国际机场、蒙得维的亚港、科洛尼亚…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1340875.shtml",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-24 00:43",
-      "text": "美国加强了在古巴附近的侦察飞行。（纽约时报）",
-      "link": "https://wallstreetcn.com/livenews/3219918",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:42",
-      "text": "荷兰天然气期货跌超6.4%",
-      "link": "https://wallstreetcn.com/livenews/3219917",
+      "time": "12-24 05:11",
+      "text": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0.26%，能源业ETF涨0.15%。",
+      "link": "https://wallstreetcn.com/livenews/3220007",
       "ashare": true,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 00:38",
-      "text": "明晟公司MSCI北欧国家指数涨1%，连续五个交易日上涨，报409.80点。 在十个板块中，北欧工业板块涨幅最大。 爱立信（Telefonaktiebolaget LM Ericsson）涨2.8%，在一众北欧个股里领跑。",
-      "link": "https://wallstreetcn.com/livenews/3219916",
+      "time": "12-24 05:11",
+      "text": "美国能源部提议制定规则，以保护美国电力基础设施。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1340566.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 05:09",
+      "text": "俄罗斯国防部表示，其部队正在遵守现已生效的停火，并承诺若发现乌克兰方面违反停火，将作出回应。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7518292.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 05:09",
+      "text": "Freedom Holding Corp.披露计划向英伟达下达4亿美元设备订单，并在哈萨克斯坦建设人工智能（AI）基础设施。 计划部署432台英伟达B300服务器，并于2027年推出GPU云服务。",
+      "link": "https://wallstreetcn.com/livenews/3220006",
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 00:37",
-      "text": "阿斯麦拟游说美国修改MATCH法案",
-      "link": "https://wallstreetcn.com/livenews/3219915",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:32",
-      "text": "山西运城新绛县一厂区发生爆炸，爆炸至少造成2人死亡",
-      "link": "https://wallstreetcn.com/livenews/3219914",
+      "time": "12-24 05:07",
+      "text": "标普500指数的11个板块中，信息技术/科技板块水手长1.35%，工业板块涨1.31%，能源板块涨0.16%表现倒数第二。",
+      "link": "https://wallstreetcn.com/livenews/3220005",
       "ashare": true,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 00:32",
-      "text": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
-      "link": "https://wallstreetcn.com/livenews/3219913",
-      "ashare": true,
+      "time": "12-24 05:07",
+      "text": "Freedom Holding Corp计划部署432台英伟达B300服务器，并于2027年推出GPU云服务。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7517094.shtml",
+      "ashare": false,
       "important": false,
-      "source": "见闻·全球"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-24 00:31",
-      "text": "美国财政部拍卖两年期浮息国债（FRNS），贴现利率0.075%，投标倍数2.84。",
-      "link": "https://wallstreetcn.com/livenews/3219912",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:30",
-      "text": "德国DAX 30指数初步收涨1.5%，报26328.10点。 法国股指初步收涨1.09%，意大利股指初步收涨1.11%、银行指数涨1.41%，英国股指初步收涨1.01%。",
-      "link": "https://wallstreetcn.com/livenews/3219911",
+      "time": "12-24 05:05",
+      "text": "美光科技对Wolfspeed持股9.6%。",
+      "link": "https://wallstreetcn.com/livenews/3220004",
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 00:30",
-      "text": "欧洲STOXX 600指数初步收涨1.05%，报657.37点。 欧元区STOXX 50指数初步收涨1.14%，报6243.37点，高开之后平缓地继续上涨。 富时泛欧绩优300指数初步收涨1.1%，报2617.89点。",
-      "link": "https://wallstreetcn.com/livenews/3219910",
+      "time": "12-24 05:05",
+      "text": "【俄罗斯国防部宣布24日至26日特别军事行动全线临时停火】俄罗斯国防部24日凌晨通报说，自莫斯科时间24日零时至26日零时，俄军在特别军事行动的整条交火线上实施临时停火。（新华社）",
+      "link": "https://wallstreetcn.com/livenews/3220003",
       "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:23",
-      "text": "FTAI Aviation Ltd.上涨4.2%，刷新日高。 Jefferies称，与马斯克旗下太空探索公SpaceX关联的数据中心许可包含FTAI的产品。",
-      "link": "https://wallstreetcn.com/livenews/3219908",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:12",
-      "text": "百度百舸披露具身训练评测提速，000回合评测压缩至1.77小时",
-      "link": "https://wallstreetcn.com/livenews/3219907",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:10",
-      "text": "日本执政阵营强推削减议席相关法案引担忧",
-      "link": "https://wallstreetcn.com/livenews/3219906",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:03",
-      "text": "应对恶劣天气，国新泽西州将进入紧急状态",
-      "link": "https://wallstreetcn.com/livenews/3219905",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 00:00",
-      "text": "美国参议院Warren要求监察机构审查统计机构的完整性",
-      "link": "https://wallstreetcn.com/livenews/3219904",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 23:32",
-      "text": "在经历数周的极端紧缺后，铝现货溢价有所回落",
-      "link": "https://wallstreetcn.com/livenews/3219898",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-23 23:30",
-      "text": "美国能源信息署（EIA）：美国上周EIA原油库存增加82.8万桶，分析师预期减少98.4万桶，之前一周下降207.4万桶。 美国西海岸汽油库存创季节性历史新低。 美国炼油厂原油净投入量升至2019年12月以来最高水平。 美国炼油厂最新一周开工率升至1998年…",
-      "link": "https://wallstreetcn.com/livenews/3219897",
-      "ashare": true,
       "important": true,
-      "source": "见闻·A股"
+      "source": "见闻·全球"
     },
     {
-      "time": "12-23 23:21",
-      "text": "马斯克旗下太空探索公司SpaceX涨5%，刷新最近两个月盘中最高位，目前在纳斯达克100指数的成分股中领跑。 分析师们上调评级和目标价，越来越看好AI（人工智能）和增长。 据纽约时报，该公司明年了将采购价值2500亿美元的英伟达芯片。",
-      "link": "https://wallstreetcn.com/livenews/3219889",
+      "time": "12-24 05:04",
+      "text": "钯金期货日内涨3%，现报923.00美元/盎司。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksh1336956.shtml",
       "ashare": true,
       "important": false,
-      "source": "见闻·A股"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-23 23:20",
-      "text": "内盘期货夜市普遍收跌，纯苯、低硫燃油夜盘收跌3.74%，苯乙烯跌3.32%，燃油跌3.25%，LPG跌3.23%，沥青、乙二醇、短纤、聚丙烯、对二甲苯、PTA至多跌2.79%，铁矿石跌1.45%。 热卷、螺纹钢夜盘至多收涨0.14%，玻璃涨0.33%，焦炭涨…",
-      "link": "https://wallstreetcn.com/livenews/3219888",
+      "time": "12-24 05:03",
+      "text": "美国证券交易委员会文件显示，截至2026年12月18日，美光科技持有Wolfspeed Inc 9.6%的被动股权。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7515452.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 05:02",
+      "text": "ANTHROPIC股价收盘上涨11%，结束两连跌。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeksq7514510.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 05:02",
+      "text": "Anthropic收涨11%，结束此前连跌两个交易日的表现。 英伟达收涨4.4%，在标普500指数成分股中点数涨幅最大。",
+      "link": "https://wallstreetcn.com/livenews/3220002",
       "ashare": true,
       "important": false,
-      "source": "见闻·A股"
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 05:01",
+      "text": "俄罗斯和乌克兰开始为期48小时的节日停火。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfekrx6454639.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 05:01",
+      "text": "纽约期金突破3640美元/盎司，日内涨0.91%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfekrx6454606.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 05:01",
+      "text": "OpenAI首席执行官Altman：随着超级智能问世，联邦政府给出清晰指引，将惠及美国民众以及整个行业。统一的安全标准尤其重要，能够引导前沿领域的决策与风险管理，让产业生态的运行更具可预期性。为此，我们提议设立一家联邦机构，承担双重职责：保护民众免受人工智能…",
+      "link": "https://wallstreetcn.com/livenews/3220001",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 05:01",
+      "text": "OpenAI首席执行官Altman：OpenAI 的安全承诺并不取决于政府是否、以及如何监管人工智能。我们主动大幅放缓能力迭代速度，优先聚焦安全保障。我们认为，无论是 OpenAI 还是整个行业，继续研发更高智能的模型，核心前提是其安全论证具备可信度。",
+      "link": "https://wallstreetcn.com/livenews/3220000",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 05:01",
+      "text": "OpenAI首席执行官Altman：OpenAI对安全的承诺不取决于政府是否监管人工智能，也不取决于政府如何监管。",
+      "link": "https://wallstreetcn.com/livenews/3219999",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 05:00",
+      "text": "OpenAI首席执行官Altman：我们提出如下原则。 1、该机构应只针对少数研发最先进人工智能系统的企业，并且仅监管那些具备造成灾难性伤害潜力的系统。 2、为顶尖人工智能系统设定统一的能力上限；若要突破上限，必须提交安全论证（评估维度可包含模型综合智能水平…",
+      "link": "https://wallstreetcn.com/livenews/3219998",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
     }
   ],
   "headlines": [
