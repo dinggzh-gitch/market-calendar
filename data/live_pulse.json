@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T08:09:06+08:00",
+  "updatedAt": "2026-12-23T16:17:56+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3603.06,
-      "changePct": -0.58,
+      "price": 3578.63,
+      "changePct": -0.68,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2284.84,
-      "changePct": -3.4,
+      "price": 2227.33,
+      "changePct": -2.52,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1280.35,
-      "changePct": -3.73,
+      "price": 1246.21,
+      "changePct": -2.67,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3545.74,
-      "changePct": -2.66,
+      "price": 3598.01,
+      "changePct": 1.47,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -34,26 +34,26 @@
     },
     "sp500": {
       "name": "标普500",
-      "price": 7318.07,
-      "changePct": 6.16,
+      "price": 7349.16,
+      "changePct": 6.61,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3620.7,
-      "changePct": -3.05,
+      "price": 3619.2,
+      "changePct": -1.6,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.59,
-      "changePct": -0.34,
+      "price": 161.76,
+      "changePct": -0.24,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.13,
-      "changePct": 0.07,
+      "price": 106.36,
+      "changePct": 0.06,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47838,
-      "changePct": 6.41,
+      "price": 47242,
+      "changePct": 5,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1540.71,
-      "changePct": 3.81,
+      "price": 1521.96,
+      "changePct": 4.71,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.29,
-      "changePct": 3.86,
+      "price": 59.03,
+      "changePct": 3.79,
       "source": "CoinGecko"
     }
   },
@@ -90,50 +90,50 @@
   },
   "cnFlash": [
     {
-      "time": "12-23 08:05",
-      "text": "韩国首尔综指上涨1%。三星电子涨超2%，SK海力士涨超1%。",
+      "time": "12-23 16:12",
+      "text": "税务部门为何公开点名潘张欣等人？原因是税务部门联系不上这些人",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 08:03",
-      "text": "华联控股：终止收购Argentum Lithium S.A.100%股份",
+      "time": "12-23 16:10",
+      "text": "港股收盘：恒生指数收涨1.63%，恒生科技指数收涨1.32%。科网股强势，腾讯控股、网易、美团领涨。央企股整体表现不俗，中国石油股份、中国神华、中国人寿走强。光通信板块继续调整，中际旭创创新低。南向资金净卖出超19亿港元。",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-23 16:09",
+      "text": "税务部门公告提醒潘张欣等5人办理离岸信托个税申报",
+      "important": true,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-23 16:07",
+      "text": "马来西亚国防部长宣布辞职",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 08:01",
-      "text": "日经225指数低开0.28%。韩国首尔综指高开0.5%。",
+      "time": "12-23 16:06",
+      "text": "限期两月离境，美国拟驱逐无绿卡索马里难民",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 08:00",
-      "text": "日本央行发布10月政策会议纪要。 日本央行一位委员：条件允许时应再次加息。 日本央行一位委员：利率目前处于估测的中性利率区间内。",
+      "time": "12-23 16:06",
+      "text": "用电激增，秘鲁电网明年1月进入紧急状态",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 08:00",
-      "text": "中国即将发行或正在发行的国债和政策性金融债",
+      "time": "12-23 16:06",
+      "text": "国家能源局：持续加强农村能源基础设施建设",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 08:00",
-      "text": "中国即将发行或正在发行的地方政府债",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-23 07:41",
-      "text": "特朗普：如果伊朗不投降，我们可能会就伊朗问题做出决定。 讨论了对以色列的军事援助问题。以色列不再指望获得军事援助。 土耳其总统埃尔多安站在我这边，所以他也站在以色列这边。 今天没有谈对伊朗的打击行动问题。",
-      "important": false,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-23 07:38",
-      "text": "以色列总理艾森科特：与特朗普的会晤很好，讨论了很多问题。",
+      "time": "12-23 16:02",
+      "text": "欧股开盘集体走高，欧洲斯托克50指数涨0.76%，英国富时100指数涨0.43%，法国CAC40指数涨0.79%，德国DAX指数涨0.74%。",
       "important": false,
       "source": "华尔街见闻"
     }
