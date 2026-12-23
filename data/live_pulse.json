@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T05:25:42+08:00",
+  "updatedAt": "2026-12-23T08:09:06+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -40,19 +40,19 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3616.5,
-      "changePct": -3.16,
+      "price": 3620.7,
+      "changePct": -3.05,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.67,
-      "changePct": -0.08,
+      "price": 161.59,
+      "changePct": -0.34,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.12,
+      "price": 106.13,
       "changePct": 0.07,
       "source": "Yahoo"
     },
@@ -66,74 +66,74 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47550,
-      "changePct": 6.02,
+      "price": 47838,
+      "changePct": 6.41,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1531.04,
-      "changePct": 3.82,
+      "price": 1540.71,
+      "changePct": 3.81,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.37,
-      "changePct": 5.21,
+      "price": 60.29,
+      "changePct": 3.86,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 12,
+    "value": 10,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-23 05:20",
-      "text": "提醒：北京时间05:30，美国石油协会（API）将发布行业版原油库存周报，非API会员最早可在05:32前后获得数据详情。",
+      "time": "12-23 08:05",
+      "text": "韩国首尔综指上涨1%。三星电子涨超2%，SK海力士涨超1%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 05:15",
-      "text": "富时A50期指连续夜盘收涨0.44%，报22386点。",
+      "time": "12-23 08:03",
+      "text": "华联控股：终止收购Argentum Lithium S.A.100%股份",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 05:14",
-      "text": "比特币短线大涨，Anthropic在GitHub发布量子报告",
-      "important": true,
-      "source": "华尔街见闻"
-    },
-    {
-      "time": "12-23 05:10",
-      "text": "美军称在阿曼湾打击一艘试图突破封锁的商船",
+      "time": "12-23 08:01",
+      "text": "日经225指数低开0.28%。韩国首尔综指高开0.5%。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 05:10",
-      "text": "周二（12月22日），美股行业ETF涨跌各异，半导体ETF收跌4.73%，全球科技股指数ETF、科技行业ETF、全球航空业ETF、网络股指数ETF至多跌2.39%，能源业ETF涨1.47%。 标普500指数的11个板块中，信息技术/科技板块收跌2.06%——成分股中铿腾电子、高意",
+      "time": "12-23 08:00",
+      "text": "日本央行发布10月政策会议纪要。 日本央行一位委员：条件允许时应再次加息。 日本央行一位委员：利率目前处于估测的中性利率区间内。",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 05:05",
-      "text": "Adnoc寻求购买两艘老旧LNG运输船以执行霍尔木兹海峡航线",
+      "time": "12-23 08:00",
+      "text": "中国即将发行或正在发行的国债和政策性金融债",
       "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 05:04",
-      "text": "美国最大电力拍卖价格创纪录，电力缺口扩大",
-      "important": true,
+      "time": "12-23 08:00",
+      "text": "中国即将发行或正在发行的地方政府债",
+      "important": false,
       "source": "华尔街见闻"
     },
     {
-      "time": "12-23 05:03",
-      "text": "Anthropic最近两个交易日合计下跌11%，创该公司美国IPO以来最差连续两天表现。",
+      "time": "12-23 07:41",
+      "text": "特朗普：如果伊朗不投降，我们可能会就伊朗问题做出决定。 讨论了对以色列的军事援助问题。以色列不再指望获得军事援助。 土耳其总统埃尔多安站在我这边，所以他也站在以色列这边。 今天没有谈对伊朗的打击行动问题。",
+      "important": false,
+      "source": "华尔街见闻"
+    },
+    {
+      "time": "12-23 07:38",
+      "text": "以色列总理艾森科特：与特朗普的会晤很好，讨论了很多问题。",
       "important": false,
       "source": "华尔街见闻"
     }
