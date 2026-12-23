@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T21:14:47+08:00",
+  "updatedAt": "2026-12-24T00:59:55+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,58 +28,58 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24745.98,
-      "changePct": -1.08,
+      "price": 24815.35,
+      "changePct": 0.28,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7318.07,
-      "changePct": 0.23,
+      "price": 7330.29,
+      "changePct": 0.17,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3615.3,
-      "changePct": 0.22,
+      "price": 3601.7,
+      "changePct": -0.16,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.79,
-      "changePct": 0.12,
+      "price": 161.88,
+      "changePct": 0.18,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.32,
-      "changePct": 0.2,
+      "price": 106.41,
+      "changePct": 0.28,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 5.01,
-      "changePct": 0.02,
+      "price": 5.04,
+      "changePct": 0.58,
       "source": "Yahoo"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47209,
-      "changePct": 4.48,
+      "price": 46795,
+      "changePct": 3.2,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1519.92,
-      "changePct": 3.85,
+      "price": 1504.14,
+      "changePct": 2.37,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 58.99,
-      "changePct": 3.31,
+      "price": 58.63,
+      "changePct": 2.03,
       "source": "CoinGecko"
     }
   },
@@ -90,161 +90,161 @@
   },
   "cnFlash": [
     {
-      "time": "12-23 21:00",
-      "text": "夜盘期货开盘，原油跌超3%，对二甲苯、合成橡胶、苯乙烯、低硫燃油、沥青、乙二醇、纯苯、燃油、LPG跌超2%；焦煤涨超1%。",
-      "link": "https://wallstreetcn.com/livenews/3219815",
+      "time": "12-24 00:56",
+      "text": "英国中长期收益率涨约2个基点",
+      "link": "https://wallstreetcn.com/livenews/3219920",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:50",
+      "text": "受AI担忧影响，新兴市场股票恐创2020年以来最差单季表现",
+      "link": "https://wallstreetcn.com/livenews/3219919",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:43",
+      "text": "美国加强了在古巴附近的侦察飞行。（纽约时报）",
+      "link": "https://wallstreetcn.com/livenews/3219918",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:42",
+      "text": "荷兰天然气期货跌超6.4%",
+      "link": "https://wallstreetcn.com/livenews/3219917",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:38",
+      "text": "明晟公司MSCI北欧国家指数涨1%，连续五个交易日上涨，报409.80点。 在十个板块中，北欧工业板块涨幅最大。 爱立信（Telefonaktiebolaget LM Ericsson）涨2.8%，在一众北欧个股里领跑。",
+      "link": "https://wallstreetcn.com/livenews/3219916",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:37",
+      "text": "阿斯麦拟游说美国修改MATCH法案",
+      "link": "https://wallstreetcn.com/livenews/3219915",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:32",
+      "text": "山西运城新绛县一厂区发生爆炸，爆炸至少造成2人死亡",
+      "link": "https://wallstreetcn.com/livenews/3219914",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:32",
+      "text": "美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。",
+      "link": "https://wallstreetcn.com/livenews/3219913",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:31",
+      "text": "美国财政部拍卖两年期浮息国债（FRNS），贴现利率0.075%，投标倍数2.84。",
+      "link": "https://wallstreetcn.com/livenews/3219912",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:30",
+      "text": "德国DAX 30指数初步收涨1.5%，报26328.10点。 法国股指初步收涨1.09%，意大利股指初步收涨1.11%、银行指数涨1.41%，英国股指初步收涨1.01%。",
+      "link": "https://wallstreetcn.com/livenews/3219911",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:30",
+      "text": "欧洲STOXX 600指数初步收涨1.05%，报657.37点。 欧元区STOXX 50指数初步收涨1.14%，报6243.37点，高开之后平缓地继续上涨。 富时泛欧绩优300指数初步收涨1.1%，报2617.89点。",
+      "link": "https://wallstreetcn.com/livenews/3219910",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:23",
+      "text": "FTAI Aviation Ltd.上涨4.2%，刷新日高。 Jefferies称，与马斯克旗下太空探索公SpaceX关联的数据中心许可包含FTAI的产品。",
+      "link": "https://wallstreetcn.com/livenews/3219908",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:12",
+      "text": "百度百舸披露具身训练评测提速，000回合评测压缩至1.77小时",
+      "link": "https://wallstreetcn.com/livenews/3219907",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:10",
+      "text": "日本执政阵营强推削减议席相关法案引担忧",
+      "link": "https://wallstreetcn.com/livenews/3219906",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:03",
+      "text": "应对恶劣天气，国新泽西州将进入紧急状态",
+      "link": "https://wallstreetcn.com/livenews/3219905",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 00:00",
+      "text": "美国参议院Warren要求监察机构审查统计机构的完整性",
+      "link": "https://wallstreetcn.com/livenews/3219904",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 23:32",
+      "text": "在经历数周的极端紧缺后，铝现货溢价有所回落",
+      "link": "https://wallstreetcn.com/livenews/3219898",
       "ashare": true,
       "important": false,
       "source": "见闻·A股"
     },
     {
-      "time": "12-23 20:59",
-      "text": "欧洲基准天然气期货价格一度下跌3.1%，跌破每兆瓦时68欧元，抹去周二的涨幅。",
-      "link": "https://wallstreetcn.com/livenews/3219814",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:49",
-      "text": "阿波罗拟告别“各凭业绩论酬”模式 CEO推动高管薪酬与公司股价挂钩",
-      "link": "https://wallstreetcn.com/livenews/3219813",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:49",
-      "text": "俄方：若乌方违反节日停火，俄将作“大规模回应”",
-      "link": "https://wallstreetcn.com/livenews/3219812",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:48",
-      "text": "一艘液化天然气运输船在波斯湾遇袭",
-      "link": "https://wallstreetcn.com/livenews/3219811",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:46",
-      "text": "美的集团：何享健拟向广东辰略协议转让0.40%股份，转让价每股94.68元",
-      "link": "https://wallstreetcn.com/livenews/3219810",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:37",
-      "text": "肯尼亚宣布本轮埃博拉疫情结束",
-      "link": "https://wallstreetcn.com/livenews/3219809",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:35",
-      "text": "宇树机器人汽配产线多工种落地实践",
-      "link": "https://wallstreetcn.com/livenews/3219808",
-      "ashare": false,
+      "time": "12-23 23:30",
+      "text": "美国能源信息署（EIA）：美国上周EIA原油库存增加82.8万桶，分析师预期减少98.4万桶，之前一周下降207.4万桶。 美国西海岸汽油库存创季节性历史新低。 美国炼油厂原油净投入量升至2019年12月以来最高水平。 美国炼油厂最新一周开工率升至1998年…",
+      "link": "https://wallstreetcn.com/livenews/3219897",
+      "ashare": true,
       "important": true,
-      "source": "见闻·全球"
+      "source": "见闻·A股"
     },
     {
-      "time": "12-23 20:33",
-      "text": "22.5万元/平方米！上海高层住宅单价纪录刷新",
-      "link": "https://wallstreetcn.com/livenews/3219807",
-      "ashare": false,
-      "important": true,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:31",
-      "text": "46个投资项目向民营企业集中推介",
-      "link": "https://wallstreetcn.com/livenews/3219806",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:31",
-      "text": "爱丽家居：拟以现金6亿元收购欧康诺92.27%股权",
-      "link": "https://wallstreetcn.com/livenews/3219805",
+      "time": "12-23 23:21",
+      "text": "马斯克旗下太空探索公司SpaceX涨5%，刷新最近两个月盘中最高位，目前在纳斯达克100指数的成分股中领跑。 分析师们上调评级和目标价，越来越看好AI（人工智能）和增长。 据纽约时报，该公司明年了将采购价值2500亿美元的英伟达芯片。",
+      "link": "https://wallstreetcn.com/livenews/3219889",
       "ashare": true,
       "important": false,
       "source": "见闻·A股"
     },
     {
-      "time": "12-23 20:30",
-      "text": "美国副总统万斯的通讯总监将离职，转投私营部门。（Axios）",
-      "link": "https://wallstreetcn.com/livenews/3219804",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:25",
-      "text": "以新总理：可与叙利亚谈判，但不撤军",
-      "link": "https://wallstreetcn.com/livenews/3219803",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:24",
-      "text": "集邦咨询：DRAM价格持续探底 NAND闪存现货市场触底止跌",
-      "link": "https://wallstreetcn.com/livenews/3219802",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:23",
-      "text": "“腹背受敌”的比特币再迎考验 约90亿美元期权将于圣诞节当天到期",
-      "link": "https://wallstreetcn.com/livenews/3219801",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:23",
-      "text": "机构：DRAM价格持续探底，NAND闪存现货市场触底止跌",
-      "link": "https://wallstreetcn.com/livenews/3219800",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-23 20:17",
-      "text": "*ST英飞：拟终止重大资产重组",
-      "link": "https://wallstreetcn.com/livenews/3219796",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-23 20:17",
-      "text": "英洛华：连续两个交易日收盘价涨幅偏离值累计超20%。磁材和机电产品在具身机器人领域的业务尚处开拓培育初期，未形成批量订单；年产5000吨磁材扩产项目仍处设备调试和试生产阶段，尚未正式投产。",
-      "link": "https://wallstreetcn.com/livenews/3219795",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-23 20:16",
-      "text": "欧洲斯托克600指数延续涨势，触及日内高点，目前上涨1%。",
-      "link": "https://wallstreetcn.com/livenews/3219794",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-23 20:16",
-      "text": "深交所：进一步坚定发展信心，凝聚共识、汇聚合力，全力维护市场平稳运行",
-      "link": "https://wallstreetcn.com/livenews/3219793",
+      "time": "12-23 23:20",
+      "text": "内盘期货夜市普遍收跌，纯苯、低硫燃油夜盘收跌3.74%，苯乙烯跌3.32%，燃油跌3.25%，LPG跌3.23%，沥青、乙二醇、短纤、聚丙烯、对二甲苯、PTA至多跌2.79%，铁矿石跌1.45%。 热卷、螺纹钢夜盘至多收涨0.14%，玻璃涨0.33%，焦炭涨…",
+      "link": "https://wallstreetcn.com/livenews/3219888",
       "ashare": true,
       "important": false,
       "source": "见闻·A股"
@@ -258,6 +258,12 @@
       "source": "美联储讲话"
     },
     {
+      "title": "上交所党委传达学习贯彻中央经济工作会议精神",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
+      "date": "2026-12-16",
+      "source": "上交所要闻"
+    },
+    {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
       "date": "2026-12-16",
@@ -268,6 +274,18 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
       "date": "2026-12-15",
       "source": "美联储讲话"
+    },
+    {
+      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261214_10840815.shtml",
+      "date": "2026-12-14",
+      "source": "上交所要闻"
+    },
+    {
+      "title": "上交所召开市场专家座谈会",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261209_10840403.shtml",
+      "date": "2026-12-09",
+      "source": "上交所要闻"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -286,6 +304,12 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-24",
       "source": "美联储政策"
+    },
+    {
+      "title": "首批主动ETF在上交所上市",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261123_10838703.shtml",
+      "date": "2026-11-23",
+      "source": "上交所要闻"
     }
   ]
 }
