@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T21:13:12+08:00",
+  "updatedAt": "2026-12-23T21:14:47+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -46,7 +46,7 @@
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.78,
+      "price": 161.79,
       "changePct": 0.12,
       "source": "Yahoo"
     },
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47261,
-      "changePct": 4.57,
+      "price": 47209,
+      "changePct": 4.48,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1522.02,
-      "changePct": 3.97,
+      "price": 1519.92,
+      "changePct": 3.85,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.07,
-      "changePct": 3.39,
+      "price": 58.99,
+      "changePct": 3.31,
       "source": "CoinGecko"
     }
   },
@@ -89,118 +89,6 @@
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
-    {
-      "time": "12-23 21:12",
-      "text": "【金旺达目前人形机器人相关配件的收入占比是多少？粤宏远A回应】有投资者向粤宏远A（000573.SZ）提问，金旺达26年11月-12月目前人形机器人相关配件的交付情况和收入占比是多少12月23日，公司回答表示，金旺达主营自动化核心零部件研发、生产、销售，下游…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuq1490797.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:12",
-      "text": "印度银行：网上银行服务已恢复，自12月23日凌晨起正常运行。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuf6634391.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:12",
-      "text": "【SpaceX美股盘前涨超2%】SpaceX美股盘前涨超2%，现报153.39美元。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuw7669274.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:11",
-      "text": "印度银行：网上银行应用暂时停用，以便对来自多个海外国家和印度的多个IP地址进行安全扫描。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuq1490217.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:11",
-      "text": "【Sportradar Group美股盘前跌超11%】Sportradar Group美股盘前跌超11%，现报12.0美元。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuw7668924.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:11",
-      "text": "印度银行表示，监测到大量恶意流量请求，这些请求来自多个国家的多个IP地址以及印度境内。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuq1489770.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:10",
-      "text": "【中信建投证券林煊：推动金融服务从“通道式”向“陪伴式”转变】12月23日，中信建投证券举办“长风万里·科技鹏城”产融策略会暨中信建投未来产业研究深圳行活动。“赛道有多长，我们就陪企业走多远。”中信建投证券执委会委员林煊在开幕致辞中表示，科技与产业正在重构，…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctvc7379351.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:10",
-      "text": "【二六三：未开展网络安全产品或网络安全服务业务】有投资者向二六三（002467.SZ）提问，公司如实披露量子密码网络安全业务营收具体金额，不要以业务在培育期蹭概念。12月23日，公司回答表示，公司未开展网络安全产品或网络安全服务业务，不存在“网络安全”相关在…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctvc7378970.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:09",
-      "text": "【中科星图：募投项目结项 节余7488.39万元补流】中科星图公告称，公司2021年度向特定对象发行A股股票募投项目“GEOVIS Online在线数字地球建设项目”已满足结项条件，本次结项后该次定增募投项目全部实施完毕并完成结项。该项目节余募集资金7488…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuf6632591.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:08",
-      "text": "【公司在量子科技、量子通信等方面有何布局？通则康威回应】有投资者向通则康威（301718.SZ）提问，公司在量子科技、量子密话以及量子通信方面有何布局及相关技术？12月23日，公司回答表示，公司在量子科技、量子密话、量子通信领域暂无直接业务布局。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuq1488500.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:08",
-      "text": "【中科星图：董事会审议通过募投项目结项及3亿元综合授信等议案】中科星图公告，公司第三届董事会第二十四次会议审议通过多项议案：同意对募投项目“GEOVIS Online在线数字地球建设项目”结项，并将节余募集资金永久补充流动资金；同意新增关联方及增加2026年…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuq1488424.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:08",
-      "text": "CareCloud平台现已向客户开放，预计2027年上半年实现更广泛的商业可用性。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuq1487827.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:07",
-      "text": "CareCloud推出AI驱动的SaaS平台Empower，用于主动合规管理。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctvc7377703.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-23 21:06",
-      "text": "【东方电热：目前为止公司机器人热管理业务的营业收入较少】有投资者在互动平台向东方电热（300217.SZ）提问，截止12月，东方电热子公司温擎智控已向某消费级机器人巨头累计交付9000套风冷模组，后续订单仍在持续交付中。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfctuw7665767.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
     {
       "time": "12-23 21:00",
       "text": "夜盘期货开盘，原油跌超3%，对二甲苯、合成橡胶、苯乙烯、低硫燃油、沥青、乙二醇、纯苯、燃油、LPG跌超2%；焦煤涨超1%。",
@@ -248,6 +136,118 @@
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:37",
+      "text": "肯尼亚宣布本轮埃博拉疫情结束",
+      "link": "https://wallstreetcn.com/livenews/3219809",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:35",
+      "text": "宇树机器人汽配产线多工种落地实践",
+      "link": "https://wallstreetcn.com/livenews/3219808",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:33",
+      "text": "22.5万元/平方米！上海高层住宅单价纪录刷新",
+      "link": "https://wallstreetcn.com/livenews/3219807",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:31",
+      "text": "46个投资项目向民营企业集中推介",
+      "link": "https://wallstreetcn.com/livenews/3219806",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:31",
+      "text": "爱丽家居：拟以现金6亿元收购欧康诺92.27%股权",
+      "link": "https://wallstreetcn.com/livenews/3219805",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-23 20:30",
+      "text": "美国副总统万斯的通讯总监将离职，转投私营部门。（Axios）",
+      "link": "https://wallstreetcn.com/livenews/3219804",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:25",
+      "text": "以新总理：可与叙利亚谈判，但不撤军",
+      "link": "https://wallstreetcn.com/livenews/3219803",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:24",
+      "text": "集邦咨询：DRAM价格持续探底 NAND闪存现货市场触底止跌",
+      "link": "https://wallstreetcn.com/livenews/3219802",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:23",
+      "text": "“腹背受敌”的比特币再迎考验 约90亿美元期权将于圣诞节当天到期",
+      "link": "https://wallstreetcn.com/livenews/3219801",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:23",
+      "text": "机构：DRAM价格持续探底，NAND闪存现货市场触底止跌",
+      "link": "https://wallstreetcn.com/livenews/3219800",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-23 20:17",
+      "text": "*ST英飞：拟终止重大资产重组",
+      "link": "https://wallstreetcn.com/livenews/3219796",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-23 20:17",
+      "text": "英洛华：连续两个交易日收盘价涨幅偏离值累计超20%。磁材和机电产品在具身机器人领域的业务尚处开拓培育初期，未形成批量订单；年产5000吨磁材扩产项目仍处设备调试和试生产阶段，尚未正式投产。",
+      "link": "https://wallstreetcn.com/livenews/3219795",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-23 20:16",
+      "text": "欧洲斯托克600指数延续涨势，触及日内高点，目前上涨1%。",
+      "link": "https://wallstreetcn.com/livenews/3219794",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-23 20:16",
+      "text": "深交所：进一步坚定发展信心，凝聚共识、汇聚合力，全力维护市场平稳运行",
+      "link": "https://wallstreetcn.com/livenews/3219793",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
     }
   ],
   "headlines": [
@@ -256,12 +256,6 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
       "date": "2026-12-18",
       "source": "美联储讲话"
-    },
-    {
-      "title": "上交所党委传达学习贯彻中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
-      "date": "2026-12-16",
-      "source": "上交所要闻"
     },
     {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -274,18 +268,6 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
       "date": "2026-12-15",
       "source": "美联储讲话"
-    },
-    {
-      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261214_10840815.shtml",
-      "date": "2026-12-14",
-      "source": "上交所要闻"
-    },
-    {
-      "title": "上交所召开市场专家座谈会",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261209_10840403.shtml",
-      "date": "2026-12-09",
-      "source": "上交所要闻"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -304,12 +286,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-24",
       "source": "美联储政策"
-    },
-    {
-      "title": "首批主动ETF在上交所上市",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261123_10838703.shtml",
-      "date": "2026-11-23",
-      "source": "上交所要闻"
     }
   ]
 }
