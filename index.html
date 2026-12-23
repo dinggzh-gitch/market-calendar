@@ -348,15 +348,44 @@
       display: none;
       flex-direction: column;
       gap: 7px;
+      max-height: 360px;
+      overflow-y: auto;
     }
     .feed-drawer.open { display: flex; }
+    .flash-top-bar {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+    .flash-top-link {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+    .flash-filter-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
     .feed-row {
       display: flex;
       align-items: baseline;
-      gap: 8px;
+      gap: 7px;
       font-size: 12.5px;
       color: var(--ink-secondary);
-      line-height: 1.5;
+      line-height: 1.55;
+      padding: 3px 0;
     }
     .feed-row a { color: var(--ink); }
 
@@ -1044,8 +1073,8 @@
         </div>
         <div class="pulse-head-right">
           <span class="mono" id="pulseUpdatedAt">自动更新</span>
-          <button class="btn btn-sm" id="toggleFlashBtn" aria-expanded="false">7×24 全球快讯</button>
-          <button class="btn btn-sm" id="toggleHeadlinesBtn" aria-expanded="false">美联储动态</button>
+          <button class="btn btn-sm" id="toggleFlashBtn" aria-expanded="false">7×24 快讯</button>
+          <button class="btn btn-sm" id="toggleHeadlinesBtn" aria-expanded="false">上交所 &amp; 美联储</button>
         </div>
       </div>
       <div class="pulse-scroll" id="pulseTickers">
@@ -1053,6 +1082,7 @@
         <div class="ticker-pill"><div class="skeleton-line" style="width:60px"></div><div class="skeleton-line" style="width:82px;margin-top:6px"></div></div>
         <div class="ticker-pill"><div class="skeleton-line" style="width:60px"></div><div class="skeleton-line" style="width:82px;margin-top:6px"></div></div>
       </div>
+      <div class="flash-top-bar" id="flashTopBar" style="display:none;"></div>
       <div class="feed-drawer" id="flashDrawer"></div>
       <div class="feed-drawer" id="headlinesDrawer"></div>
     </div>
@@ -1849,6 +1879,63 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     document.getElementById('halvingProgressText').textContent = `当前 ${TODAY_ISO.slice(0, 7)}（已过约 ${monthsPassed} 个月 / ${pct.toFixed(0)}%）`;
   };
 
+  let flashFilter = 'all';
+
+  const renderFlashDrawer = () => {
+    const allFlash = LIVE_PULSE?.cnFlash || [];
+    const filtered = allFlash.filter(f =>
+      flashFilter === 'all' ? true : (flashFilter === 'ashare' ? !!f.ashare : !!f.important)
+    );
+    const topBar = document.getElementById('flashTopBar');
+    if (allFlash.length) {
+      const top = allFlash.find(f => f.important) || allFlash.find(f => f.ashare) || allFlash[0];
+      const topTag = top.important ? '重点' : top.ashare ? 'A股' : '最新';
+      const topTagCls = top.important ? 'badge-macro' : 'badge-policy';
+      const topHtml = top.link
+        ? `<a class="flash-top-link" href="${esc(top.link)}" target="_blank" rel="noopener noreferrer">${esc(top.text)}</a>`
+        : `<span class="flash-top-link">${esc(top.text)}</span>`;
+      topBar.style.display = 'flex';
+      topBar.innerHTML = `<div style="display:flex;align-items:center;gap:6px;min-width:0;flex:1;"><span class="badge ${topTagCls} mono" style="flex-shrink:0;">${topTag}</span><span class="mono" style="flex-shrink:0;color:var(--ink-muted);">${esc(top.time || '')}</span>${topHtml}</div><button class="btn btn-sm" id="expandFlashInline" style="min-height:24px;padding:2px 8px;font-size:11.5px;flex-shrink:0;">全部 ${allFlash.length} 条</button>`;
+      document.getElementById('expandFlashInline').addEventListener('click', () => {
+        document.getElementById('toggleFlashBtn').click();
+      });
+    } else {
+      topBar.style.display = 'none';
+    }
+
+    const ashareCount = allFlash.filter(f => f.ashare).length;
+    const impCount = allFlash.filter(f => f.important).length;
+    const drawer = document.getElementById('flashDrawer');
+    const filterTabs = `
+      <div class="flash-filter-row">
+        <button class="chip ${flashFilter === 'all' ? 'active' : ''}" data-ff="all" style="min-height:26px;padding:2px 9px;">全部 (${allFlash.length})</button>
+        <button class="chip ${flashFilter === 'ashare' ? 'active' : ''}" data-ff="ashare" style="min-height:26px;padding:2px 9px;">仅看 A 股 (${ashareCount})</button>
+        <button class="chip ${flashFilter === 'important' ? 'active' : ''}" data-ff="important" style="min-height:26px;padding:2px 9px;">源标重点 (${impCount})</button>
+      </div>
+    `;
+    const rowsHtml = filtered.length
+      ? filtered.map(f => {
+          const body = f.link
+            ? `<a href="${esc(f.link)}" target="_blank" rel="noopener noreferrer">${esc(f.text)}</a>`
+            : `<span>${esc(f.text)}</span>`;
+          return `
+            <div class="feed-row">
+              <span class="badge badge-neutral mono" style="flex-shrink:0;">${esc(f.time || '--')}</span>
+              <span class="badge ${f.important ? 'badge-macro' : f.ashare ? 'badge-policy' : 'badge-neutral'}" style="flex-shrink:0;">${esc(f.source || '快讯')}</span>
+              ${body}
+            </div>
+          `;
+        }).join('')
+      : '<div style="font-size:12px;color:var(--ink-muted);padding:8px 0;">当前筛选下暂无快讯</div>';
+    drawer.innerHTML = filterTabs + rowsHtml;
+    drawer.querySelectorAll('[data-ff]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        flashFilter = btn.dataset.ff;
+        renderFlashDrawer();
+      });
+    });
+  };
+
   // Render Live Market Pulse + Dual Feed Drawers
   const renderLivePulse = () => {
     const bar = document.getElementById('pulseBar');
@@ -1865,11 +1952,17 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       sentBadge.textContent = '情绪待更新';
     }
 
-    const orderMarkets = ['sh', 'kc50', 'cyb', 'hstech', 'nasdaq', 'sp500', 'gold', 'usdjpy', 'us10y', 'dxy'];
-    const orderCrypto = ['btc', 'eth', 'sol'];
+    const orderList = [
+      ['markets', 'sh', ''], ['markets', 'kc50', ''], ['markets', 'cyb', ''], ['markets', 'hstech', ''],
+      ['markets', 'nasdaq', ''], ['markets', 'sp500', ''],
+      ['crypto', 'btc', '$'], ['crypto', 'eth', '$'],
+      ['markets', 'gold', ''], ['markets', 'us10y', ''], ['markets', 'usdjpy', ''], ['markets', 'dxy', ''],
+      ['crypto', 'sol', '$']
+    ];
     const items = [];
-    for (const k of orderMarkets) if (LIVE_PULSE.markets?.[k]) items.push({ ...LIVE_PULSE.markets[k], prefix: '' });
-    for (const k of orderCrypto) if (LIVE_PULSE.crypto?.[k]) items.push({ ...LIVE_PULSE.crypto[k], prefix: '$' });
+    for (const [grp, k, prefix] of orderList) {
+      if (LIVE_PULSE[grp]?.[k]) items.push({ ...LIVE_PULSE[grp][k], prefix });
+    }
 
     document.getElementById('pulseTickers').innerHTML = items.map(it => {
       const chg = Number(it.changePct || 0);
@@ -1887,23 +1980,14 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       `;
     }).join('');
 
-    const flash = LIVE_PULSE.cnFlash || [];
-    document.getElementById('flashDrawer').innerHTML = flash.length
-      ? flash.map(f => `
-          <div class="feed-row">
-            <span class="badge badge-neutral mono">${esc(f.time || '--')}</span>
-            <span class="badge ${f.important ? 'badge-macro' : 'badge-policy'}">${esc(f.source || '快讯')}</span>
-            <span>${esc(f.text)}</span>
-          </div>
-        `).join('')
-      : '<div style="font-size:12px;color:var(--ink-muted);">暂无最新快讯</div>';
+    renderFlashDrawer();
 
     const heads = LIVE_PULSE.headlines || [];
     document.getElementById('headlinesDrawer').innerHTML = heads.length
       ? heads.map(h => `
           <div class="feed-row">
-            <span class="badge badge-neutral mono">${esc(h.date || '--')}</span>
-            <span class="badge badge-macro">${esc(h.source)}</span>
+            <span class="badge badge-neutral mono" style="flex-shrink:0;">${esc(h.date || '--')}</span>
+            <span class="badge ${h.source.includes('上交所') ? 'badge-policy' : 'badge-macro'}" style="flex-shrink:0;">${esc(h.source)}</span>
             <a href="${esc(h.link)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a>
           </div>
         `).join('')
@@ -1928,15 +2012,17 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     e.currentTarget.setAttribute('aria-expanded', String(open));
   });
 
-  // Optional live browser-side crypto refresh (real-time to the exact second!)
+  // Non-blocking browser-side live refresh: latest WSCN flash + OKX crypto + Fear & Greed
   const refreshBrowserCryptoLive = async () => {
     if (!LIVE_PULSE) return;
     try {
-      const [okxR, fngR] = await Promise.allSettled([
+      const [okxR, fngR, wscnGR, wscnAR] = await Promise.allSettled([
         Promise.all(['BTC-USDT', 'ETH-USDT', 'SOL-USDT'].map(inst =>
           fetch(`https://www.okx.com/api/v5/market/ticker?instId=${inst}`, { signal: AbortSignal.timeout(4500) }).then(r => r.json())
         )),
-        fetch('https://api.alternative.me/fng/?limit=1', { signal: AbortSignal.timeout(4500) }).then(r => r.json())
+        fetch('https://api.alternative.me/fng/?limit=1', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
+        fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=global-channel&limit=12', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
+        fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=a-stock-channel&limit=10', { signal: AbortSignal.timeout(4500) }).then(r => r.json())
       ]);
       let updated = false;
       if (okxR.status === 'fulfilled') {
@@ -1953,7 +2039,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
               name: names[i],
               price: i === 0 ? Math.round(last) : Number(last.toFixed(2)),
               changePct: open ? Number((((last - open) / open) * 100).toFixed(2)) : 0,
-              source: 'Live'
+              source: 'OKX'
             };
             updated = true;
           }
@@ -1965,10 +2051,46 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         LIVE_PULSE.sentiment = { value: Number(item.value), label: map[item.value_classification] || item.value_classification };
         updated = true;
       }
+      const liveFlash = [];
+      const pushWscn = (res, isA) => {
+        if (res.status !== 'fulfilled') return;
+        for (const it of (res.value?.data?.items || [])) {
+          if (!it || it.is_priced || +it.is_delete) continue;
+          const txt = String(it.title || it.content_text || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+          const ts = Number(it.display_time) * 1000;
+          if (txt.length < 6 || !ts) continue;
+          const d = new Date(ts + 8 * 3600000);
+          liveFlash.push({
+            ts,
+            time: d.toISOString().slice(5, 16).replace('T', ' '),
+            text: txt.length > 130 ? txt.slice(0, 129) + '…' : txt,
+            link: it.uri && String(it.uri).startsWith('https://wallstreetcn.com/') ? it.uri : '',
+            ashare: isA || !!it.channels?.includes('a-stock-channel') || /A股|上证|深证|创业板|科创板|沪指/.test(txt),
+            important: Number(it.score) >= 2,
+            source: isA ? '见闻·A股' : '见闻·全球'
+          });
+        }
+      };
+      pushWscn(wscnGR, false);
+      pushWscn(wscnAR, true);
+      if (liveFlash.length) {
+        liveFlash.sort((a, b) => b.ts - a.ts);
+        const merged = [];
+        const seen = new Set();
+        for (const f of [...liveFlash, ...(LIVE_PULSE.cnFlash || [])]) {
+          const k = f.text.replace(/[\s【】()（）:：,，。…]/g, '').slice(0, 26).toLowerCase();
+          if (seen.has(k)) continue;
+          seen.add(k);
+          merged.push({ time: f.time, text: f.text, link: f.link || '', ashare: !!f.ashare, important: !!f.important, source: f.source || '快讯' });
+          if (merged.length >= 20) break;
+        }
+        LIVE_PULSE.cnFlash = merged;
+        updated = true;
+      }
       if (updated) {
+        renderLivePulse();
         const hm = `${String(new Date().getHours()).padStart(2,'0')}:${String(new Date().getMinutes()).padStart(2,'0')}`;
         document.getElementById('pulseUpdatedAt').textContent = `实时 ${hm}`;
-        renderLivePulse();
       }
     } catch {}
   };
@@ -2875,8 +2997,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         REMOTE_SHARED_NOTES = (shJson.notes || []).map(n => ({ ...n, source: '全站共享' }));
       }
 
-      await fetchCloudNotes();
-
+      // Render IMMEDIATELY from same-origin data (<150ms) — never block first paint on external APIs!
       document.getElementById('updatedMeta').textContent = `更新于 ${fmtUpdatedShort(LIVE_PULSE?.updatedAt || DATA_UPDATED_AT)}`;
       renderLivePulse();
       renderPeriodChips();
@@ -2886,6 +3007,13 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       renderMonthlyMatrix();
       updateStorageStats();
       handleUrlHash();
+
+      // Background non-blocking sync: cloud friend notes + real-time crypto/WSCN flash
+      fetchCloudNotes(false).then(() => {
+        renderSharedNotesForSelected();
+        renderList();
+        updateStorageStats();
+      });
       refreshBrowserCryptoLive();
       if (manual) showToast('已同步最新行情、快讯与共享笔记');
     } catch (err) {
