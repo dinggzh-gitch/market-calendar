@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T05:15:41+08:00",
+  "updatedAt": "2026-12-25T07:53:29+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -41,13 +41,13 @@
     "gold": {
       "name": "COMEX黄金",
       "price": 3646.7,
-      "changePct": 0.78,
+      "changePct": 0,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.92,
-      "changePct": 0.09,
+      "price": 161.93,
+      "changePct": 0.1,
       "source": "Yahoo"
     },
     "dxy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 48520,
-      "changePct": 3.51,
+      "price": 49303,
+      "changePct": 4.91,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1546.19,
-      "changePct": 2.12,
+      "price": 1563.16,
+      "changePct": 2.6,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.22,
-      "changePct": 2.3,
+      "price": 61.34,
+      "changePct": 3.7,
       "source": "CoinGecko"
     }
   },
@@ -90,163 +90,163 @@
   },
   "cnFlash": [
     {
-      "time": "12-25 05:15",
-      "text": "富时A50期指连续夜盘收跌0.02%，报12687点。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxe0979671.shtml",
+      "time": "12-25 07:51",
+      "text": "【福特就一氧化碳泄露问题再发警告：所涉车型在行驶过程中也可能发生泄露】福特汽车公司周三表示，受排气系统缺陷影响，Bronco Sport 和 Escape车型在行驶过程中也可能发生一氧化碳泄漏，而不只是此前描述的在怠速状态下。本月初，福特宣布因这一排气系统问…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfk7115776.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 05:15",
-      "text": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6678108.shtml",
+      "time": "12-25 07:51",
+      "text": "【特朗普称乌克兰将通过北约获得部分“爱国者”导弹】美国总统特朗普表示，美国正通过欧洲盟友向乌克兰交付部分“爱国者”（Patriot）防空导弹。特朗普在佛罗里达州对记者发表了上述讲话。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7204214.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 05:14",
-      "text": "【特朗普称将在几周内决定是否对古巴采取军事行动】美国总统特朗普24日表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。特朗普在接受美国全国广播公司电话采访时作出上述表态。被问及美国军事介入古巴的可能性时，特朗普说，“我们目前还不清楚，但在接下来…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxn7158009.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:08",
-      "text": "国家电投启动2027年度光伏项目集采工作，精准对接即将实施的强制性国标",
-      "link": "https://wallstreetcn.com/livenews/3220585",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-25 05:06",
-      "text": "截至12月15日，纽交所集团的卖空总量为237.9亿股，其中纽交所202亿股、纽交所高增长板25.7亿股、纽交所美国板10.3亿股。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6675008.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:03",
-      "text": "【文件显示美军将出动军机与国民警卫队协助移民执法】备忘录显示，美军将动用飞机及国民警卫队支援移民执法。美联社获取的一份谅解备忘录显示，美军本周同意提供数百小时的飞行时长，配合特朗普政府的遣返行动，国防部批准每周安排 9 架次航班运送非法移民。这份 12 月备…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6674186.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:03",
-      "text": "缅因州中部电力公司报告称，在其总计 690,531 名客户中，有 21,997 名客户断电。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6673880.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:02",
-      "text": "美国军方每周将执行最多九架次遣返航班。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6673707.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:01",
-      "text": "国际仲裁机构伊朗-美国求偿仲裁法庭（IUSCT）裁定，美国须向伊朗支付2.285亿美元赔偿金，包括5407.3万美元本金及1.7445亿美元利息。（伊通社IRNA）",
-      "link": "https://wallstreetcn.com/livenews/3220584",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 05:00",
-      "text": "纽约证券交易所表示，12月中旬的空头头寸增加了2.2%，达到237.9亿股。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxv7253682.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:00",
-      "text": "多伦多股票指数 .GSPTSE 非官方收盘上涨 185.41 点，或 0.53%，报 35,460.25 点。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxn7151592.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 05:00",
-      "text": "头部公司年内相继调价，碳纤维高端产品需求旺盛",
-      "link": "https://wallstreetcn.com/livenews/3220583",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 05:00",
-      "text": "据伊通社（IRNA）报道，国际仲裁机构伊朗-美国求偿仲裁法庭（IUSCT）裁定，美国须向伊朗支付2.285亿美元赔偿金，包括5407.3万美元本金及1.7445亿美元利息。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxn7151099.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 04:59",
-      "text": "美国财政部：截至12月23日，美国政府距离41.1万亿美元的借款上限还差4711亿美元。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxv7253278.shtml",
+      "time": "12-25 07:49",
+      "text": "【外资净买入日股规模势将创13年新高 明年买盘势头有望延续】外国投资者今年净买入日本股票的规模有望创下2013年以来最高水平。一些策略师预计，随着全球人工智能(AI)行情动能减弱，这股买盘势头明年可能延续。根据日本交易所集团的数据，2026年海外投资者连续第…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0935313.shtml",
       "ashare": true,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 04:56",
-      "text": "一项调查发现，美国总统特朗普已将联合国国际移民组织变成其遣返行动的合作伙伴。一些被遣返者表示，由美国国务卿鲁比奥领导的国务院出资的国际移民组织向他们施压，要求他们返回自己逃离的国家。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxe0971194.shtml",
+      "time": "12-25 07:49",
+      "text": "【迅销将上调全球管培生起薪】迅销集团将把在日本通过“全球管培生”项目录用的应届毕业生起薪上调约8%，至每月40万日元。预计年收入为640万日元。该调整适用于3月入职的新员工。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0934999.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 04:51",
-      "text": "据一名以色列官员透露，以色列总理艾森科特目前也在与参议员参议院少数党领袖舒默通话。该官员表示，在经历内塔尼亚胡执政四年的紧张关系后，新一届以色列政府希望修复与民主党的关系。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxe0968936.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 04:49",
-      "text": "专家：量子科技等领域民营企业迎发展良机",
-      "link": "https://wallstreetcn.com/livenews/3220582",
+      "time": "12-25 07:47",
+      "text": "今年“港车北上”车辆超250万辆次",
+      "link": "https://wallstreetcn.com/livenews/3220626",
       "ashare": true,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 04:48",
-      "text": "【圣诞节前拉美货币涨跌互现，古巴局势紧张】周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%，而相应的区域股指涨0.3%。两者均有望连续第二周上涨。墨…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxv7249333.shtml",
+      "time": "12-25 07:47",
+      "text": "【国泰海通：物理AI加速向建筑场景延伸 关注海外工程及年末回款改善】国泰海通发布研报称，物理AI模型持续迭代，建筑空间数据及智能建造应用有望加快落地，推荐机器人应用及建筑数字化企业。建筑行业通常存在年末集中推进工程计量、结算确权及应收账款清收的经营特点，关注…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0933838.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 04:47",
-      "text": "圣诞节前拉美货币涨跌互现，古巴局势紧张",
-      "link": "https://wallstreetcn.com/livenews/3220581",
+      "time": "12-25 07:46",
+      "text": "【中金：2027年农业投资机会或主要来自供给侧】中金农林牧渔2027年度展望认为，2027年农业投资机会或主要来自供给侧，包括生猪产能出清、种业科技创新。政策去产能与市场去产能共同发力，猪价有望在2027年下半年—2028年一季度持续上行，龙头成长与价值兼备…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0933331.shtml",
       "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:46",
+      "text": "【综合近期洪都拉斯移民部门实际做法，中使馆发布中国公民入境洪都拉斯注意事项】综合近期洪都拉斯移民部门实际做法，中国驻洪都拉斯使馆提醒拟来洪中国公民务必注意以下事项：一、针对不同访洪目的，洪方要求出示邀请函等材料并提前向移民局报备，获批后才可入境。二、如希凭中…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfr6619891.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:45",
+      "text": "基准10年期日本国债期货早盘下跌0.02点。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfr6619524.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:45",
+      "text": "日经225指数期货早盘下跌0.2%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0932739.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:44",
+      "text": "市场消息：根据12月24日在官方公报上公布的一项决定，巴西反垄断监管机构Cade对海信和InterDigital展开行政调查，涉及视频编码技术标准必要专利许可方面可能存在的反竞争行为。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfr6618097.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:43",
+      "text": "特朗普：关于塞尔维亚爆炸事件，我们大概会在24小时内知道结果。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7198014.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:43",
+      "text": "特朗普被问及塞尔维亚爆炸事件时表示：不知道幕后是不是俄罗斯。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7197868.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:41",
+      "text": "【今年“港车北上”车辆超250万辆次】据拱北海关统计，截至昨天，今年经港珠澳大桥珠海公路口岸进出境“港车北上”车辆超250万辆次，同比增长22.6%，大湾区融合发展持续加速。自2023年7月“港车北上”政策实施以来，累计进出境香港单牌车超645万辆次，单日最…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7196898.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:40",
+      "text": "【事关36个月及以下婴幼儿服装 新国标将于明年12月实施】记者从国家标准委了解到，新版《机织婴幼儿服装》国家标准已经批准发布，将于2027年12月1日开始实施。新国标适用于36个月及以下婴幼儿，首先，在绳带附件方面，该标准围绕材料选用、结构设计等环节，明确使…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0929118.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 07:33",
+      "text": "我国二手商品交易市场加速扩容，二手经济迎来黄金发展期",
+      "link": "https://wallstreetcn.com/livenews/3220625",
+      "ashare": true,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 04:41",
-      "text": "伊朗军队公布了一批新型且成本效益较高的FPV无人机，这些无人机能够实施精确打击。",
-      "link": "https://wallstreetcn.com/livenews/3220580",
+      "time": "12-25 07:30",
+      "text": "日本11月失业率 2.5%，预期 2.4%，前值 2.4%。",
+      "link": "https://wallstreetcn.com/livenews/3220624",
       "ashare": false,
-      "important": false,
+      "important": true,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-25 07:30",
+      "text": "日本12月东京CPI(除生鲜食品及能源)同比 2.6%，预期 2.7%，前值 2.5%。",
+      "link": "https://wallstreetcn.com/livenews/3220623",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-25 07:30",
+      "text": "日本12月东京CPI同比 3.1%，预期 3.1%，前值 2.8%。",
+      "link": "https://wallstreetcn.com/livenews/3220622",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-25 07:30",
+      "text": "日本12月东京CPI(除生鲜食品)同比 3.1%，预期 3.2%，前值 2.9%。",
+      "link": "https://wallstreetcn.com/livenews/3220621",
+      "ashare": false,
+      "important": true,
       "source": "见闻·全球"
     }
   ],
