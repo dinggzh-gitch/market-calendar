@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T12:49:36+08:00",
+  "updatedAt": "2026-12-24T21:12:57+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3574.93,
-      "changePct": -0.1,
+      "price": 3583.72,
+      "changePct": 0.14,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2229.49,
-      "changePct": 0.1,
+      "price": 2238.04,
+      "changePct": 0.48,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1247.58,
-      "changePct": 0.11,
+      "price": 1263.06,
+      "changePct": 1.35,
       "source": "Tencent"
     },
     "hstech": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3653.2,
-      "changePct": 0.96,
+      "price": 3654.6,
+      "changePct": 0.99,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.82,
-      "changePct": 0.03,
+      "price": 161.96,
+      "changePct": 0.12,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.23,
-      "changePct": -0.12,
+      "price": 106.22,
+      "changePct": -0.13,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47121,
-      "changePct": -0.45,
+      "price": 48554,
+      "changePct": 2.84,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1529.73,
-      "changePct": 0.17,
+      "price": 1567.44,
+      "changePct": 3.12,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.03,
-      "changePct": 0.48,
+      "price": 60.49,
+      "changePct": 2.55,
       "source": "CoinGecko"
     }
   },
@@ -90,163 +90,163 @@
   },
   "cnFlash": [
     {
-      "time": "12-24 12:48",
-      "text": "腾讯混元模型上新",
-      "link": "https://wallstreetcn.com/livenews/3220135",
+      "time": "12-24 21:12",
+      "text": "俄乌互指对方违反停火",
+      "link": "https://wallstreetcn.com/livenews/3220464",
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 12:48",
-      "text": "【科沃斯成立开源智创八界机器人公司】企查查APP显示，近日，科沃斯开源智创八界机器人（苏州）有限公司成立，经营范围包含：智能机器人的研发；智能机器人销售；工程和技术研究和试验发展等。企查查股权穿透显示，该公司由科沃斯全资持股。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7394012.shtml",
+      "time": "12-24 21:12",
+      "text": "【俄乌互指对方违反停火】当地时间12月24日，乌克兰总统泽连斯基表示，自当天零时以来，尚未发现俄军发动导弹袭击、使用航空炸弹或实施大规模无人机袭击的情况，但前线部分地区仍发生俄方违反停火安排的事件。泽连斯基称，前线大多数方向局势保持平静，但仍记录到俄方使用第…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwuf7553453.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:46",
-      "text": "【保时捷中国回应豪车折价传闻：系极端个别经销商报价】“我们注意到近期网络上有关中国市场部分保时捷二手车报价的报道。相关报道似乎主要基于车辆状况未明确的极端个别案例。且报道中提及的价格为个别经销商的报价，并非经核实的实际成交价格，也不足以代表某一车型的整体价格…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7392992.shtml",
+      "time": "12-24 21:12",
+      "text": "【TCL中环：到2031年前后国内12英寸硅片需求占比有望提升至40%左右】12月24日，TCL中环在投资者关系活动中表示，未来几年全球12英寸硅片需求将保持较快增长，中国市场的需求增速有望高于全球平均水平，市场占比将进一步提升。根据机构预测，2026年全球…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtw7412977.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:45",
-      "text": "丰田汽车：11月份从日本出口到美国的汽车数量同比下降1.0%，至56,431辆。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7392434.shtml",
+      "time": "12-24 21:11",
+      "text": "甲醇连续主力合约日内跌1%，现报3195.00元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwuf7553145.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:45",
-      "text": "州长称，乌克兰无人机夜间袭击造成俄罗斯罗斯托夫州一人死亡。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7392282.shtml",
+      "time": "12-24 21:09",
+      "text": "字节跳动前AI负责人吴永辉将离开公司。（The Information）",
+      "link": "https://wallstreetcn.com/livenews/3220463",
       "ashare": false,
       "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:44",
-      "text": "【货运量超500万吨 平陆运河交出通航百日答卷】今年9月，西部陆海新通道骨干工程——平陆运河建成通航，为广西进一步向海图强、开放发展注入了新动能。今天（24日）是平陆运河通航的第100天。截至目前，平陆运河的累计货运量已经超500万吨。货的种类也很丰富，有煤…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwp7587602.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:43",
-      "text": "【基石药业-B(02616)宣布舒格利单抗(择捷美)2026年全球商业化进展】基石药业-B(02616)发布公告，公司自主研发的全人源抗PD-L1单克隆抗体舒格利单抗(择捷美®)2026年全球商业化及监管进展。目前，舒格利单抗的合作网络已覆盖欧洲、中东和非洲…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7390926.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:42",
-      "text": "【南非MeerKAT射电望远镜拍摄到“非洲星云”清晰图像 】南非科技创新部日前发布消息说，扩展后的南非MeerKAT射电望远镜项目拍摄到距离地球约3万光年的“非洲星云”清晰图像。 南非科技创新部22日发表声明说，南非射电天文台本月早些时候发布了扩展后的Mee…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffvw1211494.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:42",
-      "text": "【小鹏副董事长顾宏地减持200万股 当天图灵芯片拆分传闻推股价涨13%】近日，美国证券交易委员会披露文件显示，小鹏集团副董事长、联席总裁顾宏地于12月21日在港交所卖出公司A类普通股，相关披露文件于当地时间12月23日对外公示，本次交易也是自今年3月境外上市…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffvw1211140.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:41",
-      "text": "【巴西里约热内卢2027年开征游客税】巴西里约热内卢市23日宣布，将从2027年3月下旬开始征收游客税，在当地过夜的国际游客每晚需缴纳20巴西雷亚尔（约合23.8元人民币），居住在里约热内卢州之外的国内游客收费减半，里约州居民免费。（新华社）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwm7004953.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:40",
-      "text": "【彩讯股份：公司目前已完成与华为昇腾AI服务器等软硬件兼容性认证】12月24日，彩讯股份在互动平台表示，公司已形成覆盖“AI基础设施平台+模型能力+应用开发平台+行业解决方案”的体系化布局，是华为鸿蒙生态核心ISV及“华为首百家鲲鹏+昇腾ISV合作伙伴”之一…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7388051.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:40",
-      "text": "早间要闻汇总",
-      "link": "https://wallstreetcn.com/livenews/3220131",
-      "ashare": false,
-      "important": true,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 12:39",
-      "text": "永泰能源：董事长窦红平提议公司以集中竞价交易方式回购股份，回购金额不低于5000万元（含）、不超过1亿元（含），全部用于注销以减少公司注册资本，期限为股东会审议通过回购股份方案之日起12个月内。",
-      "link": "https://wallstreetcn.com/livenews/3220130",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-24 12:39",
-      "text": "山东钢铁：拟以集中竞价交易方式回购股份，回购金额7500万元至1.5亿元",
-      "link": "https://wallstreetcn.com/livenews/3220129",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股"
-    },
-    {
-      "time": "12-24 12:39",
-      "text": "丰田：11月份全球产量同比下降0.2%，至932,408辆。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7387410.shtml",
+      "time": "12-24 21:08",
+      "text": "美国地质调查局：斐济群岛以南发生5.0级地震。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1231658.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:39",
-      "text": "重庆钢铁：董事长提议增加回购股份额度",
-      "link": "https://wallstreetcn.com/livenews/3220128",
+      "time": "12-24 21:07",
+      "text": "【报道：吴永辉即将离开字节跳动】据三位知情人士透露，两周前在一轮管理层调整中卸任字节跳动AI部门负责人的吴永辉，即将离开公司。 吴永辉已向员工告知该决定，理由为“个人原因”，官方尚未发布公告。本月早些时候，他所掌管的Seed AI部门负责人一职，由字节跳动C…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtw7410012.shtml",
       "ashare": true,
       "important": false,
-      "source": "见闻·A股"
+      "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:39",
-      "text": "【腾讯混元开源Hy4.1 flash：公测显示提速25%、Total Token消耗减少30%以上】据“腾讯”官方微信消息，腾讯混元正式发布并开源Hy4.1 flash。此前数千人参与的Hy4.1 flash公测显示，在自愿反馈案例中，该版本相比Hy4 fl…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffvw1208387.shtml",
+      "time": "12-24 21:06",
+      "text": "芝加哥期权交易所波动率指数一度触及去年11月23日以来最低水平，最新下跌0.11点，报15.57。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1230852.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:38",
-      "text": "【金盾股份、精工科技等成立低空航空器科技公司】企查查APP显示，近日，浙江万丰低空航空器科技有限公司成立，经营范围包含：航空运营支持服务；民用航空器（发动机、螺旋桨）生产；民用航空器零部件设计和生产等。企查查股权穿透显示，该公司由浙江万丰飞机制造有限公司、金…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7387018.shtml",
+      "time": "12-24 21:06",
+      "text": "英伟达美股盘前跌超3%，现报135.885美元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwuc6969673.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 12:38",
-      "text": "【腾讯混元发布并开源 Hy4.1 flash】今日，腾讯混元发布并开源全新flash 模型 Hy4.1 flash。Hy4.1 flash 进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较 Hy4 flash 进步显著，尤其…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwm7002936.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 12:37",
-      "text": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "link": "https://wallstreetcn.com/livenews/3220127",
+      "time": "12-24 21:05",
+      "text": "中国人保定增结果：募资150亿元，财政部全额认购",
+      "link": "https://wallstreetcn.com/livenews/3220461",
       "ashare": true,
-      "important": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 21:04",
+      "text": "伊朗总统周四与法国总统马克龙通电话，讨论了地区及双边问题。",
+      "link": "https://wallstreetcn.com/livenews/3220460",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 21:04",
+      "text": "【新劲刚：下属子公司的射频功放产品已成功切入国产大飞机C919产业链，且实现小批量交付】有投资者向新劲刚（300629.SZ）提问，C919大飞机公布的全球首架，空地互联机载通信系统，是否是使用公司的射频微波技术？谢谢！12月24日，公司回答表示，公司下属子…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1228983.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:04",
+      "text": "【新组建的云南农村商业银行揭牌开业】12月24日，云南农村商业银行股份有限公司在昆明揭牌开业。揭牌开业活动上，云南金融监管局、中国人民银行云南省分行和云南省市场监督管理局分别为云南农商银行颁发金融许可证、金融机构代码证和营业执照。云南省地方金融管理局负责人表…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1228787.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:03",
+      "text": "印度银行通过私募发行长期基础设施债券筹集500亿卢比。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1228494.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:03",
+      "text": "伊朗总统与法国总统讨论了地区及双边问题。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtw7407105.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:03",
+      "text": "伊朗总统周四与法国总统马克龙通电话。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtq1228085.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:03",
+      "text": "【《中国股权投资市场十年全景》发布：市场迈入人民币主导新阶段】由北京基金业协会等六家机构共同编写的《中国股权投资市场十年全景》报告在2026北京PE论坛发布。报告梳理出中国股权投资市场十年发展的五条主线：一是市场实现总量跨越式积累，迈入人民币主导的新阶段，行…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtw7406738.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:02",
+      "text": "白银连续主力合约日内涨2%，现报10130.00元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkffwtw7406446.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 21:01",
+      "text": "波罗的海干散货指数跌0.34%，至3248点。",
+      "link": "https://wallstreetcn.com/livenews/3220459",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-24 21:01",
+      "text": "夜盘期货开盘，焦炭、燃油、低硫燃油、焦煤跌超1%；沪银、合成橡胶涨超2%，20号胶、橡胶、丙烯、LPG涨超1%。",
+      "link": "https://wallstreetcn.com/livenews/3220458",
+      "ashare": true,
+      "important": false,
       "source": "见闻·A股"
     }
   ],
