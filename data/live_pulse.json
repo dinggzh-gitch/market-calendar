@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T06:33:03+08:00",
+  "updatedAt": "2026-12-24T12:49:36+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3578.63,
-      "changePct": -0.68,
+      "price": 3574.93,
+      "changePct": -0.1,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2227.33,
-      "changePct": -2.52,
+      "price": 2229.49,
+      "changePct": 0.1,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1246.21,
-      "changePct": -2.67,
+      "price": 1247.58,
+      "changePct": 0.11,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3592.58,
-      "changePct": 1.32,
+      "price": 3621.78,
+      "changePct": 0.81,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -35,25 +35,25 @@
     "sp500": {
       "name": "标普500",
       "price": 7378.44,
-      "changePct": 0.82,
+      "changePct": 0.4,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3641.4,
-      "changePct": 0.95,
+      "price": 3653.2,
+      "changePct": 0.96,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.77,
-      "changePct": 0.11,
+      "price": 161.82,
+      "changePct": 0.03,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.34,
-      "changePct": 0.21,
+      "price": 106.23,
+      "changePct": -0.12,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,188 +66,188 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 47120,
-      "changePct": -3,
+      "price": 47121,
+      "changePct": -0.45,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1526.82,
-      "changePct": -2.38,
+      "price": 1529.73,
+      "changePct": 0.17,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.16,
-      "changePct": -3.69,
+      "price": 59.03,
+      "changePct": 0.48,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 10,
+    "value": 13,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-24 06:32",
-      "text": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
-      "link": "https://wallstreetcn.com/livenews/3220036",
+      "time": "12-24 12:48",
+      "text": "腾讯混元模型上新",
+      "link": "https://wallstreetcn.com/livenews/3220135",
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 06:31",
-      "text": "市场消息：英伟达在投资者诉讼中胜诉，该诉讼要求英伟达披露与特朗普相关交易的信息。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1267378.shtml",
+      "time": "12-24 12:48",
+      "text": "【科沃斯成立开源智创八界机器人公司】企查查APP显示，近日，科沃斯开源智创八界机器人（苏州）有限公司成立，经营范围包含：智能机器人的研发；智能机器人销售；工程和技术研究和试验发展等。企查查股权穿透显示，该公司由科沃斯全资持股。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7394012.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 06:30",
-      "text": "【提醒：日内请重点关注（以下均为北京时间）】 ① 时间待定 日本央行行长植田和男加息会议后首次讲话； ② 全天 澳大利亚、德国、法国、英国、美国、加拿大等多国将提前结束股市交易，印尼、菲律宾、丹麦、希腊、意大利、挪威、瑞士、波兰、巴西、委内瑞拉等国休市； ③…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7444933.shtml",
+      "time": "12-24 12:46",
+      "text": "【保时捷中国回应豪车折价传闻：系极端个别经销商报价】“我们注意到近期网络上有关中国市场部分保时捷二手车报价的报道。相关报道似乎主要基于车辆状况未明确的极端个别案例。且报道中提及的价格为个别经销商的报价，并非经核实的实际成交价格，也不足以代表某一车型的整体价格…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7392992.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:45",
+      "text": "丰田汽车：11月份从日本出口到美国的汽车数量同比下降1.0%，至56,431辆。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7392434.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:45",
+      "text": "州长称，乌克兰无人机夜间袭击造成俄罗斯罗斯托夫州一人死亡。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7392282.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:44",
+      "text": "【货运量超500万吨 平陆运河交出通航百日答卷】今年9月，西部陆海新通道骨干工程——平陆运河建成通航，为广西进一步向海图强、开放发展注入了新动能。今天（24日）是平陆运河通航的第100天。截至目前，平陆运河的累计货运量已经超500万吨。货的种类也很丰富，有煤…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwp7587602.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:43",
+      "text": "【基石药业-B(02616)宣布舒格利单抗(择捷美)2026年全球商业化进展】基石药业-B(02616)发布公告，公司自主研发的全人源抗PD-L1单克隆抗体舒格利单抗(择捷美®)2026年全球商业化及监管进展。目前，舒格利单抗的合作网络已覆盖欧洲、中东和非洲…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7390926.shtml",
       "ashare": true,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 06:29",
-      "text": "提醒：日内请重点关注（以下均为北京时间）",
-      "link": "https://wallstreetcn.com/livenews/3220035",
+      "time": "12-24 12:42",
+      "text": "【南非MeerKAT射电望远镜拍摄到“非洲星云”清晰图像 】南非科技创新部日前发布消息说，扩展后的南非MeerKAT射电望远镜项目拍摄到距离地球约3万光年的“非洲星云”清晰图像。 南非科技创新部22日发表声明说，南非射电天文台本月早些时候发布了扩展后的Mee…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffvw1211494.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:42",
+      "text": "【小鹏副董事长顾宏地减持200万股 当天图灵芯片拆分传闻推股价涨13%】近日，美国证券交易委员会披露文件显示，小鹏集团副董事长、联席总裁顾宏地于12月21日在港交所卖出公司A类普通股，相关披露文件于当地时间12月23日对外公示，本次交易也是自今年3月境外上市…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffvw1211140.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:41",
+      "text": "【巴西里约热内卢2027年开征游客税】巴西里约热内卢市23日宣布，将从2027年3月下旬开始征收游客税，在当地过夜的国际游客每晚需缴纳20巴西雷亚尔（约合23.8元人民币），居住在里约热内卢州之外的国内游客收费减半，里约州居民免费。（新华社）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwm7004953.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:40",
+      "text": "【彩讯股份：公司目前已完成与华为昇腾AI服务器等软硬件兼容性认证】12月24日，彩讯股份在互动平台表示，公司已形成覆盖“AI基础设施平台+模型能力+应用开发平台+行业解决方案”的体系化布局，是华为鸿蒙生态核心ISV及“华为首百家鲲鹏+昇腾ISV合作伙伴”之一…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7388051.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:40",
+      "text": "早间要闻汇总",
+      "link": "https://wallstreetcn.com/livenews/3220131",
       "ashare": false,
       "important": true,
       "source": "见闻·全球"
     },
     {
-      "time": "12-24 06:26",
-      "text": "【波兰军备部门签署合同采购46部火控雷达】据波兰媒体报道，波兰军备局23日签署一项价值约83亿兹罗提（约合20亿美元）的合同，采购46部多功能火控雷达，用于“纳雷夫”防空系统建设。在当天举行的签约仪式上，波兰国防部副部长玛格达莱娜·索布科维亚克-恰尔内茨卡表…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7441967.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 06:23",
-      "text": "标普道琼斯指数公司正就道琼斯伊斯兰债券投资级精选10%上限指数总回报指数的潜在调整与市场参与者进行咨询。",
-      "link": "https://wallstreetcn.com/livenews/3220034",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 06:23",
-      "text": "动静极大！中情局局长当众手戳一美国高官胸口，扬言：我会毁了你",
-      "link": "https://wallstreetcn.com/livenews/3220033",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 06:23",
-      "text": "市场消息：众议院民主党领袖杰弗里斯今天与美国总统特朗普通话，商议明年 1 月举行面谈。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1260909.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 06:18",
-      "text": "【美CIA局长当众手戳一美国高官胸口 扬言：我会毁了你】据Politico报道，美国中央情报局（CIA）局长拉特克利夫当地时间周二晚在位于佛州的特朗普海湖庄园内，与联邦住房金融局局长、前代理国家情报总监普尔特发生激烈冲突。据知情人士描述，拉特克利夫突然冲进了…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7435663.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 06:15",
-      "text": "美国参议院Gallego喊话马斯克：多张传票来了。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1255193.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 06:12",
-      "text": "周三（12月23日）纽约尾盘，现货黄金涨涨0.72%，报2625.58美元/盎司，全天呈现出W形反转行情，北京时间21:30发布美国PCE通胀指标时微幅上扬至2608.55美元，随后走低、23:18刷新日低至3568.30美元，之后持续走高。 现货白银涨1.…",
-      "link": "https://wallstreetcn.com/livenews/3220031",
+      "time": "12-24 12:39",
+      "text": "永泰能源：董事长窦红平提议公司以集中竞价交易方式回购股份，回购金额不低于5000万元（含）、不超过1亿元（含），全部用于注销以减少公司注册资本，期限为股东会审议通过回购股份方案之日起12个月内。",
+      "link": "https://wallstreetcn.com/livenews/3220130",
       "ashare": true,
       "important": false,
-      "source": "见闻·全球"
+      "source": "见闻·A股"
     },
     {
-      "time": "12-24 06:06",
-      "text": "周三（12月23日）纽约尾盘，标普500股指期货最终涨0.94%，道指期货涨0.77%，纳斯达克100股指期货涨1.41%。 罗素2000股指期货涨0.62%。",
-      "link": "https://wallstreetcn.com/livenews/3220030",
+      "time": "12-24 12:39",
+      "text": "山东钢铁：拟以集中竞价交易方式回购股份，回购金额7500万元至1.5亿元",
+      "link": "https://wallstreetcn.com/livenews/3220129",
       "ashare": true,
       "important": false,
-      "source": "见闻·全球"
+      "source": "见闻·A股"
     },
     {
-      "time": "12-24 06:06",
-      "text": "【钢市冬储转向“风险共担” 产业链聚焦明年需求兑现】年末冬储窗口期来临，相较往年，本轮冬储落地偏晚、成交难以放量，钢厂普遍采用点价、后结算等风险共担方案，市场主动囤货意愿回落，价格博弈转向按需定储。伴随成本偏强、需求减弱，近年来钢企利润持续承压，煤钢焦产业链…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1248189.shtml",
+      "time": "12-24 12:39",
+      "text": "丰田：11月份全球产量同比下降0.2%，至932,408辆。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7387410.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 06:05",
-      "text": "【估值回归拥挤度降温 小微盘ETF份额逆市抬升】下半年以来，在部分赛道交易拥挤度较高的背景下，不少资金悄然转向“低拥挤”领域。据证券时报记者统计，小微盘特征显著的36只中证1000、中证2000相关ETF下半年以来获资金踊跃认购，其中35只实现份额增长，龙头…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyn7426746.shtml",
+      "time": "12-24 12:39",
+      "text": "重庆钢铁：董事长提议增加回购股份额度",
+      "link": "https://wallstreetcn.com/livenews/3220128",
       "ashare": true,
       "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-24 12:39",
+      "text": "【腾讯混元开源Hy4.1 flash：公测显示提速25%、Total Token消耗减少30%以上】据“腾讯”官方微信消息，腾讯混元正式发布并开源Hy4.1 flash。此前数千人参与的Hy4.1 flash公测显示，在自愿反馈案例中，该版本相比Hy4 fl…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffvw1208387.shtml",
+      "ashare": false,
+      "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-24 06:05",
-      "text": "周三（12月23日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.7089元，较周二纽约尾盘涨16点，日内整体交投于6.7140-6.7060元区间。",
-      "link": "https://wallstreetcn.com/livenews/3220029",
+      "time": "12-24 12:38",
+      "text": "【金盾股份、精工科技等成立低空航空器科技公司】企查查APP显示，近日，浙江万丰低空航空器科技有限公司成立，经营范围包含：航空运营支持服务；民用航空器（发动机、螺旋桨）生产；民用航空器零部件设计和生产等。企查查股权穿透显示，该公司由浙江万丰飞机制造有限公司、金…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwe7387018.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:38",
+      "text": "【腾讯混元发布并开源 Hy4.1 flash】今日，腾讯混元发布并开源全新flash 模型 Hy4.1 flash。Hy4.1 flash 进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较 Hy4 flash 进步显著，尤其…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfffwm7002936.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-24 12:37",
+      "text": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+      "link": "https://wallstreetcn.com/livenews/3220127",
       "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 06:04",
-      "text": "美国总统特朗普签署美国农业法案，使其成为法律。",
-      "link": "https://wallstreetcn.com/livenews/3220028",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 06:02",
-      "text": "【美联储明年1月加息25个基点的概率为85%】据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为3.7%，累计加息25个基点的概率为32%，累计加息50个基点的概率为64.3%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1245277.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 06:01",
-      "text": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%。",
-      "link": "https://wallstreetcn.com/livenews/3220026",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-24 05:59",
-      "text": "特朗普：各州必须核实食品券申领人的资格。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqye1243229.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-24 05:58",
-      "text": "特朗普：将签署行政令，开展专项行动打击食品券欺诈。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-24/doc-inkfeqyt7097785.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
+      "important": true,
+      "source": "见闻·A股"
     }
   ],
   "headlines": [
