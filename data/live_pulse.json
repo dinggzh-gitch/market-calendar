@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T03:46:14+08:00",
+  "updatedAt": "2026-12-25T05:15:41+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -47,7 +47,7 @@
     "usdjpy": {
       "name": "美元/日元",
       "price": 161.92,
-      "changePct": 0.1,
+      "changePct": 0.09,
       "source": "Yahoo"
     },
     "dxy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 48339,
-      "changePct": 2.74,
+      "price": 48520,
+      "changePct": 3.51,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1533.85,
-      "changePct": 1.33,
+      "price": 1546.19,
+      "changePct": 2.12,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.76,
-      "changePct": 0.86,
+      "price": 60.22,
+      "changePct": 2.3,
       "source": "CoinGecko"
     }
   },
@@ -90,161 +90,161 @@
   },
   "cnFlash": [
     {
-      "time": "12-25 03:40",
-      "text": "北美科技软件股指数ETF涨1.25%，报104.87美元，本周累涨0.42%，延续上周反弹7.56%的表现。Global X网络安全ETF涨1.19%，本周累涨2.66%，延续上周张11.26%的表现。纳斯达克网络安全ETF涨0.84%，本周累涨2.44%，…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprq7236616.shtml",
+      "time": "12-25 05:15",
+      "text": "富时A50期指连续夜盘收跌0.02%，报12687点。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxe0979671.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:15",
+      "text": "伊朗方面消息：军方称数小时前，两艘隐匿行踪、在霍尔木兹海峡东部航行的违规油轮撞上水雷后起火。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6678108.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:14",
+      "text": "【特朗普称将在几周内决定是否对古巴采取军事行动】美国总统特朗普24日表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。特朗普在接受美国全国广播公司电话采访时作出上述表态。被问及美国军事介入古巴的可能性时，特朗普说，“我们目前还不清楚，但在接下来…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxn7158009.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:08",
+      "text": "国家电投启动2027年度光伏项目集采工作，精准对接即将实施的强制性国标",
+      "link": "https://wallstreetcn.com/livenews/3220585",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-25 05:06",
+      "text": "截至12月15日，纽交所集团的卖空总量为237.9亿股，其中纽交所202亿股、纽交所高增长板25.7亿股、纽交所美国板10.3亿股。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6675008.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:03",
+      "text": "【文件显示美军将出动军机与国民警卫队协助移民执法】备忘录显示，美军将动用飞机及国民警卫队支援移民执法。美联社获取的一份谅解备忘录显示，美军本周同意提供数百小时的飞行时长，配合特朗普政府的遣返行动，国防部批准每周安排 9 架次航班运送非法移民。这份 12 月备…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6674186.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:03",
+      "text": "缅因州中部电力公司报告称，在其总计 690,531 名客户中，有 21,997 名客户断电。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6673880.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:02",
+      "text": "美国军方每周将执行最多九架次遣返航班。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxt6673707.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:01",
+      "text": "国际仲裁机构伊朗-美国求偿仲裁法庭（IUSCT）裁定，美国须向伊朗支付2.285亿美元赔偿金，包括5407.3万美元本金及1.7445亿美元利息。（伊通社IRNA）",
+      "link": "https://wallstreetcn.com/livenews/3220584",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-25 05:00",
+      "text": "纽约证券交易所表示，12月中旬的空头头寸增加了2.2%，达到237.9亿股。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxv7253682.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:00",
+      "text": "多伦多股票指数 .GSPTSE 非官方收盘上涨 185.41 点，或 0.53%，报 35,460.25 点。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxn7151592.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 05:00",
+      "text": "头部公司年内相继调价，碳纤维高端产品需求旺盛",
+      "link": "https://wallstreetcn.com/livenews/3220583",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-25 05:00",
+      "text": "据伊通社（IRNA）报道，国际仲裁机构伊朗-美国求偿仲裁法庭（IUSCT）裁定，美国须向伊朗支付2.285亿美元赔偿金，包括5407.3万美元本金及1.7445亿美元利息。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxn7151099.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 04:59",
+      "text": "美国财政部：截至12月23日，美国政府距离41.1万亿美元的借款上限还差4711亿美元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxv7253278.shtml",
       "ashare": true,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 03:39",
-      "text": "【纽约州州长霍楚尔签署纽约州数据中心综合监管法案】霍楚尔签署纽约州数据中心综合法案。这项法案获得众多环保组织支持，内容涉及净水与能源标准、纽约州允许落地的数据中心规模门槛以及多项其他限制条款。《负责任数据中心发展法案》整合了至少八项独立法案，由民主党掌控的州…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1057514.shtml",
+      "time": "12-25 04:56",
+      "text": "一项调查发现，美国总统特朗普已将联合国国际移民组织变成其遣返行动的合作伙伴。一些被遣返者表示，由美国国务卿鲁比奥领导的国务院出资的国际移民组织向他们施压，要求他们返回自己逃离的国家。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxe0971194.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 03:37",
-      "text": "比特币逼近5万美元，市场对量子计算威胁的担忧缓解",
-      "link": "https://wallstreetcn.com/livenews/3220566",
+      "time": "12-25 04:51",
+      "text": "据一名以色列官员透露，以色列总理艾森科特目前也在与参议员参议院少数党领袖舒默通话。该官员表示，在经历内塔尼亚胡执政四年的紧张关系后，新一届以色列政府希望修复与民主党的关系。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxe0968936.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 04:49",
+      "text": "专家：量子科技等领域民营企业迎发展良机",
+      "link": "https://wallstreetcn.com/livenews/3220582",
       "ashare": true,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 03:37",
-      "text": "【比特币逼近5万美元 市场对量子计算威胁的担忧缓解】随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个重要的催化剂，”Syncracy Capital联合创始人…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprq7234634.shtml",
+      "time": "12-25 04:48",
+      "text": "【圣诞节前拉美货币涨跌互现，古巴局势紧张】周四，随着市场在圣诞节假期前逐渐收尾，拉美多数货币涨跌不一，而古巴则因美国可能对该岛采取军事行动的可能性而处于高度紧张状态。MSCI拉丁美洲货币指数涨0.2%，而相应的区域股指涨0.3%。两者均有望连续第二周上涨。墨…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhtxv7249333.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 03:36",
-      "text": "当地当局称，秘鲁周一夜间发生的山体滑坡已造成64人死亡。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1055522.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:36",
-      "text": "【伦敦股市24日上涨】英国伦敦股市《金融时报》100种股票平均价格指数24日报收于10946.32点，较前一交易日上涨38.90点，涨幅为0.36%。 当天伦敦股市成分股中位于涨幅前五位的个股分别为：烟草集团帝国品牌公司股价上涨4.87%，邦瑞地产股价上涨2…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprv6764617.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:35",
-      "text": "伊拉克“真主旅”遭空袭致多人死伤",
-      "link": "https://wallstreetcn.com/livenews/3220565",
+      "time": "12-25 04:47",
+      "text": "圣诞节前拉美货币涨跌互现，古巴局势紧张",
+      "link": "https://wallstreetcn.com/livenews/3220581",
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 03:35",
-      "text": "【伊拉克“真主旅”遭空袭致多人死伤】一名伊拉克安全人士24日告诉新华社记者，伊中部巴比伦省当天发生一起不明原因的空袭，两辆隶属于伊拉克什叶派民兵武装“真主旅”的汽车遭到袭击，导致多人死伤。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprx7344932.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:33",
-      "text": "贝森特：伊朗关于“油轮在霍尔木兹海峡触雷”的说法是谎言",
-      "link": "https://wallstreetcn.com/livenews/3220564",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 03:32",
-      "text": "消息人士：伊拉克巴比伦省两辆汽车遭袭，至少3人死亡",
-      "link": "https://wallstreetcn.com/livenews/3220563",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 03:31",
-      "text": "贝森特表示，伊朗仅有的矿山都是地下矿山。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1052612.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:30",
-      "text": "美国财长贝森特表示，霍尔木兹海峡对除伊朗以外的所有国家开放。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprq7230801.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:30",
-      "text": "美国财长贝森特：伊斯兰革命卫队领导层，走到阳光下亲眼看看你们的失职如何摧毁了一个本应跻身世界前20的经济体。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprv6761872.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:29",
-      "text": "美国财长贝森特：史诗之怒行动击沉了整个伊朗海军。伊朗舰队不过是当地渔船。伊朗唯一的雷是地下那些，伊斯兰革命卫队领导层畏缩了10个月。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1051391.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:29",
-      "text": "美国财长贝森特：伊朗伊斯兰革命卫队领导层正摇摇欲坠，其声称油轮在霍尔木兹海峡触雷的说法是谎言。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1051202.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:29",
-      "text": "【消息人士：伊拉克巴比伦省两辆汽车遭袭 至少3人死亡】当地时间24日晚，伊拉克安全部门消息人士称，该国巴比伦省朱尔夫塞赫尔地区发生针对两辆汽车的袭击，已致至少3人死亡。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1051062.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:27",
-      "text": "纳斯达克：截至12月15日，纳斯达克资本市场1644只证券的卖空总量达44.2亿股。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprh1050183.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:25",
-      "text": "纳斯达克：截至12月15日，3,839只纳斯达克全球市场证券的卖空股数总计194.6亿股。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhprx7340801.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 03:10",
-      "text": "伦敦证券交易所集团-理伯（LSEG-Lipper）数据显示，12月23日当周，美国高评级债券基金发生43.4亿美元资金外流，意味着投资者连续十周赎回。",
-      "link": "https://wallstreetcn.com/livenews/3220562",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 03:08",
-      "text": "伊朗陆军地面部队司令称已装备各类第一视角（FPV）无人机。（伊朗媒体Fars News）",
-      "link": "https://wallstreetcn.com/livenews/3220561",
+      "time": "12-25 04:41",
+      "text": "伊朗军队公布了一批新型且成本效益较高的FPV无人机，这些无人机能够实施精确打击。",
+      "link": "https://wallstreetcn.com/livenews/3220580",
       "ashare": false,
       "important": false,
       "source": "见闻·全球"
