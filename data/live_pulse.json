@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T15:48:35+08:00",
+  "updatedAt": "2026-12-25T15:49:27+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -46,8 +46,8 @@
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.78,
-      "changePct": -0.11,
+      "price": 161.75,
+      "changePct": -0.13,
       "source": "Yahoo"
     },
     "dxy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49575,
+      "price": 49604,
       "changePct": 3.75,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1569.25,
-      "changePct": 1.22,
+      "price": 1569.69,
+      "changePct": 1.17,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 61.44,
-      "changePct": 2.94,
+      "price": 61.47,
+      "changePct": 2.92,
       "source": "CoinGecko"
     }
   },
@@ -89,6 +89,80 @@
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
+    {
+      "time": "12-25 15:49",
+      "text": "【应流股份：股东衡邦投资办理股份质押、解质押及延期购回】应流股份公告称，公司股东衡邦投资持有公司股份3076.02万股，占公司总股本4.22%。衡邦投资本次质押500万股、解除质押200万股、1100万股质押延期购回，质权人均为浙商证券，融资用途为资金周转。本次变动后，衡邦投资累计质押1600万股…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfirci6582966.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-25 15:49",
+      "text": "【沃特股份：转让子公司浙江科赛51.76%股权完成工商变更】沃特股份公告称，公司及全资子公司沃特华本半导体向嘉兴国禾高楹创业投资合伙企业（有限合伙）转让控股子公司浙江科赛51.76%股权事项，已经公司董事会及临时股东会审议通过。2026年12月25日，浙江科赛已完成工商变更登记手续，变更后嘉兴国禾…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfirau0955313.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "国产芯片、半导体设备与自主可控"
+        ],
+        "concepts": [
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "沃特股份",
+            "中芯国际",
+            "北方华创",
+            "海光信息",
+            "寒武纪",
+            "兆易创新"
+          ],
+          "usStock": [
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
+            "SOXX"
+          ],
+          "crypto": []
+        },
+        "analysis": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
     {
       "time": "12-25 15:48",
       "text": "【中毅达：公司目前不存在任何触及退市风险的情形】有投资者在互动平台向中毅达（600610.SH）提问，公司经营每况愈下，是否存在退市风险？什么时候会重启和瓮福集团的重组工作？12月25日，公司回答表示，根据《上海证券交易所股票上市规则》，公司目前不存在任何触及退市风险的情形。",
@@ -615,57 +689,6 @@
       }
     },
     {
-      "time": "12-25 15:41",
-      "text": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架无人机。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfirca7126468.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
       "time": "12-25 15:35",
       "text": "日本个人编号门户网站遭黑客攻击 数十万人个人信息恐泄露",
       "link": "https://wallstreetcn.com/livenews/3220780",
@@ -761,29 +784,6 @@
       "time": "12-25 15:22",
       "text": "外交部：中方对圣多美和普林西比政府的积极表态表示赞赏",
       "link": "https://wallstreetcn.com/livenews/3220777",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-25 15:21",
-      "text": "如何评价澜湄合作的新趋势？外交部：含新量、含绿量在持续提升",
-      "link": "https://wallstreetcn.com/livenews/3220776",
       "ashare": false,
       "important": false,
       "source": "见闻·全球",
@@ -1607,51 +1607,6 @@
       }
     },
     {
-      "title": "上交所党委传达学习贯彻中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
-      "date": "2026-12-16",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "中国财政扩张与重大政策会议",
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "特别国债",
-          "投资于人",
-          "扩内需",
-          "政治局会议",
-          "经济工作会议",
-          "化债"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "沪深300ETF",
-            "消费ETF",
-            "美的集团",
-            "海尔智家",
-            "东方财富",
-            "中信证券"
-          ],
-          "usStock": [
-            "FXI",
-            "KWEB"
-          ],
-          "crypto": []
-        },
-        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。 同步留意「券商、互金、并购重组与资本市场改革」跨线联动。",
-        "relatedEventIds": [
-          "2027-03-lianghui",
-          "2026-12-cewc"
-        ]
-      }
-    },
-    {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
       "date": "2026-12-16",
@@ -1697,49 +1652,6 @@
         "relatedEventIds": [
           "2027-01-fomc",
           "2027-03-fomc-boj-ecb"
-        ]
-      }
-    },
-    {
-      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261214_10840815.shtml",
-      "date": "2026-12-14",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "中国财政扩张与重大政策会议"
-        ],
-        "concepts": [
-          "特别国债",
-          "投资于人",
-          "扩内需",
-          "政治局会议",
-          "经济工作会议",
-          "化债"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "沪深300ETF",
-            "消费ETF",
-            "美的集团",
-            "海尔智家",
-            "东方财富"
-          ],
-          "usStock": [
-            "FXI",
-            "KWEB"
-          ],
-          "crypto": []
-        },
-        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。",
-        "relatedEventIds": [
-          "2027-03-lianghui",
-          "2026-12-cewc"
         ]
       }
     },
@@ -1842,45 +1754,6 @@
       }
     },
     {
-      "title": "上交所召开市场专家座谈会",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261209_10840403.shtml",
-      "date": "2026-12-09",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "券商并购",
-          "成交额放大",
-          "两融杠杆",
-          "主动ETF",
-          "平准与稳市机制"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "东方财富",
-            "中信证券",
-            "同花顺",
-            "证券ETF",
-            "金融科技ETF"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
-        "relatedEventIds": [
-          "2027-01-earnings-preview",
-          "2027-02-cny-goat"
-        ]
-      }
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-25",
@@ -1926,45 +1799,6 @@
         "relatedEventIds": [
           "2027-01-fomc",
           "2027-03-fomc-boj-ecb"
-        ]
-      }
-    },
-    {
-      "title": "首批主动ETF在上交所上市",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261123_10838703.shtml",
-      "date": "2026-11-23",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "券商并购",
-          "成交额放大",
-          "两融杠杆",
-          "主动ETF",
-          "平准与稳市机制"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "东方财富",
-            "中信证券",
-            "同花顺",
-            "证券ETF",
-            "金融科技ETF"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
-        "relatedEventIds": [
-          "2027-01-earnings-preview",
-          "2027-02-cny-goat"
         ]
       }
     }
