@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T07:53:29+08:00",
+  "updatedAt": "2026-12-25T12:34:30+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3583.72,
-      "changePct": 0.14,
+      "price": 3568.51,
+      "changePct": -0.42,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2238.04,
-      "changePct": 0.48,
+      "price": 2204.08,
+      "changePct": -1.52,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1263.06,
-      "changePct": 1.35,
+      "price": 1230.92,
+      "changePct": -2.54,
       "source": "Tencent"
     },
     "hstech": {
@@ -46,14 +46,14 @@
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 161.93,
-      "changePct": 0.1,
+      "price": 161.86,
+      "changePct": -0.06,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
       "price": 106.06,
-      "changePct": -0.28,
+      "changePct": 0,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,187 +66,187 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49303,
-      "changePct": 4.91,
+      "price": 49351,
+      "changePct": 4.62,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1563.16,
-      "changePct": 2.6,
+      "price": 1566.07,
+      "changePct": 2.27,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 61.34,
-      "changePct": 3.7,
+      "price": 61.54,
+      "changePct": 4.18,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 13,
+    "value": 15,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-25 07:51",
-      "text": "【福特就一氧化碳泄露问题再发警告：所涉车型在行驶过程中也可能发生泄露】福特汽车公司周三表示，受排气系统缺陷影响，Bronco Sport 和 Escape车型在行驶过程中也可能发生一氧化碳泄漏，而不只是此前描述的在怠速状态下。本月初，福特宣布因这一排气系统问…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfk7115776.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:51",
-      "text": "【特朗普称乌克兰将通过北约获得部分“爱国者”导弹】美国总统特朗普表示，美国正通过欧洲盟友向乌克兰交付部分“爱国者”（Patriot）防空导弹。特朗普在佛罗里达州对记者发表了上述讲话。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7204214.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:49",
-      "text": "【外资净买入日股规模势将创13年新高 明年买盘势头有望延续】外国投资者今年净买入日本股票的规模有望创下2013年以来最高水平。一些策略师预计，随着全球人工智能(AI)行情动能减弱，这股买盘势头明年可能延续。根据日本交易所集团的数据，2026年海外投资者连续第…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0935313.shtml",
+      "time": "12-25 12:34",
+      "text": "【红利低波ETF华泰柏瑞（512890）逆势飘红，近10个交易日吸金8.7亿！中金建议”成长＋红利”哑铃策略跨年】12月25日，指数冲高回落，创业板指跌超1％，沪指跌0.42％。在此背景下，红利低波ETF华泰柏瑞（512890）逆势上涨0.72％，报1.25…",
+      "link": "",
       "ashare": true,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 07:49",
-      "text": "【迅销将上调全球管培生起薪】迅销集团将把在日本通过“全球管培生”项目录用的应届毕业生起薪上调约8%，至每月40万日元。预计年收入为640万日元。该调整适用于3月入职的新员工。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0934999.shtml",
+      "time": "12-25 12:33",
+      "text": "【努力打造“全球最佳投资首选地” 今年深圳实际使用外资预计同比增20%】开放创新的深圳，始终是全球投资的热土。目前，全球有180个国家和地区到深圳投资，累计在深投资的世界500强企业超340家。今年以来，深圳吸引外资保持稳中有进的良好态势。据深圳市投资促进局…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikvp7162889.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24"
     },
     {
-      "time": "12-25 07:47",
-      "text": "今年“港车北上”车辆超250万辆次",
-      "link": "https://wallstreetcn.com/livenews/3220626",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 07:47",
-      "text": "【国泰海通：物理AI加速向建筑场景延伸 关注海外工程及年末回款改善】国泰海通发布研报称，物理AI模型持续迭代，建筑空间数据及智能建造应用有望加快落地，推荐机器人应用及建筑数字化企业。建筑行业通常存在年末集中推进工程计量、结算确权及应收账款清收的经营特点，关注…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0933838.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:46",
-      "text": "【中金：2027年农业投资机会或主要来自供给侧】中金农林牧渔2027年度展望认为，2027年农业投资机会或主要来自供给侧，包括生猪产能出清、种业科技创新。政策去产能与市场去产能共同发力，猪价有望在2027年下半年—2028年一季度持续上行，龙头成长与价值兼备…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0933331.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:46",
-      "text": "【综合近期洪都拉斯移民部门实际做法，中使馆发布中国公民入境洪都拉斯注意事项】综合近期洪都拉斯移民部门实际做法，中国驻洪都拉斯使馆提醒拟来洪中国公民务必注意以下事项：一、针对不同访洪目的，洪方要求出示邀请函等材料并提前向移民局报备，获批后才可入境。二、如希凭中…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfr6619891.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:45",
-      "text": "基准10年期日本国债期货早盘下跌0.02点。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfr6619524.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:45",
-      "text": "日经225指数期货早盘下跌0.2%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0932739.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:44",
-      "text": "市场消息：根据12月24日在官方公报上公布的一项决定，巴西反垄断监管机构Cade对海信和InterDigital展开行政调查，涉及视频编码技术标准必要专利许可方面可能存在的反竞争行为。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfr6618097.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:43",
-      "text": "特朗普：关于塞尔维亚爆炸事件，我们大概会在24小时内知道结果。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7198014.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:43",
-      "text": "特朗普被问及塞尔维亚爆炸事件时表示：不知道幕后是不是俄罗斯。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7197868.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:41",
-      "text": "【今年“港车北上”车辆超250万辆次】据拱北海关统计，截至昨天，今年经港珠澳大桥珠海公路口岸进出境“港车北上”车辆超250万辆次，同比增长22.6%，大湾区融合发展持续加速。自2023年7月“港车北上”政策实施以来，累计进出境香港单牌车超645万辆次，单日最…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyft7196898.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:40",
-      "text": "【事关36个月及以下婴幼儿服装 新国标将于明年12月实施】记者从国家标准委了解到，新版《机织婴幼儿服装》国家标准已经批准发布，将于2027年12月1日开始实施。新国标适用于36个月及以下婴幼儿，首先，在绳带附件方面，该标准围绕材料选用、结构设计等环节，明确使…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfa0929118.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24"
-    },
-    {
-      "time": "12-25 07:33",
-      "text": "我国二手商品交易市场加速扩容，二手经济迎来黄金发展期",
-      "link": "https://wallstreetcn.com/livenews/3220625",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球"
-    },
-    {
-      "time": "12-25 07:30",
-      "text": "日本11月失业率 2.5%，预期 2.4%，前值 2.4%。",
-      "link": "https://wallstreetcn.com/livenews/3220624",
+      "time": "12-25 12:30",
+      "text": "提醒：日内请重点关注（以下均为北京时间）",
+      "link": "https://wallstreetcn.com/livenews/3220705",
       "ashare": false,
       "important": true,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 07:30",
-      "text": "日本12月东京CPI(除生鲜食品及能源)同比 2.6%，预期 2.7%，前值 2.5%。",
-      "link": "https://wallstreetcn.com/livenews/3220623",
+      "time": "12-25 12:30",
+      "text": "早间要闻汇总",
+      "link": "https://wallstreetcn.com/livenews/3220704",
       "ashare": false,
       "important": true,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 07:30",
-      "text": "日本12月东京CPI同比 3.1%，预期 3.1%，前值 2.8%。",
-      "link": "https://wallstreetcn.com/livenews/3220622",
+      "time": "12-25 12:26",
+      "text": "阿布扎比国家石油公司液化天然气公司：交付后，四艘船将立即投入使用。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikuw0927381.shtml",
       "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:25",
+      "text": "【福然德、河钢集团投资成立汽车科技新公司】企查查APP显示，近日，天津惠唐福然德汽车科技有限公司成立，经营范围包含：汽车零部件研发；金属制品研发；汽车零部件及配件制造；汽车零配件批发等。企查查股权穿透显示，该公司由福然德、河钢集团有限公司全资子公司唐山钢铁集…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikve7105976.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:25",
+      "text": "【强生埃万妥单抗注射液新适应症获批】12月25日，强生公司宣布旗下锐珂捷®（埃万妥单抗注射液（皮下注射））正式获得中国国家药品监督管理局（NMPA）批准，本品单药适用于在含铂化疗期间或之后出现疾病进展的携带表皮生长因子受体（EGFR）20号外显子插入突变的局…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikve7105918.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:24",
+      "text": "阿布扎比国家石油公司液化天然气公司（ADNOC L&S）：在二级市场收购四艘超大型天然气运输船（VLGC）。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikvm6577504.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:23",
+      "text": "【2.3亿条客户记录暗网780美元被卖？招商银行暂未回应】12月25日消息，近日有消息称，专门监测暗网地下市场的DarkWebInformer 披露，有暗网卖家挂牌，标价780美元出售 2.3亿条招商银行客户记录，宣称字段包含姓名、身份证、手机号、开户行、账…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikvm6577206.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:20",
+      "text": "【华为nova 17 View由龙旗科技代工】华为nova 17 View发布在即，记者从供应链人士处获悉，“该机由龙旗科技独家代工，屏幕由深天马供应，首批规模预计为100万至200万台。”据悉，华为nova数字系列此前由中诺通讯代工。（蓝鲸新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikuw0923397.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:19",
+      "text": "【酱香白酒行业产教融合共同体成立】据贵州日报今日报道，12月18日，酱香白酒行业产教融合共同体成立大会在贵州轻工职业大学举行，来自省内33家高校、科研机构、行业协会和酱香白酒上下游企业的代表参会。酱香白酒行业产教融合共同体由贵州轻工职业大学、贵州茅台酒股份有…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikve7100899.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:19",
+      "text": "华康洁净：收到《中标通知书》，确认公司为晶背减薄及金属化制造项目EPC总承包M03洁净室&综合动力系统包中标人，中标金额1.056亿元，占2025年度经审计营业收入的4.62%，招标人为信息产业电子第十一设计研究院科技工程股份有限公司，尚未签署正式合同。",
+      "link": "https://wallstreetcn.com/livenews/3220703",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股"
+    },
+    {
+      "time": "12-25 12:16",
+      "text": "【受人工智能热潮推动，泰国贸易逆差与进口增速双双创下历史新高】受重塑该国贸易流向的全球人工智能投资热潮影响，泰国贸易逆差连续第二个月扩大至历史最高水平，进口增速也创下历史纪录。泰国商务部周五公布的数据显示，11月份该国贸易逆差达到148亿美元，较10月份的1…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikve7098139.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:13",
+      "text": "【立霸股份等在上海成立私募基金】企查查APP显示，近日，上海君和同源私募基金合伙企业（有限合伙）成立，经营范围包含：以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该企业由立霸股份、蓝思科技创始人周群飞控制的长沙群欣投资咨询有限公司等共…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikve7096361.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:12",
+      "text": "【微信推出“微短剧&小说”2027年激励活动，综合激励最高105%】记者获悉，微信开放平台联合微信营销推出“微短剧&小说”2027年激励活动。其中，绿泡泡短剧“联合发行模式”持续高激励，剧目人均播放时长达标可享受80%综合激励，被选中为优质新剧可享受100%…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikve7095980.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:12",
+      "text": "【东丽株式会社：决议将电池隔膜韩国公司全部股权转让给住友化学，预定2027年3月31日转让】东丽株式会社宣布，已决议将自身及全资子公司东丽先端材料韩国株式会社（TAK）持有的东丽电池隔膜韩国有限公司（TBSK）全部股权转让给住友化学株式会社，预定转让日为20…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikvp7150113.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 12:12",
+      "text": "【江苏：确保新版医保目录元旦落地】12月24日，国务院新闻办公室就新版国家医保药品目录有关情况举行吹风会。江苏省医保局局长陈红红在会上介绍，江苏从政策落地、挂网采购、可及可用、国谈药进院四方面同步发力，确保新版医保药品目录2027年1月1日按时落地、平稳执行。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfikvm6569119.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24"
+    },
+    {
+      "time": "12-25 11:41",
+      "text": "全国财政工作会议：2027年财政政策更加积极有效",
+      "link": "https://wallstreetcn.com/livenews/3220701",
+      "ashare": true,
       "important": true,
       "source": "见闻·全球"
     },
     {
-      "time": "12-25 07:30",
-      "text": "日本12月东京CPI(除生鲜食品)同比 3.1%，预期 3.2%，前值 2.9%。",
-      "link": "https://wallstreetcn.com/livenews/3220621",
-      "ashare": false,
+      "time": "12-25 11:40",
+      "text": "全国财政工作会议：2027年重点抓好十方面工作，抓实化解地方政府隐性债务",
+      "link": "https://wallstreetcn.com/livenews/3220700",
+      "ashare": true,
       "important": true,
+      "source": "见闻·全球"
+    },
+    {
+      "time": "12-25 11:35",
+      "text": "全国粮食和物资储备工作会议在京召开",
+      "link": "https://wallstreetcn.com/livenews/3220699",
+      "ashare": true,
+      "important": false,
       "source": "见闻·全球"
     }
   ],
@@ -256,12 +256,6 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
       "date": "2026-12-18",
       "source": "美联储讲话"
-    },
-    {
-      "title": "上交所党委传达学习贯彻中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
-      "date": "2026-12-16",
-      "source": "上交所要闻"
     },
     {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -274,18 +268,6 @@
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
       "date": "2026-12-15",
       "source": "美联储讲话"
-    },
-    {
-      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261214_10840815.shtml",
-      "date": "2026-12-14",
-      "source": "上交所要闻"
-    },
-    {
-      "title": "上交所召开市场专家座谈会",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261209_10840403.shtml",
-      "date": "2026-12-09",
-      "source": "上交所要闻"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -304,12 +286,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-24",
       "source": "美联储政策"
-    },
-    {
-      "title": "首批主动ETF在上交所上市",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261123_10838703.shtml",
-      "date": "2026-11-23",
-      "source": "上交所要闻"
     }
   ]
 }
