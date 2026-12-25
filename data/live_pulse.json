@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T05:17:04+08:00",
+  "updatedAt": "2026-12-26T07:40:51+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49437,
-      "changePct": 1.93,
+      "price": 49856,
+      "changePct": 1.16,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1573.84,
-      "changePct": 1.78,
+      "price": 1587.31,
+      "changePct": 1.63,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.85,
-      "changePct": 1.1,
+      "price": 61.32,
+      "changePct": 0.16,
       "source": "CoinGecko"
     }
   },
@@ -90,9 +90,9 @@
   },
   "cnFlash": [
     {
-      "time": "12-26 05:15",
-      "text": "富时A50期指连续夜盘收涨0.06%，报12691点。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6836304.shtml",
+      "time": "12-26 07:39",
+      "text": "【今天寒潮携大风降温影响北京 全天将维持冰冻模式】今天（12月26日），北京以晴到多云为主，有大风、降温天气，寒潮预警信号仍在生效中，全天气温将处于冰点以下，山区阵风可达6至7级。明天，北京气温将有所上升，寒意略有缓和。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcer6158420.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -113,9 +113,9 @@
       }
     },
     {
-      "time": "12-26 05:12",
-      "text": "【据悉美国借助巴基斯坦与塔利班建立秘密沟通渠道】据Axios援引消息人士透露，今年4月，美国与伊朗在伊斯兰堡举行和平谈判期间，美国中东问题特使威特科夫曾会见巴基斯坦特使乌默尔·法鲁克。法鲁克是巴基斯坦陆军参谋长、陆军元帅阿西姆·穆尼尔的亲信。几个月前，威特科夫曾请求法鲁克协助处理阿富汗商人哈比比案…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwv6803511.shtml",
+      "time": "12-26 07:27",
+      "text": "【拉夫罗夫：G7多数经济指标均已落后金砖国家】近日，俄罗斯外交部长拉夫罗夫在接受媒体采访时表示，西方正试图通过制裁、关税限制和其他不公平竞争手段“惩罚”强劲竞争者，不让竞争者以自然方式在全球市场、世界经济中占据领先地位。这是试图阻挡历史的自然进程——走向多极化。拉夫罗夫指出，如今七国集团（G7）在…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6780902.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -137,9 +137,10 @@
           "避险资产",
           "航运与军工"
         ],
-        "direction": "中性观察",
+        "direction": "利空承压",
         "targets": {
           "aShare": [
+            "拉夫罗夫",
             "中芯国际",
             "北方华创",
             "山东黄金",
@@ -156,7 +157,7 @@
             "BTC"
           ]
         },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "analysis": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。",
         "relatedEventIds": [
           "2027-01-congress",
           "2026-11-midterms"
@@ -164,9 +165,124 @@
       }
     },
     {
-      "time": "12-26 05:10",
-      "text": "卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。（半岛电视台）",
-      "link": "https://wallstreetcn.com/livenews/3221094",
+      "time": "12-26 07:17",
+      "text": "【秘鲁泥石流冲击公路死亡人数升至73人】据秘鲁方面25日消息，秘鲁南部普诺省圣加班区21日晚发生的泥石流冲击公路事故已造成73人死亡、71人受伤。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6774939.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 07:07",
+      "text": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、谌贻琴在湖北调研时强调 强化就业优先政策加力稳就业 促进家政服务业提质扩容 2、持续用力、突出提效 更加积极有效的财政政策如何落地 3、中央企业资产总额首超百万亿元 4、世界人工智能合作组织正式投入实体化运行——携手促进人工智能向上向善…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0589911.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "重磅财政与顶层扩内需定调提振中长期盈利预期，北向与内资机构偏好向内需消费、顺周期核心资产及政策点名的新质生产力方向切换。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "time": "12-26 07:07",
+      "text": "今天《人民日报》头版的主要内容有： 1、中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话 2、推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作） 3、修好“心学”强党性（今日谈） 4、前11月 …",
+      "link": "",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:58",
+      "text": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0583784.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:55",
+      "text": "印尼将引进俄方专家技术支持浮动核电站建设",
+      "link": "https://wallstreetcn.com/livenews/3221113",
       "ashare": false,
       "important": false,
       "source": "见闻·全球",
@@ -175,6 +291,144 @@
         "matched": true,
         "markets": [
           "A股",
+          "美股"
+        ],
+        "themes": [
+          "电力电网、核电与 AI 能源基建"
+        ],
+        "concepts": [
+          "特高压电网",
+          "变压器出海",
+          "核电与SMR",
+          "绿电消纳",
+          "AI数据中心供电"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国电南瑞",
+            "思源电气",
+            "中国核电",
+            "电力ETF"
+          ],
+          "usStock": [
+            "CEG",
+            "VST",
+            "GEV"
+          ],
+          "crypto": []
+        },
+        "analysis": "能源电网常规进展，跟踪国网招标额与海外数据中心供电协议。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-02-nvda-q4"
+        ]
+      }
+    },
+    {
+      "time": "12-26 06:50",
+      "text": "市场消息：伊朗方面声称又有两艘油轮触雷，当日触雷油轮总数达到六艘。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6758471.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:50",
+      "text": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作",
+      "link": "https://wallstreetcn.com/livenews/3221112",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:48",
+      "text": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
+      "link": "https://wallstreetcn.com/livenews/3221111",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:44",
+      "text": "市场消息：基辅市长表示乌克兰首都响起爆炸声，并呼吁居民前往避难场所。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0576136.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:42",
+      "text": "《金融时报》记者表示，基辅目前正遭到弹道导弹袭击。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6753951.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
           "美股",
           "加密"
         ],
@@ -215,12 +469,482 @@
       }
     },
     {
-      "time": "12-26 05:01",
-      "text": "【伊朗称两艘油轮在霍尔木兹海峡以东海域起火】伊朗军队海军称当天21时40分至22时45分之间，两艘油轮在霍尔木兹海峡以东海域起火。伊朗海军强调，维护霍尔木兹海峡的海上安全、遵守既定法规与指令，是一项不可推卸的责任。伊朗军方敦促各船只避免进入禁航区，并确保其航线与武装部队保持协调，同时符合相关法规要…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6827814.shtml",
+      "time": "12-26 06:33",
+      "text": "【唐志文公使出席2026年全美中文教师座谈会】12月22日，中国驻美国大使馆举办主题为“中文教育的核心实践与创新发展”的全美中文教师座谈会。唐志文公使出席开幕式并致辞。来自美国12个州和哥伦比亚特区的100多位教师参加。负责教育事务的沈雪松公参做总结发言。唐公使表示，2026年是中美关系历史性、标…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0571146.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:32",
+      "text": "【美国想动欧洲的奶酪？意大利农民协会谴责美国“窃取农产品身份”】美国总统特朗普12月23日签署一项近千页的法案，其中有条款责令美国农业部协助贸易代表通过双边、多边谈判等方式，争取美国相关农产品或食品能在海外使用意大利火腿、法国卡蒙贝尔奶酪和布里奶酪、德国黑森林火腿和十月节啤酒等欧洲知名产品名称。欧…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0570472.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "农业种业、粮食安全与一号文件"
+        ],
+        "concepts": [
+          "生物育种",
+          "高标准农田",
+          "农资化肥",
+          "生猪养殖",
+          "中央一号文件"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "隆平高科",
+            "大北农",
+            "牧原股份",
+            "北大荒",
+            "农业ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "农业与农产品常规统计数据发布，结合一号文件时间窗择机观察。",
+        "relatedEventIds": [
+          "2026-12-rural",
+          "2027-02-no1"
+        ]
+      }
+    },
+    {
+      "time": "12-26 06:29",
+      "text": "狂欢节前夕，巴西猴痘威胁暴露疫苗缺口",
+      "link": "https://wallstreetcn.com/livenews/3221108",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:27",
+      "text": "AI眼镜年底密集上新，海外客人扎堆深圳门店体验",
+      "link": "https://wallstreetcn.com/livenews/3221107",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 端侧硬件、消费电子与智能家居"
+        ],
+        "concepts": [
+          "AI眼镜",
+          "AI手机",
+          "AIPC",
+          "端侧SoC",
+          "AI智能家居",
+          "声学光学"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "立讯精密",
+            "歌尔股份",
+            "恒玄科技",
+            "瑞芯微",
+            "九阳股份",
+            "消费电子ETF"
+          ],
+          "usStock": [
+            "AAPL",
+            "META",
+            "QCOM"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费电子供应链常规动态，持续关注 AI 眼镜与端侧大模型出货数据。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "time": "12-26 06:25",
+      "text": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+      "link": "https://wallstreetcn.com/livenews/3221106",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:22",
+      "text": "【12月26日隔夜要闻一览】 1、马斯克表示SpaceX现在仅需约20天，就能在22万块GB300上训练一个3.6万亿参数、循环层数k=2、训练数据量约130万亿token的模型。 2、Meta新闻授权合同曝光，仅一家媒体的年费就超1亿元。 3、伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火。 4、以…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6744840.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "META",
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "time": "12-26 06:16",
+      "text": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
+      "link": "https://wallstreetcn.com/livenews/3221105",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:15",
+      "text": "【四季度已有9只消费主题基金净值涨幅超过10%，消费主题基金也在加快成立】根据Choice资讯，四季度至12月24日，有9只消费主题基金净值涨幅超过10%，其中，汇丰晋信消费红利股票基金净值涨幅接近15%。根据基金定期报告，截至三季度末，前十大重仓股主要是白酒、家电、乳业、服装等行业龙头公司股票。…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcet6702301.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "美的集团",
+            "贵州茅台",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2026-12-ambush-window"
+        ]
+      }
+    },
+    {
+      "time": "12-26 06:12",
+      "text": "乌克兰基辅响起爆炸声",
+      "link": "https://wallstreetcn.com/livenews/3221103",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 06:10",
+      "text": "周五（12月25日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6849元，较周四纽约尾盘跌39点，日内整体交投于6.6809-6.6887元区间。",
+      "link": "https://wallstreetcn.com/livenews/3221102",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "加密"
+        ],
+        "themes": [
+          "中国央行货币政策与流动性"
+        ],
+        "concepts": [
+          "降准降息",
+          "LPR报价",
+          "社融信贷",
+          "逆回购与MLF",
+          "人民币汇率"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "证券ETF",
+            "东方财富",
+            "科创50ETF",
+            "招商银行",
+            "恒生科技ETF"
+          ],
+          "usStock": [
+            "KWEB",
+            "FXI",
+            "BABA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "time": "12-26 05:50",
+      "text": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": true,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "以太坊主网升级、质押与 L2 生态"
+        ],
+        "concepts": [
+          "Glamsterdam升级",
+          "ETH现货ETF质押",
+          "Layer2扩容",
+          "DeFi生态",
+          "Gas费优化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "ETHA",
+            "COIN"
+          ],
+          "crypto": [
+            "ETH",
+            "ARB",
+            "OP",
+            "LDO",
+            "AAVE"
+          ]
+        },
+        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-eth-glamsterdam"
+        ]
+      }
+    },
+    {
+      "time": "12-26 05:17",
+      "text": "报道：美国借助巴基斯坦与塔利班建立秘密沟通渠道",
+      "link": "https://wallstreetcn.com/livenews/3221097",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·美股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 05:10",
+      "text": "卡塔尔就伊朗袭击天然气运输船致函联合国及安理会",
+      "link": "https://wallstreetcn.com/livenews/3221094",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·美股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-26 04:59",
+      "text": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
+      "link": "https://wallstreetcn.com/livenews/3221093",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -243,318 +967,7 @@
       "link": "https://wallstreetcn.com/livenews/3221091",
       "ashare": false,
       "important": true,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-26 04:53",
-      "text": "【芬兰称一俄罗斯军机涉嫌侵犯芬领空】当地时间12月25日，芬兰国防部通报称，当日晚间，一架俄罗斯武装部队飞机涉嫌在波罗的海波尔沃附近侵犯了芬兰领空。据芬兰国防部长海凯宁称，芬兰对此次涉嫌的领空侵犯事件予以高度重视，并已立即展开调查。他还表示，芬兰边防部门负责调查此次涉嫌的领空侵犯事件，并负责该事件…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwt6215866.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 04:53",
-      "text": "伊拉克军方查获74枚“伊斯兰国”遗留火箭弹",
-      "link": "https://wallstreetcn.com/livenews/3221092",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 04:48",
-      "text": "伊朗Press TV报道，伊朗称又有两艘油轮在霍尔木兹海峡附近触雷。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6821534.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 04:32",
-      "text": "芬兰国防部称，俄罗斯军用飞机疑似于周五在芬兰湾上空侵犯芬兰领空。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6813995.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:57",
-      "text": "日本内阁周五获批的一项增长战略方案显示，日本目标到 2037 财年合计撬动 6000 亿日元（约 37.1 亿美元）的公私资金，重启国内液化天然气（LNG）运输船建造业务。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwe0621348.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "12-26 03:34",
-      "text": "伊拉克真主党旅：该组织周四袭击了位于科威特的一处美军基地。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6789382.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-26 03:21",
-      "text": "【苏州累计进出口超4万亿元 AI成核心拉动力】海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中苏州累计进出口4.01万亿元，同比增长57.5%，增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。苏州海关数据进一步显示，前11个月全市高新技术产…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6785209.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:21",
-      "text": "【加纳发生三车相撞事故致10死约50伤】据加纳媒体25日报道，加纳中部博诺东省当日发生一起三车相撞事故，造成至少10人死亡、约50人受伤。一名地方官员证实，一辆客运巴士从加纳第二大城市库马西驶往上东省，途中与一辆迎面驶来的货车和一辆同向行驶的长型卡车相撞。该官员说，伤者已被送往医院接受救治。据目击…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwv6759947.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:19",
-      "text": "援引伊朗伊斯兰革命卫队发言人：伊朗誓言，若战争重启，将摧毁美国人工智能基础设施。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfkwwn6784623.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:11",
-      "text": "【伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元】报道称，为避开冲突区域，航空公司累计额外飞行4600万英里，相当于绕地球逾1800圈。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfksqq6912934.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -605,7 +1018,7 @@
       "link": "https://wallstreetcn.com/livenews/3221090",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -653,147 +1066,7 @@
       "link": "https://wallstreetcn.com/livenews/3221089",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:09",
-      "text": "在岸人民币兑美元北京时间03:00收报6.6809，较上一交易日夜盘收盘跌24点。",
-      "link": "https://wallstreetcn.com/livenews/3221088",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:07",
-      "text": "塞尔维亚总统大选热门候选人萨伊契奇：爆炸原因仍未知，现在指责俄罗斯为时过早。 爆炸原因仍不清楚，现在归咎俄罗斯为时过早。",
-      "link": "https://wallstreetcn.com/livenews/3221087",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 03:01",
-      "text": "在岸人民币兑美元（CNY）北京时间03:00收报6.6809元，较周四夜盘收盘跌24点。成交量326.07亿美元。",
-      "link": "https://wallstreetcn.com/livenews/3221086",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 02:51",
-      "text": "马斯克解释SpaceX为何需要建造星舰。 虽然猎鹰9号的助推器可以重复飞行，但其价值1000万美元的上面级在每次飞行后仍会损失。 相比之下，星舰被设计为可完全、快速重复使用。",
-      "link": "https://wallstreetcn.com/livenews/3221085",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "商业航天、卫星互联网与低空经济"
-        ],
-        "concepts": [
-          "低轨星座",
-          "可回收火箭",
-          "卫星通信",
-          "eVTOL飞行汽车",
-          "低空空管"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国卫星",
-            "中科星图",
-            "万丰奥威",
-            "宗申动力",
-            "航天电子",
-            "军工ETF"
-          ],
-          "usStock": [
-            "RKLB",
-            "ASTS",
-            "JOBY"
-          ],
-          "crypto": []
-        },
-        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-03-lianghui"
-        ]
-      }
-    },
-    {
-      "time": "12-26 02:40",
-      "text": "马斯克回应对其AI研发能力的质疑",
-      "link": "https://wallstreetcn.com/livenews/3221084",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -950,7 +1223,7 @@
     },
     {
       "time": "12-25 23:13",
-      "text": "加密货币交易所Coinbase因存款处理漏洞被盗逾8,000万美元。（CoinDesk）",
+      "text": "Coinbase圣诞遭漏洞窃取自有资金",
       "link": "https://wallstreetcn.com/livenews/3221045",
       "ashare": false,
       "important": false,
@@ -971,7 +1244,7 @@
           "加密银行牌照",
           "合规交易所"
         ],
-        "direction": "利空承压",
+        "direction": "中性观察",
         "targets": {
           "aShare": [],
           "usStock": [
@@ -987,7 +1260,7 @@
             "XRP"
           ]
         },
-        "analysis": "SEC 执法指控、加密银行合作生变或法案遇阻会引发短线风偏降温，合规敏感标的与中小山寨承压最重。",
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
         "relatedEventIds": [
           "2027-05-consensus-us",
           "2027-01-congress"
@@ -1049,29 +1322,6 @@
       "ashare": false,
       "important": false,
       "source": "Decrypt",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-25 21:33",
-      "text": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
-      "source": "Cointelegraph",
       "feedGroup": "crypto",
       "impact": {
         "matched": false,
