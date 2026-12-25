@@ -2153,10 +2153,18 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
 
   const getUnifiedNewsItems = () => {
     const list = [];
+    const seenIds = new Set();
+    const stableId = (prefix, txt, fallbackIdx) => {
+      const k = String(txt || '').replace(/[\s【】()（）:：,，。…\-—'"]/g, '').slice(0, 16);
+      let id = `${prefix}-${k || fallbackIdx}`;
+      if (seenIds.has(id)) id += `-${fallbackIdx}`;
+      seenIds.add(id);
+      return id;
+    };
     (LIVE_PULSE?.cnFlash || []).forEach((f, idx) => {
       const fg = f.feedGroup || (/加密|Cointelegraph|Decrypt|CoinDesk/i.test(f.source || '') ? 'crypto' : 'cn');
       list.push({
-        id: `fl-${idx}`,
+        id: stableId('fl', f.text, idx),
         kind: fg,
         time: f.time || '--',
         sortKey: `2026-${f.time || '00-00 00:00'}`,
@@ -2170,7 +2178,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     });
     (LIVE_PULSE?.headlines || []).forEach((h, idx) => {
       list.push({
-        id: `hd-${idx}`,
+        id: stableId('hd', h.title, idx),
         kind: 'official',
         time: h.date || '--',
         sortKey: `${h.date || '0000-00-00'} 00:00`,

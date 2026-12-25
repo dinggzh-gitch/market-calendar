@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'market-calendar-v5';
+const CACHE_VERSION = 'market-calendar-v6';
 const STATIC_ASSETS = [
   './',
   './index.html',
