@@ -1,8 +1,23 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { createNewsMapper } from './news-mapper.mjs';
 
 const ROOT = process.cwd();
 const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
+
+const ALLOWED_HOSTS = new Set([
+  'wallstreetcn.com',
+  'finance.sina.com.cn',
+  'www.sse.com.cn',
+  'www.federalreserve.gov',
+  'www.ecb.europa.eu',
+  'www.boj.or.jp',
+  'www.sec.gov',
+  'cointelegraph.com',
+  'decrypt.co'
+]);
+
+const ASHARE_RE = /\.(SH|SZ|BJ)\b|A股|上证|深证|创业板|科创板|沪指|沪深|北交所|中证|证监会|上交所|深交所|港股|央行|财政部|工信部|发改委|国常会|涨停|跌停|ETF|期货|券商|公告/;
 
 function getBeijingIso(date = new Date()) {
   const parts = new Intl.DateTimeFormat('en-CA', {
@@ -21,7 +36,7 @@ async function fetchWithTimeout(url, opts = {}, ms = 9000) {
     ...opts,
     signal: AbortSignal.timeout(ms),
     headers: {
-      'User-Agent': 'Mozilla/5.0 (compatible; MarketCalendarBot/2.1)',
+      'User-Agent': 'Mozilla/5.0 (compatible; MarketCalendarBot/2.2)',
       ...(opts.headers || {})
     }
   });
@@ -32,8 +47,10 @@ async function fetchWithTimeout(url, opts = {}, ms = 9000) {
 const cleanText = (s) => String(s || '')
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
   .replace(/<[^>]+>/g, ' ')
-  .replace(/&#39;|&apos;/g, "'")
-  .replace(/&quot;/g, '"')
+  .replace(/&#39;|&apos;|&#x27;/g, "'")
+  .replace(/&#8217;|&#8216;/g, "'")
+  .replace(/&#8220;|&#8221;|&quot;/g, '"')
+  .replace(/&#8211;|&#8212;/g, '-')
   .replace(/&amp;/g, '&')
   .replace(/&lt;/g, '<')
   .replace(/&gt;/g, '>')
@@ -44,12 +61,17 @@ const cleanText = (s) => String(s || '')
 const safeLink = (u) => {
   try {
     const p = new URL(u);
-    if (p.protocol === 'https:' && ['wallstreetcn.com', 'finance.sina.com.cn', 'www.sse.com.cn', 'www.federalreserve.gov'].includes(p.hostname)) {
+    if (p.protocol === 'https:' && ALLOWED_HOSTS.has(p.hostname)) {
       return p.href;
     }
   } catch {}
   return '';
 };
+
+const normKey = (txt) => String(txt || '')
+  .replace(/[\s【】()（）:：,，。…\-—'"]/g, '')
+  .slice(0, 18)
+  .toLowerCase();
 
 let prev = { markets: {}, crypto: {}, sentiment: null, headlines: [], cnFlash: [] };
 if (fs.existsSync(LIVE_PATH)) {
@@ -176,9 +198,42 @@ async function fetchFearGreed() {
   };
 }
 
-// 5. Multi-source deduplicated 7x24 Financial Flash (WallstreetCN Global + A-Share + Sina Finance)
-async function fetchChineseFlash() {
-  const parseWscn = (items, isAShare) => (items || [])
+// Generic RSS / RDF item parser
+function parseRssItems(xml, sourceName, max = 5) {
+  const items = [];
+  const itemRegex = /<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi;
+  let m;
+  while ((m = itemRegex.exec(xml)) !== null && items.length < max) {
+    const block = m[1];
+    const getTag = (tag) => {
+      const r = block.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, 'i'));
+      return r ? cleanText(r[1]) : '';
+    };
+    const title = getTag('title');
+    const link = safeLink(getTag('link'));
+    const pubRaw = getTag('pubDate') || getTag('dc:date') || getTag('updated');
+    if (title && link) {
+      let ts = 0;
+      let dateIso = '';
+      let timeBjt = '';
+      try {
+        const d = new Date(pubRaw);
+        if (!isNaN(d.getTime())) {
+          ts = d.getTime();
+          const bjt = getBeijingIso(d);
+          dateIso = bjt.slice(0, 10);
+          timeBjt = bjt.slice(5, 16).replace('T', ' ');
+        }
+      } catch {}
+      items.push({ title, link, date: dateIso, time: timeBjt, ts, source: sourceName });
+    }
+  }
+  return items;
+}
+
+// 5. Multi-Market Deduplicated 7x24 News & Crypto Flash
+async function fetchMultiMarketFlash() {
+  const parseWscn = (items, sourceLabel, feedGroup, forceAShare = false) => (items || [])
     .filter(it => it && !it.is_priced && !+it.is_delete)
     .map(it => {
       const text = cleanText(it.title || it.content_text);
@@ -187,24 +242,36 @@ async function fetchChineseFlash() {
       return {
         ts: tsMs || 0,
         time: iso ? iso.slice(5, 16).replace('T', ' ') : '',
-        text: text.length > 130 ? text.slice(0, 129) + '…' : text,
+        text: text.length > 150 ? text.slice(0, 149) + '…' : text,
         link: safeLink(it.uri || ''),
-        ashare: isAShare || !!it.channels?.includes('a-stock-channel') || /\.(SH|SZ|BJ)\b|A股|上证|深证|创业板|科创板|沪指|沪深|北交所|中证|证监会|上交所|深交所|港股|央行|财政部|工信部|发改委|国常会|涨停|跌停/.test(text),
+        ashare: forceAShare || !!it.channels?.includes('a-stock-channel') || ASHARE_RE.test(text),
         important: Number(it.score) >= 2,
-        source: isAShare ? '见闻·A股' : '见闻·全球'
+        source: sourceLabel,
+        feedGroup
       };
     })
     .filter(x => x.text.length >= 6 && x.ts > 0);
 
-  const [gR, aR, sR] = await Promise.allSettled([
+  const [gR, aR, uR, cR, mR, sR, ctR, dcR] = await Promise.allSettled([
     fetchWithTimeout('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=global-channel&limit=16').then(r => r.json()),
     fetchWithTimeout('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=a-stock-channel&limit=14').then(r => r.json()),
-    fetchWithTimeout('https://zhibo.sina.com.cn/api/zhibo/feed?page=1&page_size=14&zhibo_id=152&type=0').then(r => r.json())
+    fetchWithTimeout('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=us-stock-channel&limit=10').then(r => r.json()),
+    fetchWithTimeout('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=blockchain-channel&limit=10').then(r => r.json()),
+    fetchWithTimeout('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=commodity-channel&limit=8').then(r => r.json()),
+    fetchWithTimeout('https://zhibo.sina.com.cn/api/zhibo/feed?page=1&page_size=14&zhibo_id=152&type=0').then(r => r.json()),
+    fetchWithTimeout('https://cointelegraph.com/rss').then(r => r.text()).then(xml => parseRssItems(xml, 'Cointelegraph', 6)),
+    fetchWithTimeout('https://decrypt.co/feed').then(r => r.text()).then(xml => parseRssItems(xml, 'Decrypt', 6))
   ]);
 
-  const raw = [];
-  if (gR.status === 'fulfilled') raw.push(...parseWscn(gR.value?.data?.items, false));
-  if (aR.status === 'fulfilled') raw.push(...parseWscn(aR.value?.data?.items, true));
+  const cnRaw = [];
+  const usRaw = [];
+  const cnCryptoRaw = [];
+  if (gR.status === 'fulfilled') cnRaw.push(...parseWscn(gR.value?.data?.items, '见闻·全球', 'cn', false));
+  if (aR.status === 'fulfilled') cnRaw.push(...parseWscn(aR.value?.data?.items, '见闻·A股', 'cn', true));
+  if (mR.status === 'fulfilled') cnRaw.push(...parseWscn(mR.value?.data?.items, '见闻·商品', 'cn', false));
+  if (uR.status === 'fulfilled') usRaw.push(...parseWscn(uR.value?.data?.items, '见闻·美股', 'cn', false));
+  if (cR.status === 'fulfilled') cnCryptoRaw.push(...parseWscn(cR.value?.data?.items, '见闻·加密', 'crypto', false));
+
   if (sR.status === 'fulfilled') {
     const list = sR.value?.result?.data?.feed?.list || [];
     for (const it of list) {
@@ -214,66 +281,70 @@ async function fetchChineseFlash() {
       try { ext = JSON.parse(it.ext) || {}; } catch {}
       const tsMs = Date.parse(String(it.create_time || '').replace(' ', 'T') + '+08:00') || 0;
       const iso = tsMs ? getBeijingIso(new Date(tsMs)) : '';
-      raw.push({
+      cnRaw.push({
         ts: tsMs,
         time: iso ? iso.slice(5, 16).replace('T', ' ') : '',
-        text: copy.length > 130 ? copy.slice(0, 129) + '…' : copy,
+        text: copy.length > 150 ? copy.slice(0, 149) + '…' : copy,
         link: safeLink(ext.docurl || ''),
-        ashare: /\.(SH|SZ|BJ)\b|A股|上证|深证|创业板|科创板|沪指|沪深|北交所|中证|证监会|上交所|深交所|港股|央行|财政部|工信部|发改委|国常会|涨停|跌停|ETF|期货|券商|公告/.test(copy),
+        ashare: ASHARE_RE.test(copy),
         important: Number(it.is_focus) === 1,
-        source: '新浪7×24'
+        source: '新浪7×24',
+        feedGroup: 'cn'
       });
     }
   }
 
-  raw.sort((a, b) => b.ts - a.ts);
-  const deduped = [];
-  const seenKeys = new Set();
-  for (const item of raw) {
-    const norm = item.text.replace(/[\s【】()（）:：,，。…]/g, '').slice(0, 26).toLowerCase();
-    const linkKey = item.link || norm;
-    if (seenKeys.has(linkKey) || seenKeys.has(norm)) continue;
-    seenKeys.add(linkKey);
-    seenKeys.add(norm);
-    deduped.push({
-      time: item.time,
-      text: item.text,
-      link: item.link,
-      ashare: item.ashare,
-      important: item.important,
-      source: item.source
-    });
-    if (deduped.length >= 20) break;
-  }
-  return deduped;
-}
-
-// 6. Official Announcements: SSE Exchange + Federal Reserve RSS
-function parseRssItems(xml, sourceName, max = 3) {
-  const items = [];
-  const itemRegex = /<item>([\s\S]*?)<\/item>/gi;
-  let m;
-  while ((m = itemRegex.exec(xml)) !== null && items.length < max) {
-    const block = m[1];
-    const getTag = (tag) => {
-      const r = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i'));
-      return r ? cleanText(r[1]) : '';
-    };
-    const title = getTag('title');
-    const link = safeLink(getTag('link'));
-    const pubDate = getTag('pubDate');
-    if (title && link) {
-      let dateIso = '';
-      try {
-        const d = new Date(pubDate);
-        if (!isNaN(d.getTime())) dateIso = d.toISOString().slice(0, 10);
-      } catch {}
-      items.push({ title, link, date: dateIso, source: sourceName });
+  const intlCryptoRaw = [];
+  for (const r of [ctR, dcR]) {
+    if (r.status !== 'fulfilled') continue;
+    for (const it of r.value) {
+      if (it.title.length < 8) continue;
+      intlCryptoRaw.push({
+        ts: it.ts || 0,
+        time: it.time || it.date || '',
+        text: it.title.length > 150 ? it.title.slice(0, 149) + '…' : it.title,
+        link: it.link,
+        ashare: false,
+        important: /ETF|Fed|SEC|hack|exploit|Bitcoin|Ethereum|Solana|upgrade|record|crash|ban/i.test(it.title),
+        source: it.source,
+        feedGroup: 'crypto'
+      });
     }
   }
-  return items;
+
+  const dedupeBucket = (arr, limit) => {
+    arr.sort((a, b) => b.ts - a.ts);
+    const out = [];
+    const seenLinks = new Set();
+    const seenNorms = [];
+    for (const item of arr) {
+      const nk = normKey(item.text);
+      const lk = item.link || '';
+      if (lk && seenLinks.has(lk)) continue;
+      if (nk.length >= 8 && seenNorms.some(prev => prev === nk || (prev.length >= 10 && nk.length >= 10 && (prev.startsWith(nk) || nk.startsWith(prev))))) {
+        continue;
+      }
+      if (lk) seenLinks.add(lk);
+      if (nk) seenNorms.push(nk);
+      out.push(item);
+      if (out.length >= limit) break;
+    }
+    return out;
+  };
+
+  // Preserve balanced cross-market mix: CN/A-share (22) + US tech/macro (6) + CN Crypto (6) + Intl Crypto RSS (6) = up to 40
+  const cnPicked = dedupeBucket(cnRaw, 22);
+  const usPicked = dedupeBucket(usRaw, 6);
+  const cnCryptoPicked = dedupeBucket(cnCryptoRaw, 6);
+  const intlCryptoPicked = dedupeBucket(intlCryptoRaw, 6);
+  const merged = dedupeBucket([...cnPicked, ...usPicked, ...cnCryptoPicked, ...intlCryptoPicked], 40);
+
+  return merged.map(({ time, text, link, ashare, important, source, feedGroup }) => ({
+    time, text, link, ashare, important, source, feedGroup
+  }));
 }
 
+// 6. Official Announcements: SSE + Fed + ECB + BOJ + SEC
 async function fetchSseHeadlines() {
   const res = await fetchWithTimeout('https://www.sse.com.cn/aboutus/mediacenter/hotandd/');
   const html = await res.text();
@@ -288,50 +359,83 @@ async function fetchSseHeadlines() {
 }
 
 async function fetchOfficialHeadlines() {
-  const [sseR, fedR, spR] = await Promise.allSettled([
+  const [sseR, fedR, spR, ecbR, bojR, secR] = await Promise.allSettled([
     fetchSseHeadlines(),
     fetchWithTimeout('https://www.federalreserve.gov/feeds/press_monetary.xml').then(r => r.text()).then(xml => parseRssItems(xml, '美联储政策', 3)),
-    fetchWithTimeout('https://www.federalreserve.gov/feeds/speeches.xml').then(r => r.text()).then(xml => parseRssItems(xml, '美联储讲话', 3))
+    fetchWithTimeout('https://www.federalreserve.gov/feeds/speeches.xml').then(r => r.text()).then(xml => parseRssItems(xml, '美联储讲话', 2)),
+    fetchWithTimeout('https://www.ecb.europa.eu/rss/press.html').then(r => r.text()).then(xml => parseRssItems(xml, '欧央行动态', 2)),
+    fetchWithTimeout('https://www.boj.or.jp/en/rss/whatsnew.xml').then(r => r.text()).then(xml => parseRssItems(xml, '日央行动态', 2)),
+    fetchWithTimeout('https://www.sec.gov/news/pressreleases.rss').then(r => r.text()).then(xml => parseRssItems(xml, 'SEC监管', 2))
   ]);
   const merged = [];
-  for (const r of [sseR, fedR, spR]) {
-    if (r.status === 'fulfilled') merged.push(...r.value);
+  const seen = new Set();
+  for (const r of [sseR, fedR, spR, ecbR, bojR, secR]) {
+    if (r.status !== 'fulfilled') continue;
+    for (const it of r.value) {
+      const k = it.link || normKey(it.title);
+      if (seen.has(k)) continue;
+      seen.add(k);
+      merged.push({ title: it.title, link: it.link, date: it.date, source: it.source });
+    }
   }
-  return merged.sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 10);
+  return merged.sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 14);
 }
 
 async function main() {
-  const [chinaR, globalR, cryptoR, fngR, cnFlashR, rssR] = await Promise.allSettled([
+  const [cnRes, glRes, crRes, fgRes, flRes, hdRes] = await Promise.allSettled([
     fetchChinaIndices(),
     fetchGlobalMacro(),
     fetchCryptoPrices(),
     fetchFearGreed(),
-    fetchChineseFlash(),
+    fetchMultiMarketFlash(),
     fetchOfficialHeadlines()
   ]);
 
-  const china = chinaR.status === 'fulfilled' && Object.keys(chinaR.value).length ? chinaR.value : {};
-  const global = globalR.status === 'fulfilled' && Object.keys(globalR.value).length ? globalR.value : {};
-  const crypto = cryptoR.status === 'fulfilled' && Object.keys(cryptoR.value).length ? cryptoR.value : {};
-  const sentiment = fngR.status === 'fulfilled' && fngR.value ? fngR.value : prev.sentiment;
-  const cnFlash = cnFlashR.status === 'fulfilled' && cnFlashR.value.length ? cnFlashR.value : (prev.cnFlash || []);
-  const headlines = rssR.status === 'fulfilled' && rssR.value.length ? rssR.value : (prev.headlines || []);
+  const markets = {
+    ...(prev.markets || {}),
+    ...(cnRes.status === 'fulfilled' ? cnRes.value : {}),
+    ...(glRes.status === 'fulfilled' ? glRes.value : {})
+  };
+  const crypto = {
+    ...(prev.crypto || {}),
+    ...(crRes.status === 'fulfilled' ? crRes.value : {})
+  };
+  const sentiment = (fgRes.status === 'fulfilled' && fgRes.value) ? fgRes.value : prev.sentiment;
+  const rawFlash = (flRes.status === 'fulfilled' && flRes.value.length > 0) ? flRes.value : (prev.cnFlash || []);
+  const rawHeadlines = (hdRes.status === 'fulfilled' && hdRes.value.length > 0) ? hdRes.value : (prev.headlines || []);
 
-  const live = {
+  // Attach deterministic cross-market impact transmission mapping
+  const mapper = createNewsMapper();
+  const cnFlash = rawFlash.map(item => ({
+    ...item,
+    impact: mapper.analyzeItem(item)
+  }));
+  const headlines = rawHeadlines.map(item => ({
+    ...item,
+    impact: mapper.analyzeItem(item)
+  }));
+
+  const payload = {
     schemaVersion: 2,
     updatedAt: getBeijingIso(),
-    markets: { ...(prev.markets || {}), ...china, ...global },
-    crypto: { ...(prev.crypto || {}), ...crypto },
+    markets,
+    crypto,
     sentiment,
     cnFlash,
     headlines
   };
 
-  fs.writeFileSync(LIVE_PATH, JSON.stringify(live, null, 2) + '\n', 'utf8');
-  console.log(`📡 实时水位抓取完成：A股/宏观 ${Object.keys(live.markets).length} 项 · 加密 ${Object.keys(live.crypto).length} 项 · 情绪 ${sentiment ? sentiment.value : 'N/A'} · 多源快讯 ${cnFlash.length} 条 · 官方公告 ${headlines.length} 条`);
+  fs.writeFileSync(LIVE_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
+  const flashMatched = cnFlash.filter(x => x.impact?.matched).length;
+  const headMatched = headlines.filter(x => x.impact?.matched).length;
+  console.log(
+    `📡 实时水位抓取完成：A股/宏观 ${Object.keys(markets).length} 项 · 加密 ${Object.keys(crypto).length} 项 · ` +
+    `情绪 ${sentiment?.value ?? '--'} · 跨市场快讯 ${cnFlash.length} 条（命中传导 ${flashMatched}） · ` +
+    `官方公告 ${headlines.length} 条（命中传导 ${headMatched}）`
+  );
 }
 
 main().catch(err => {
-  console.error('⚠️ 实时水位抓取异常（保留已有快照）:', err.message);
-  process.exit(0);
+  console.error('❌ 实时抓取异常:', err);
+  process.exit(1);
 });

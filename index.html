@@ -939,6 +939,123 @@
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+    /* News Transmission Radar */
+    .dir-bull { color: var(--up); background: var(--macro-bg); border-color: var(--macro-bd); }
+    .dir-bear { color: var(--down); background: var(--cycle-bg); border-color: var(--cycle-bd); }
+    .dir-mixed { color: var(--policy); background: var(--policy-bg); border-color: var(--policy-bd); }
+    .dir-neutral { color: var(--ink-muted); background: var(--surface-subtle); border-color: var(--border); }
+
+    .news-row {
+      width: 100%;
+      text-align: left;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      background: transparent;
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: background 140ms ease;
+    }
+    .news-row:last-child { border-bottom: none; }
+    .news-row:hover { background: var(--surface-hover); }
+    .news-row.selected { background: var(--accent-soft); }
+
+    .news-meta-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .news-title-text {
+      font-size: 13.8px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.48;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .news-themes-mini {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .target-group { margin-bottom: 10px; }
+    .target-group:last-child { margin-bottom: 0; }
+    .target-group-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .target-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+    }
+    .target-chip:hover { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-soft); }
+    .target-chip.in-watch { border-color: var(--cycle-bd); background: var(--cycle-bg); color: var(--cycle); }
+
+    .concept-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      cursor: pointer;
+      transition: border-color 140ms ease, color 140ms ease;
+    }
+    .concept-chip:hover { border-color: var(--accent); color: var(--accent-ink); }
+
+    .related-ev-card {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 140ms ease, background 140ms ease;
+    }
+    .related-ev-card:hover { border-color: var(--accent); background: var(--surface-hover); }
+
+    .news-radar-footnote {
+      margin-top: 14px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
     @media (max-width: 1040px) {
       .workspace { grid-template-columns: 1fr; }
       .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1033,6 +1150,9 @@
       <button class="nav-tab active" data-view="calendar" role="tab" aria-selected="true">
         全景事件研判 <span class="tab-count" id="totalEventsCount">--</span>
       </button>
+      <button class="nav-tab" data-view="news" role="tab" aria-selected="false">
+        新闻传导雷达 <span class="tab-count" id="newsTabCount">--</span>
+      </button>
       <button class="nav-tab" data-view="cycles" role="tab" aria-selected="false">
         月度规律与暗雷时钟
       </button>
@@ -1074,7 +1194,7 @@
         <div class="pulse-head-right">
           <span class="mono" id="pulseUpdatedAt">自动更新</span>
           <button class="btn btn-sm" id="toggleFlashBtn" aria-expanded="false">7×24 快讯</button>
-          <button class="btn btn-sm" id="toggleHeadlinesBtn" aria-expanded="false">上交所 &amp; 美联储</button>
+          <button class="btn btn-sm" id="toggleHeadlinesBtn" aria-expanded="false">央行 &amp; 交易所</button>
         </div>
       </div>
       <div class="pulse-scroll" id="pulseTickers">
@@ -1342,6 +1462,90 @@
   </section>
 
   <!-- VIEW 2: MONTHLY CYCLES & MACRO CLOCK -->
+  <!-- VIEW 1.5: NEWS TRANSMISSION RADAR -->
+  <section id="view-news" class="view-section">
+    <div class="toolbar">
+      <div class="toolbar-primary">
+        <div class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="newsSearchInput" class="search-input" type="text" placeholder="搜索新闻、题材、概念、个股或币种（如：芯片、算力、机器人、BTC、美债、中芯）" />
+          <button id="newsSearchClear" class="search-clear" title="清空搜索" aria-label="清空新闻搜索">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <button id="newsFilterToggleMobile" class="btn btn-sm filter-toggle-mobile" aria-expanded="false">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          筛选
+        </button>
+        <span class="badge badge-cycle mono" id="newsMatchedBadge" style="flex-shrink:0;">传导分析 --</span>
+      </div>
+
+      <div class="filter-rows" id="newsFilterRows">
+        <div class="chip-group" id="newsMarketChips">
+          <span class="chip-label">框架</span>
+          <button class="chip active" data-nm="all">全部市场</button>
+          <button class="chip" data-nm="A股">A股</button>
+          <button class="chip" data-nm="美股">美股</button>
+          <button class="chip" data-nm="加密">加密</button>
+        </div>
+        <div class="chip-group" id="newsDirChips">
+          <span class="chip-label">传导</span>
+          <button class="chip active" data-nd="all">全部资讯</button>
+          <button class="chip" data-nd="matched">仅看有传导分析</button>
+          <button class="chip" data-nd="利好催化">利好催化</button>
+          <button class="chip" data-nd="利空承压">利空承压</button>
+          <button class="chip" data-nd="分化博弈">分化博弈</button>
+        </div>
+        <div class="chip-group" id="newsSourceChips">
+          <span class="chip-label">来源</span>
+          <button class="chip active" data-ns="all">全部来源</button>
+          <button class="chip" data-ns="cn">中文财经快讯</button>
+          <button class="chip" data-ns="crypto">加密行业资讯</button>
+          <button class="chip" data-ns="official">央行与交易所公告</button>
+        </div>
+        <div class="chip-group" id="newsThemeChips"></div>
+      </div>
+    </div>
+
+    <div class="workspace">
+      <div class="event-list-wrap">
+        <div class="list-header">
+          <span id="newsListStat">正在载入多市场新闻...</span>
+          <span class="mono">点击任意资讯查看传导拆解</span>
+        </div>
+        <div id="newsList">
+          <div style="padding:16px;display:flex;flex-direction:column;gap:14px;">
+            <div class="skeleton-line" style="width:45%"></div>
+            <div class="skeleton-line" style="width:85%"></div>
+            <div class="skeleton-line" style="width:70%"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="detail-panel" id="newsDetailPanel" aria-label="新闻传导拆解详情">
+        <div class="detail-head">
+          <div style="min-width:0;">
+            <button class="btn btn-sm detail-close-mobile" id="closeNewsDetailMobile">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+              返回列表
+            </button>
+            <div class="event-badges" id="newsDetailBadges" style="margin-top:6px;"></div>
+            <h2 class="detail-title" id="newsDetailTitle" style="font-size:16.5px;">选择左侧资讯查看传导拆解</h2>
+            <div class="detail-date-meta" id="newsDetailMeta"></div>
+          </div>
+          <div style="display:flex;gap:6px;flex-shrink:0;" id="newsDetailActions"></div>
+        </div>
+
+        <div class="detail-content" id="newsDetailBody"></div>
+      </aside>
+    </div>
+
+    <div class="news-radar-footnote">
+      以上题材映射、细分概念、关联标的与跨市场传导逻辑基于本地规则图谱自动生成，仅作复盘线索参考，不构成任何投资建议。
+    </div>
+  </section>
+
+  <!-- VIEW 2: MONTHLY CYCLES & CALENDAR -->
   <section id="view-cycles" class="view-section">
     <h2 class="section-heading">每月固定高频“暗雷”与宏观数据时钟</h2>
     <p class="section-desc">不管做 A 股、美股还是加密，每个月都有固定刷新的流动性与数据节点。开仓前先扫一眼，避开无谓插针与业绩雷。</p>
@@ -1880,22 +2084,123 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
   };
 
   let flashFilter = 'all';
+  let NEWS_TAXONOMY = null;
+  const newsState = {
+    search: '',
+    market: 'all',
+    direction: 'all',
+    source: 'all',
+    theme: 'all',
+    selectedId: null
+  };
+
+  const dirCls = d => d === '利好催化' ? 'dir-bull' : d === '利空承压' ? 'dir-bear' : d === '分化博弈' ? 'dir-mixed' : 'dir-neutral';
+  const marketCls = m => m === 'A股' ? 'badge-policy' : m === '美股' ? 'badge-tech' : 'badge-crypto';
+
+  // Client-side lightweight matcher for newly polled real-time browser flash (uses lazily fetched taxonomy)
+  const clientAnalyzeText = (text, source) => {
+    const empty = { matched: false, markets: [], themes: [], concepts: [], direction: '中性观察', targets: { aShare: [], usStock: [], crypto: [] }, analysis: '', relatedEventIds: [] };
+    if (!NEWS_TAXONOMY?.themes?.length || !text) return empty;
+    const matchTerm = (term) => {
+      const s = String(term || '').trim();
+      if (!s) return false;
+      const escRe = s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = /^[A-Za-z0-9.+/-]{2,6}$/.test(s)
+        ? new RegExp(`(?<![A-Za-z0-9])${escRe}(?![A-Za-z0-9])`, 'i')
+        : new RegExp(escRe, 'i');
+      return re.test(text);
+    };
+    const hits = [];
+    for (const t of NEWS_TAXONOMY.themes) {
+      if ((t.excludePatterns || []).some(matchTerm)) continue;
+      const cnt = (t.keywords || []).filter(matchTerm).length;
+      if (cnt > 0) hits.push({ t, cnt });
+    }
+    if (!hits.length) return empty;
+    hits.sort((a, b) => b.cnt - a.cnt);
+    const primary = hits[0].t;
+    let bull = (primary.positiveKeywords || []).filter(matchTerm).length * 2 + (NEWS_TAXONOMY.globalSentiment?.bull || []).filter(matchTerm).length;
+    let bear = (primary.negativeKeywords || []).filter(matchTerm).length * 2 + (NEWS_TAXONOMY.globalSentiment?.bear || []).filter(matchTerm).length;
+    if (/暂无直接业务|暂无业务往来|未开展|收入较少|占比极低|放弃.*股权/.test(text)) bear += 3;
+    const mixed = (NEWS_TAXONOMY.globalSentiment?.mixed || []).filter(matchTerm).length;
+    let direction = '中性观察';
+    let aKey = 'neutral';
+    if (bull >= 2 && bear >= 2) { direction = '分化博弈'; aKey = 'mixed'; }
+    else if (bear > bull && bear >= 2) { direction = '利空承压'; aKey = 'bear'; }
+    else if (bull > bear && bull >= 2) { direction = '利好催化'; aKey = 'bull'; }
+    else if (mixed >= 1) { direction = '分化博弈'; aKey = 'mixed'; }
+
+    const relEvents = EVENTS.filter(ev => {
+      const hay = `${ev.title} ${ev.summary}`;
+      return (primary.eventKeywords || []).some(k => hay.toLowerCase().includes(String(k).toLowerCase())) && !isEventPast(ev);
+    }).slice(0, 2).map(e => e.id);
+
+    return {
+      matched: true,
+      markets: primary.markets || [],
+      themes: [primary.name],
+      concepts: (primary.concepts || []).slice(0, 6),
+      direction,
+      targets: {
+        aShare: [...(primary.targets?.aShare || [])],
+        usStock: [...(primary.targets?.usStock || [])],
+        crypto: [...(primary.targets?.crypto || [])]
+      },
+      analysis: primary.analysis?.[aKey] || primary.analysis?.neutral || '',
+      relatedEventIds: relEvents
+    };
+  };
+
+  const getUnifiedNewsItems = () => {
+    const list = [];
+    (LIVE_PULSE?.cnFlash || []).forEach((f, idx) => {
+      const fg = f.feedGroup || (/加密|Cointelegraph|Decrypt|CoinDesk/i.test(f.source || '') ? 'crypto' : 'cn');
+      list.push({
+        id: `fl-${idx}`,
+        kind: fg,
+        time: f.time || '--',
+        sortKey: `2026-${f.time || '00-00 00:00'}`,
+        text: f.text || '',
+        link: f.link || '',
+        source: f.source || '快讯',
+        ashare: !!f.ashare,
+        important: !!f.important,
+        impact: f.impact || { matched: false, markets: [], themes: [], concepts: [], direction: '中性观察', targets: { aShare: [], usStock: [], crypto: [] }, analysis: '', relatedEventIds: [] }
+      });
+    });
+    (LIVE_PULSE?.headlines || []).forEach((h, idx) => {
+      list.push({
+        id: `hd-${idx}`,
+        kind: 'official',
+        time: h.date || '--',
+        sortKey: `${h.date || '0000-00-00'} 00:00`,
+        text: h.title || '',
+        link: h.link || '',
+        source: h.source || '官方公告',
+        ashare: (h.source || '').includes('上交所'),
+        important: true,
+        impact: h.impact || { matched: false, markets: [], themes: [], concepts: [], direction: '中性观察', targets: { aShare: [], usStock: [], crypto: [] }, analysis: '', relatedEventIds: [] }
+      });
+    });
+    return list;
+  };
 
   const renderFlashDrawer = () => {
     const allFlash = LIVE_PULSE?.cnFlash || [];
     const filtered = allFlash.filter(f =>
-      flashFilter === 'all' ? true : (flashFilter === 'ashare' ? !!f.ashare : !!f.important)
+      flashFilter === 'all' ? true : (flashFilter === 'ashare' ? !!f.ashare : flashFilter === 'matched' ? !!f.impact?.matched : !!f.important)
     );
     const topBar = document.getElementById('flashTopBar');
     if (allFlash.length) {
-      const top = allFlash.find(f => f.important) || allFlash.find(f => f.ashare) || allFlash[0];
-      const topTag = top.important ? '重点' : top.ashare ? 'A股' : '最新';
-      const topTagCls = top.important ? 'badge-macro' : 'badge-policy';
+      const top = allFlash.find(f => f.important && f.impact?.matched) || allFlash.find(f => f.impact?.matched) || allFlash.find(f => f.important) || allFlash.find(f => f.ashare) || allFlash[0];
+      const hasDir = top.impact?.matched && top.impact.direction && top.impact.direction !== '中性观察';
+      const topTag = hasDir ? top.impact.direction : (top.important ? '重点' : top.ashare ? 'A股' : '最新');
+      const topTagCls = hasDir ? dirCls(top.impact.direction) : (top.important ? 'badge-macro' : 'badge-policy');
       const topHtml = top.link
         ? `<a class="flash-top-link" href="${esc(top.link)}" target="_blank" rel="noopener noreferrer">${esc(top.text)}</a>`
         : `<span class="flash-top-link">${esc(top.text)}</span>`;
       topBar.style.display = 'flex';
-      topBar.innerHTML = `<div style="display:flex;align-items:center;gap:6px;min-width:0;flex:1;"><span class="badge ${topTagCls} mono" style="flex-shrink:0;">${topTag}</span><span class="mono" style="flex-shrink:0;color:var(--ink-muted);">${esc(top.time || '')}</span>${topHtml}</div><button class="btn btn-sm" id="expandFlashInline" style="min-height:24px;padding:2px 8px;font-size:11.5px;flex-shrink:0;">全部 ${allFlash.length} 条</button>`;
+      topBar.innerHTML = `<div style="display:flex;align-items:center;gap:6px;min-width:0;flex:1;"><span class="badge ${topTagCls} mono" style="flex-shrink:0;">${esc(topTag)}</span><span class="mono" style="flex-shrink:0;color:var(--ink-muted);">${esc(top.time || '')}</span>${topHtml}</div><button class="btn btn-sm" id="expandFlashInline" style="min-height:24px;padding:2px 8px;font-size:11.5px;flex-shrink:0;">全部 ${allFlash.length} 条</button>`;
       document.getElementById('expandFlashInline').addEventListener('click', () => {
         document.getElementById('toggleFlashBtn').click();
       });
@@ -1904,13 +2209,18 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     }
 
     const ashareCount = allFlash.filter(f => f.ashare).length;
+    const matchedCount = allFlash.filter(f => f.impact?.matched).length;
     const impCount = allFlash.filter(f => f.important).length;
     const drawer = document.getElementById('flashDrawer');
     const filterTabs = `
-      <div class="flash-filter-row">
-        <button class="chip ${flashFilter === 'all' ? 'active' : ''}" data-ff="all" style="min-height:26px;padding:2px 9px;">全部 (${allFlash.length})</button>
-        <button class="chip ${flashFilter === 'ashare' ? 'active' : ''}" data-ff="ashare" style="min-height:26px;padding:2px 9px;">仅看 A 股 (${ashareCount})</button>
-        <button class="chip ${flashFilter === 'important' ? 'active' : ''}" data-ff="important" style="min-height:26px;padding:2px 9px;">源标重点 (${impCount})</button>
+      <div class="flash-filter-row" style="justify-content:space-between;">
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <button class="chip ${flashFilter === 'all' ? 'active' : ''}" data-ff="all" style="min-height:26px;padding:2px 9px;">全部 (${allFlash.length})</button>
+          <button class="chip ${flashFilter === 'matched' ? 'active' : ''}" data-ff="matched" style="min-height:26px;padding:2px 9px;">有传导分析 (${matchedCount})</button>
+          <button class="chip ${flashFilter === 'ashare' ? 'active' : ''}" data-ff="ashare" style="min-height:26px;padding:2px 9px;">仅看 A 股 (${ashareCount})</button>
+          <button class="chip ${flashFilter === 'important' ? 'active' : ''}" data-ff="important" style="min-height:26px;padding:2px 9px;">源标重点 (${impCount})</button>
+        </div>
+        <button class="btn btn-sm btn-primary" id="openNewsRadarFromDrawer" style="min-height:26px;padding:2px 10px;font-size:11.5px;">进入新闻传导雷达</button>
       </div>
     `;
     const rowsHtml = filtered.length
@@ -1918,10 +2228,17 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
           const body = f.link
             ? `<a href="${esc(f.link)}" target="_blank" rel="noopener noreferrer">${esc(f.text)}</a>`
             : `<span>${esc(f.text)}</span>`;
+          const impBadge = f.impact?.matched
+            ? `<span class="badge ${dirCls(f.impact.direction)}" style="flex-shrink:0;">${esc(f.impact.direction)}</span>`
+            : '';
+          const mktBadge = f.impact?.matched && f.impact.markets?.length
+            ? `<span class="badge ${marketCls(f.impact.markets[0])}" style="flex-shrink:0;">${esc(f.impact.markets.join('/'))}</span>`
+            : '';
           return `
             <div class="feed-row">
               <span class="badge badge-neutral mono" style="flex-shrink:0;">${esc(f.time || '--')}</span>
               <span class="badge ${f.important ? 'badge-macro' : f.ashare ? 'badge-policy' : 'badge-neutral'}" style="flex-shrink:0;">${esc(f.source || '快讯')}</span>
+              ${mktBadge}${impBadge}
               ${body}
             </div>
           `;
@@ -1934,6 +2251,318 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         renderFlashDrawer();
       });
     });
+    document.getElementById('openNewsRadarFromDrawer')?.addEventListener('click', () => {
+      switchView('news');
+    });
+  };
+
+  // News Transmission Radar Renderer
+  const getFilteredNews = (allItems) => {
+    const q = newsState.search.trim().toLowerCase();
+    return allItems.filter(item => {
+      const imp = item.impact || {};
+      if (newsState.source !== 'all' && item.kind !== newsState.source) return false;
+      if (newsState.market !== 'all') {
+        if (!imp.matched || !(imp.markets || []).includes(newsState.market)) return false;
+      }
+      if (newsState.direction === 'matched') {
+        if (!imp.matched) return false;
+      } else if (newsState.direction !== 'all') {
+        if (!imp.matched || imp.direction !== newsState.direction) return false;
+      }
+      if (newsState.theme !== 'all') {
+        if (!imp.matched || !(imp.themes || []).includes(newsState.theme)) return false;
+      }
+      if (q) {
+        const hay = [
+          item.text, item.source,
+          ...(imp.markets || []), ...(imp.themes || []), ...(imp.concepts || []),
+          ...(imp.targets?.aShare || []), ...(imp.targets?.usStock || []), ...(imp.targets?.crypto || []),
+          imp.analysis || ''
+        ].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  };
+
+  const addTargetFromNews = (symbol, marketLabel, item) => {
+    const exists = watchlist.some(w => (w.symbol || '').toLowerCase() === symbol.toLowerCase());
+    if (exists) {
+      showToast(`「${symbol}」已在你的潜伏观察池中`);
+      return;
+    }
+    const themeTitle = item.impact?.themes?.[0] || item.source;
+    const relEv = (item.impact?.relatedEventIds || []).map(id => EVENTS.find(e => e.id === id)).find(Boolean);
+    watchlist.unshift({
+      id: 'w-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+      symbol,
+      event: relEv ? `${relEv.title}（${relEv.date}）` : `${item.source} · ${themeTitle}`,
+      logic: `[${marketLabel} / ${item.impact?.direction || '快讯线索'}] ${item.impact?.analysis || item.text}`,
+      spaceStop: '跌破关键支撑位或放量滞涨止损',
+      timeStop: relEv ? relEv.date : TODAY_ISO,
+      stage: '观望等待',
+      exitPlan: '结合事件催化落地节奏分批兑现',
+      checks: [],
+      createdAt: TODAY_ISO
+    });
+    saveJSON(LS_WATCH, watchlist);
+    renderWatchlist();
+    updateStorageStats();
+    renderNewsDetail(false);
+    showToast(`已将「${symbol}」加入潜伏观察池`);
+  };
+
+  const jumpToCalendarEvent = (eventId) => {
+    const ev = EVENTS.find(e => e.id === eventId);
+    if (!ev) return;
+    document.getElementById('newsDetailPanel').classList.remove('mobile-open');
+    document.body.style.overflow = '';
+    // Ensure target event is visible in calendar filters
+    state.period = 'all';
+    state.category = 'all';
+    state.tier = 'all';
+    state.market = 'all';
+    state.onlyStarred = false;
+    state.search = '';
+    document.getElementById('searchInput').value = '';
+    document.getElementById('searchClear').classList.remove('visible');
+    document.getElementById('onlyStarredBtn').classList.remove('btn-primary');
+    document.querySelectorAll('#categoryChips .chip').forEach(c => c.classList.toggle('active', c.dataset.cat === 'all'));
+    document.querySelectorAll('#tierChips .chip').forEach(c => c.classList.toggle('active', c.dataset.tier === 'all'));
+    state.selectedId = ev.id;
+    switchView('calendar');
+    renderPeriodChips();
+    renderList();
+    renderDetail(true);
+    showToast(`已定位到关联事件：${ev.title}`);
+  };
+
+  const renderNewsDetail = (openMobile = false) => {
+    const allItems = getUnifiedNewsItems();
+    const item = allItems.find(x => x.id === newsState.selectedId) || allItems[0];
+    if (!item) {
+      document.getElementById('newsDetailBody').innerHTML = '<div class="empty-state">暂无新闻数据</div>';
+      return;
+    }
+    const imp = item.impact || {};
+    const badges = [
+      `<span class="badge badge-neutral">${esc(item.source)}</span>`,
+      ...(imp.matched ? (imp.markets || []).map(m => `<span class="badge ${marketCls(m)}">${esc(m)}</span>`) : []),
+      imp.matched ? `<span class="badge ${dirCls(imp.direction)}">${esc(imp.direction)}</span>` : '<span class="badge badge-neutral">纯快讯</span>'
+    ];
+    document.getElementById('newsDetailBadges').innerHTML = badges.join('');
+    document.getElementById('newsDetailTitle').textContent = item.text;
+    document.getElementById('newsDetailMeta').innerHTML = `<span class="mono">${esc(item.time)}</span>${imp.matched && imp.themes?.length ? ` · <span>${esc(imp.themes.join(' / '))}</span>` : ''}`;
+    document.getElementById('newsDetailActions').innerHTML = item.link
+      ? `<a class="btn btn-sm" href="${esc(item.link)}" target="_blank" rel="noopener noreferrer">查看原文</a>`
+      : '';
+
+    const bodyEl = document.getElementById('newsDetailBody');
+    if (!imp.matched) {
+      bodyEl.innerHTML = `
+        <div class="detail-box">
+          <div style="font-weight:600;color:var(--ink);margin-bottom:6px;">常规快讯归档（未强行挂钩标的）</div>
+          <p style="margin:0;font-size:13px;color:var(--ink-secondary);line-height:1.65;">
+            该条资讯未命中明确跨市场主线题材，按宁缺毋滥原则仅保留原文与出处链接，不强行编造无关个股或套话分析。你可以点左侧「仅看有传导分析」快速聚焦高信号事件。
+          </p>
+        </div>
+      `;
+    } else {
+      const mkChipHtml = (arr, mktLabel) => {
+        if (!arr?.length) return '';
+        return `
+          <div class="target-group">
+            <div class="target-group-label"><span class="badge ${marketCls(mktLabel)}">${esc(mktLabel)}</span><span>点击任意标的直接加入潜伏观察池</span></div>
+            <div class="tag-row" style="margin-bottom:0;">
+              ${arr.map(sym => {
+                const inW = watchlist.some(w => (w.symbol || '').toLowerCase() === sym.toLowerCase());
+                return `<button class="target-chip ${inW ? 'in-watch' : ''}" data-add-sym="${esc(sym)}" data-add-mkt="${esc(mktLabel)}">
+                  <span>${inW ? '✓' : '+'}</span><span>${esc(sym)}</span>
+                </button>`;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      };
+
+      const targetsHtml = [
+        mkChipHtml(imp.targets?.aShare, 'A股'),
+        mkChipHtml(imp.targets?.usStock, '美股'),
+        mkChipHtml(imp.targets?.crypto, '加密')
+      ].filter(Boolean).join('');
+
+      const relEvObjs = (imp.relatedEventIds || []).map(id => EVENTS.find(e => e.id === id)).filter(Boolean);
+      const relEvHtml = relEvObjs.length ? `
+        <div class="detail-block">
+          <h3>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            联动日历事件（点击直达深度研判）
+          </h3>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            ${relEvObjs.map(ev => {
+              const cd = getCountdownInfo(ev);
+              return `
+                <button class="related-ev-card" data-jump-ev="${esc(ev.id)}">
+                  <div style="min-width:0;">
+                    <div style="display:flex;align-items:center;gap:6px;margin-bottom:3px;">
+                      <span class="mono" style="font-size:11.5px;color:var(--ink-muted);">${esc(ev.date)}</span>
+                      <span class="countdown-pill mono ${cd.cls}">${esc(cd.text)}</span>
+                    </div>
+                    <div style="font-size:13.5px;font-weight:600;color:var(--ink);">${esc(ev.title)}</div>
+                  </div>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;color:var(--ink-muted);"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      bodyEl.innerHTML = `
+        <div class="detail-block">
+          <h3>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            跨市场资金与情绪传导分析
+          </h3>
+          <div class="detail-box">
+            <div class="flow-header">
+              <span style="font-size:12px;color:var(--ink-muted);font-weight:600;">影响范围与方向判定</span>
+              <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                ${(imp.markets || []).map(m => `<span class="badge ${marketCls(m)}">${esc(m)}</span>`).join('')}
+                <span class="badge ${dirCls(imp.direction)}">${esc(imp.direction)}</span>
+              </div>
+            </div>
+            <p style="margin:0;font-size:13.5px;line-height:1.7;color:var(--ink);">${esc(imp.analysis)}</p>
+          </div>
+        </div>
+
+        <div class="detail-block">
+          <h3>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            命中的核心题材与细分概念
+          </h3>
+          <div class="detail-box">
+            <div style="font-size:11.5px;font-weight:600;color:var(--ink-muted);margin-bottom:6px;">核心交易主线</div>
+            <div class="tag-row">
+              ${(imp.themes || []).map(t => `<button class="concept-chip" style="font-weight:600;color:var(--ink);" data-filter-theme="${esc(t)}">${esc(t)}</button>`).join('')}
+            </div>
+            <div style="font-size:11.5px;font-weight:600;color:var(--ink-muted);margin-bottom:6px;">细分产业链概念</div>
+            <div class="tag-row" style="margin-bottom:0;">
+              ${(imp.concepts || []).map(c => `<button class="concept-chip" data-search-concept="${esc(c)}">${esc(c)}</button>`).join('')}
+            </div>
+          </div>
+        </div>
+
+        ${targetsHtml ? `
+          <div class="detail-block">
+            <h3>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+              关联标的映射（A股 / 美股 / 加密货币）
+            </h3>
+            <div class="detail-box">${targetsHtml}</div>
+          </div>
+        ` : ''}
+
+        ${relEvHtml}
+      `;
+
+      bodyEl.querySelectorAll('[data-add-sym]').forEach(btn => {
+        btn.addEventListener('click', () => addTargetFromNews(btn.dataset.addSym, btn.dataset.addMkt, item));
+      });
+      bodyEl.querySelectorAll('[data-jump-ev]').forEach(btn => {
+        btn.addEventListener('click', () => jumpToCalendarEvent(btn.dataset.jumpEv));
+      });
+      bodyEl.querySelectorAll('[data-filter-theme]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          newsState.theme = newsState.theme === btn.dataset.filterTheme ? 'all' : btn.dataset.filterTheme;
+          renderNewsRadar();
+        });
+      });
+      bodyEl.querySelectorAll('[data-search-concept]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          newsState.search = btn.dataset.searchConcept;
+          document.getElementById('newsSearchInput').value = newsState.search;
+          document.getElementById('newsSearchClear').classList.add('visible');
+          renderNewsRadar();
+        });
+      });
+    }
+
+    if (openMobile && window.innerWidth <= 1040) {
+      document.getElementById('newsDetailPanel').classList.add('mobile-open');
+      document.body.style.overflow = 'hidden';
+    }
+  };
+
+  const renderNewsRadar = () => {
+    const allItems = getUnifiedNewsItems();
+    const matchedTotal = allItems.filter(x => x.impact?.matched).length;
+    document.getElementById('newsTabCount').textContent = allItems.length;
+    document.getElementById('newsMatchedBadge').textContent = `已出传导分析 ${matchedTotal} / ${allItems.length}`;
+
+    // Build dynamic hot theme chips (top 8 by frequency)
+    const themeCounts = new Map();
+    allItems.forEach(it => {
+      if (it.impact?.matched) {
+        (it.impact.themes || []).forEach(t => themeCounts.set(t, (themeCounts.get(t) || 0) + 1));
+      }
+    });
+    const topThemes = Array.from(themeCounts.entries()).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const themeBar = document.getElementById('newsThemeChips');
+    if (topThemes.length) {
+      themeBar.style.display = 'flex';
+      themeBar.style.flexWrap = 'wrap';
+      themeBar.innerHTML = `<span class="chip-label">热题</span>
+        <button class="chip ${newsState.theme === 'all' ? 'active' : ''}" data-nt="all">全部题材</button>` +
+        topThemes.map(([t, c]) => `<button class="chip ${newsState.theme === t ? 'active' : ''}" data-nt="${esc(t)}">${esc(t)} (${c})</button>`).join('');
+    } else {
+      themeBar.style.display = 'none';
+    }
+
+    const filtered = getFilteredNews(allItems);
+    document.getElementById('newsListStat').textContent = `共匹配 ${filtered.length} / ${allItems.length} 条资讯`;
+
+    const listEl = document.getElementById('newsList');
+    if (!filtered.length) {
+      listEl.innerHTML = '<div class="empty-state">当前筛选条件下暂无新闻，请尝试放宽市场、方向或题材条件。</div>';
+      return;
+    }
+
+    if (!newsState.selectedId || !filtered.some(x => x.id === newsState.selectedId)) {
+      const firstMatched = filtered.find(x => x.impact?.matched);
+      newsState.selectedId = (firstMatched || filtered[0]).id;
+    }
+
+    listEl.innerHTML = filtered.map(item => {
+      const imp = item.impact || {};
+      const isSel = item.id === newsState.selectedId;
+      const themesHtml = imp.matched && imp.themes?.length
+        ? `<div class="news-themes-mini">${imp.themes.map(t => `<span class="badge badge-neutral" style="font-weight:500;">${esc(t)}</span>`).join('')}${(imp.targets?.aShare?.slice(0,2) || []).concat(imp.targets?.crypto?.slice(0,2) || [], imp.targets?.usStock?.slice(0,1) || []).slice(0,3).map(sym => `<span class="mono" style="font-size:11px;color:var(--accent-ink);">${esc(sym)}</span>`).join('')}</div>`
+        : '';
+      return `
+        <button class="news-row ${isSel ? 'selected' : ''}" data-nid="${esc(item.id)}">
+          <div class="news-meta-line">
+            <span class="mono">${esc(item.time)}</span>
+            <span class="badge badge-neutral">${esc(item.source)}</span>
+            ${imp.matched ? (imp.markets || []).map(m => `<span class="badge ${marketCls(m)}">${esc(m)}</span>`).join('') : ''}
+            ${imp.matched ? `<span class="badge ${dirCls(imp.direction)}">${esc(imp.direction)}</span>` : ''}
+          </div>
+          <div class="news-title-text">${esc(item.text)}</div>
+          ${themesHtml}
+        </button>
+      `;
+    }).join('');
+
+    listEl.querySelectorAll('[data-nid]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        newsState.selectedId = btn.dataset.nid;
+        listEl.querySelectorAll('.news-row').forEach(r => r.classList.toggle('selected', r === btn));
+        renderNewsDetail(true);
+      });
+    });
+
+    renderNewsDetail(false);
   };
 
   // Render Live Market Pulse + Dual Feed Drawers
@@ -2016,14 +2645,16 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
   const refreshBrowserCryptoLive = async () => {
     if (!LIVE_PULSE) return;
     try {
-      const [okxR, fngR, wscnGR, wscnAR] = await Promise.allSettled([
+      const [okxR, fngR, wscnGR, wscnAR, taxR] = await Promise.allSettled([
         Promise.all(['BTC-USDT', 'ETH-USDT', 'SOL-USDT'].map(inst =>
           fetch(`https://www.okx.com/api/v5/market/ticker?instId=${inst}`, { signal: AbortSignal.timeout(4500) }).then(r => r.json())
         )),
         fetch('https://api.alternative.me/fng/?limit=1', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
-        fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=global-channel&limit=12', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
-        fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=a-stock-channel&limit=10', { signal: AbortSignal.timeout(4500) }).then(r => r.json())
+        fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=global-channel&limit=10', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
+        fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=a-stock-channel&limit=8', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
+        NEWS_TAXONOMY ? Promise.resolve(NEWS_TAXONOMY) : fetch('./data/news_taxonomy.json', { cache: 'default' }).then(r => r.ok ? r.json() : null)
       ]);
+      if (taxR.status === 'fulfilled' && taxR.value?.themes) NEWS_TAXONOMY = taxR.value;
       let updated = false;
       if (okxR.status === 'fulfilled') {
         const keys = ['btc', 'eth', 'sol'];
@@ -2065,9 +2696,10 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
             time: d.toISOString().slice(5, 16).replace('T', ' '),
             text: txt.length > 130 ? txt.slice(0, 129) + '…' : txt,
             link: it.uri && String(it.uri).startsWith('https://wallstreetcn.com/') ? it.uri : '',
-            ashare: isA || !!it.channels?.includes('a-stock-channel') || /A股|上证|深证|创业板|科创板|沪指/.test(txt),
+            ashare: isA || !!it.channels?.includes('a-stock-channel') || /\.(SH|SZ|BJ)\b|A股|上证|深证|创业板|科创板|沪指/.test(txt),
             important: Number(it.score) >= 2,
-            source: isA ? '见闻·A股' : '见闻·全球'
+            source: isA ? '见闻·A股' : '见闻·全球',
+            feedGroup: 'cn'
           });
         }
       };
@@ -2075,20 +2707,40 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       pushWscn(wscnAR, true);
       if (liveFlash.length) {
         liveFlash.sort((a, b) => b.ts - a.ts);
+        const oldByKey = new Map();
+        const mkKey = t => String(t || '').replace(/[\s【】()（）:：,，。…\-—'"]/g, '').slice(0, 18).toLowerCase();
+        for (const old of (LIVE_PULSE.cnFlash || [])) {
+          oldByKey.set(mkKey(old.text), old);
+          if (old.link) oldByKey.set(old.link, old);
+        }
         const merged = [];
         const seen = new Set();
-        for (const f of [...liveFlash, ...(LIVE_PULSE.cnFlash || [])]) {
-          const k = f.text.replace(/[\s【】()（）:：,，。…]/g, '').slice(0, 26).toLowerCase();
-          if (seen.has(k)) continue;
+        // Keep up to 10 freshest browser items + all backend enriched cross-market items (crypto/US/Sina preserved!)
+        for (const f of [...liveFlash.slice(0, 10), ...(LIVE_PULSE.cnFlash || [])]) {
+          const k = mkKey(f.text);
+          if (seen.has(k) || (f.link && seen.has(f.link))) continue;
           seen.add(k);
-          merged.push({ time: f.time, text: f.text, link: f.link || '', ashare: !!f.ashare, important: !!f.important, source: f.source || '快讯' });
-          if (merged.length >= 20) break;
+          if (f.link) seen.add(f.link);
+          const prevHit = oldByKey.get(f.link) || oldByKey.get(k);
+          const impact = f.impact || prevHit?.impact || clientAnalyzeText(f.text, f.source);
+          merged.push({
+            time: f.time,
+            text: f.text,
+            link: f.link || '',
+            ashare: !!f.ashare,
+            important: !!f.important,
+            source: f.source || '快讯',
+            feedGroup: f.feedGroup || prevHit?.feedGroup || 'cn',
+            impact
+          });
+          if (merged.length >= 40) break;
         }
         LIVE_PULSE.cnFlash = merged;
         updated = true;
       }
       if (updated) {
         renderLivePulse();
+        renderNewsRadar();
         const hm = `${String(new Date().getHours()).padStart(2,'0')}:${String(new Date().getMinutes()).padStart(2,'0')}`;
         document.getElementById('pulseUpdatedAt').textContent = `实时 ${hm}`;
       }
@@ -2555,6 +3207,8 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
           document.getElementById('shareBanner').classList.add('show');
         }
       } catch {}
+    } else if (hash === '#news') {
+      switchView('news');
     } else if (hash.startsWith('#event=')) {
       const id = decodeURIComponent(hash.slice(7));
       if (EVENTS.some(x => x.id === id)) {
@@ -2623,6 +3277,57 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
   document.getElementById('closeDetailMobile').addEventListener('click', () => {
     document.getElementById('detailPanel').classList.remove('mobile-open');
     document.body.style.overflow = '';
+  });
+
+  document.getElementById('closeNewsDetailMobile').addEventListener('click', () => {
+    document.getElementById('newsDetailPanel').classList.remove('mobile-open');
+    document.body.style.overflow = '';
+  });
+
+  // News Radar Search & Filter Controls
+  const newsSearchInput = document.getElementById('newsSearchInput');
+  const newsSearchClear = document.getElementById('newsSearchClear');
+  newsSearchInput.addEventListener('input', () => {
+    newsState.search = newsSearchInput.value;
+    newsSearchClear.classList.toggle('visible', !!newsState.search);
+    renderNewsRadar();
+  });
+  newsSearchClear.addEventListener('click', () => {
+    newsSearchInput.value = '';
+    newsState.search = '';
+    newsSearchClear.classList.remove('visible');
+    renderNewsRadar();
+  });
+  document.getElementById('newsFilterToggleMobile').addEventListener('click', e => {
+    const open = document.getElementById('newsFilterRows').classList.toggle('open');
+    e.currentTarget.setAttribute('aria-expanded', String(open));
+  });
+  document.getElementById('newsMarketChips').addEventListener('click', e => {
+    const btn = e.target.closest('[data-nm]');
+    if (!btn) return;
+    newsState.market = btn.dataset.nm;
+    document.querySelectorAll('#newsMarketChips .chip').forEach(c => c.classList.toggle('active', c === btn));
+    renderNewsRadar();
+  });
+  document.getElementById('newsDirChips').addEventListener('click', e => {
+    const btn = e.target.closest('[data-nd]');
+    if (!btn) return;
+    newsState.direction = btn.dataset.nd;
+    document.querySelectorAll('#newsDirChips .chip').forEach(c => c.classList.toggle('active', c === btn));
+    renderNewsRadar();
+  });
+  document.getElementById('newsSourceChips').addEventListener('click', e => {
+    const btn = e.target.closest('[data-ns]');
+    if (!btn) return;
+    newsState.source = btn.dataset.ns;
+    document.querySelectorAll('#newsSourceChips .chip').forEach(c => c.classList.toggle('active', c === btn));
+    renderNewsRadar();
+  });
+  document.getElementById('newsThemeChips').addEventListener('click', e => {
+    const btn = e.target.closest('[data-nt]');
+    if (!btn) return;
+    newsState.theme = btn.dataset.nt;
+    renderNewsRadar();
   });
 
   document.getElementById('detailStarBtn').addEventListener('click', () => {
@@ -3000,6 +3705,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       // Render IMMEDIATELY from same-origin data (<150ms) — never block first paint on external APIs!
       document.getElementById('updatedMeta').textContent = `更新于 ${fmtUpdatedShort(LIVE_PULSE?.updatedAt || DATA_UPDATED_AT)}`;
       renderLivePulse();
+      renderNewsRadar();
       renderPeriodChips();
       renderRadar();
       renderList();

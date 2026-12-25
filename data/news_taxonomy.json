@@ -1,0 +1,805 @@
+{
+  "version": 1,
+  "description": "2026-2027 跨市场新闻主题、概念题材、代表标的与资金传导规则图谱",
+  "globalSentiment": {
+    "bull": [
+      "降息", "降准", "宽松", "鸽派", "超预期", "暴涨", "大涨", "突破", "量产", "落地", "获批", "通过",
+      "净流入", "增持", "回购", "签约", "中标", "订单", "扩产", "提价", "涨价", "新高", "刺激", "补贴",
+      "支持", "鼓励", "加快", "放宽", "和解", "停火", "合作", "翻倍", "盈利", "预增", "扭亏",
+      "rate cut", "dovish", "approve", "approved", "inflow", "surge", "rally", "breakout", "launch",
+      "partnership", "adoption", "upgrade", "bullish", "record high", "etf inflow", "easing", "buyback"
+    ],
+    "bear": [
+      "加息", "鹰派", "收紧", "缩表", "暴跌", "大跌", "崩盘", "减持", "套现", "立案", "调查", "处罚",
+      "制裁", "禁令", "限制出口", "加征关税", "反制", "停产", "推迟", "取消", "放弃", "否决", "驳回",
+      "净流出", "被盗", "黑客", "漏洞", "攻击", "爆仓", "清算", "违约", "破产", "预亏", "下滑", "萎缩",
+      "不及预期", "下调评级", "警示", "退市", "遇袭", "冲突升级", "暂停",
+      "rate hike", "hawkish", "tightening", "crackdown", "lawsuit", "charges", "charged", "hack",
+      "exploit", "outflow", "plunge", "crash", "liquidation", "ban", "tariff", "sanction", "delay",
+      "reject", "rejected", "bearish", "probe", "subpoena", "default", "warning"
+    ],
+    "mixed": [
+      "分化", "震荡", "博弈", "分歧", "多空", "观望", "回应", "澄清", "暂无直接业务", "收入较少",
+      "占比极低", "尚未形成", "未开展", "不确定", "评估", "探讨", "拟议", "草案",
+      "mixed", "volatile", "debate", "uncertain", "divergence", "review"
+    ]
+  },
+  "themes": [
+    {
+      "id": "fed-rates",
+      "name": "美联储利率与美元流动性",
+      "markets": ["A股", "美股", "加密"],
+      "concepts": ["联邦基金利率", "点阵图", "美债收益率", "美元流动性", "缩表与降息预期"],
+      "keywords": [
+        "美联储", "FOMC", "鲍威尔", "沃什", "Kevin Warsh", "点阵图", "美债收益率", "10年期美债",
+        "联邦基金利率", "Federal Reserve", "Fed chair", "Fed governor", "Bowman", "Waller",
+        "Fed rate", "monetary policy", "discount rate", "Treasury yield"
+      ],
+      "positiveKeywords": ["降息", "鸽派", "放缓缩表", "停止缩表", "宽松", "通胀回落", "rate cut", "dovish", "easing"],
+      "negativeKeywords": ["加息", "鹰派", "通胀粘性", "更久维持高利率", "否认美联储看跌期权", "上调点阵图", "rate hike", "hawkish", "higher for longer"],
+      "targets": {
+        "aShare": ["科创50ETF", "恒生科技ETF", "紫金矿业", "黄金ETF"],
+        "usStock": ["QQQ", "TLT", "NVDA", "GLD"],
+        "crypto": ["BTC", "ETH", "SOL"]
+      },
+      "analysis": {
+        "bull": "美联储释放偏鸽或降息预期压低美债收益率与美元指数，全球流动性边际改善，优先利好美股纳指成长股、港股恒生科技、A 股科创成长以及 BTC/ETH 等高弹性风险资产。",
+        "bear": "美联储偏鹰推升美债收益率与美元指数，全球高估值资产折现率上行，短线压制纳指、港股科技、A 股高估值成长及加密市场，资金偏向美元现金、短债与黄金避险。",
+        "mixed": "美联储官员表态存在分歧，市场进入利率路径再定价阶段，美债与美元宽幅震荡下，跨市场高弹性标的易出现冲高回落，重在看关键支撑位承接。",
+        "neutral": "美联储常规沟通或政策纪要披露，市场对照既有加息/降息路径核对预期差，短线以美元指数与 10Y 美债反应作为风向标。"
+      },
+      "eventKeywords": ["FOMC", "美联储", "超级央行周"]
+    },
+    {
+      "id": "boj-yen",
+      "name": "日央行政策与日元套息交易",
+      "markets": ["A股", "美股", "加密"],
+      "concepts": ["日元套息平仓", "日本国债收益率", "日央行加息", "亚洲汇率联动"],
+      "keywords": [
+        "日本央行", "日央行", "植田和男", "日元", "日债", "JGB", "套息交易",
+        "Bank of Japan", "BOJ", "Ueda", "carry trade", "yen"
+      ],
+      "positiveKeywords": ["维持利率不变", "偏鸽", "暂缓加息", "干预稳市", "dovish", "hold rates"],
+      "negativeKeywords": ["加息", "鹰派", "缩减购债", "日元暴涨", "套息平仓", "利率上调", "rate hike", "hawkish", "tightening"],
+      "targets": {
+        "aShare": ["纳指ETF", "日经ETF", "黄金ETF"],
+        "usStock": ["QQQ", "NVDA", "EWJ"],
+        "crypto": ["BTC", "ETH", "SOL"]
+      },
+      "analysis": {
+        "bull": "日央行释放偏鸽信号缓和日元升值压力，全球日元套息资金平仓警报解除，美股科技与加密货币流动性情绪回暖。",
+        "bear": "日央行偏鹰或日元快速走强易触发全球日元套息盘去杠杆，历来先冲击高杠杆加密合约与美股科技股，随后向亚太权益市场情绪外溢，宜先避开高杠杆追高。",
+        "mixed": "日本货币正常化节奏反复试探市场承受力，重点盯美元/日元是否出现单日急跌破位，再决定是否收缩风险敞口。",
+        "neutral": "日央行例行数据或表态发布，持续跟踪日本薪资与核心 CPI 对后续加息节奏的指引。"
+      },
+      "eventKeywords": ["日本央行", "BOJ", "欧日央行"]
+    },
+    {
+      "id": "ecb-rates",
+      "name": "欧央行利率与欧洲宏观",
+      "markets": ["美股", "加密"],
+      "concepts": ["欧元区通胀", "欧央行存款利率", "欧元汇率", "欧洲能源成本"],
+      "keywords": [
+        "欧洲央行", "欧央行", "拉加德", "施纳贝尔", "欧元区通胀", "欧元区CPI",
+        "ECB", "European Central Bank", "Lagarde", "Schnabel", "Eurosystem"
+      ],
+      "positiveKeywords": ["降息", "宽松", "通胀回落", "rate cut", "dovish"],
+      "negativeKeywords": ["加息", "鹰派", "通胀反弹", "上调通胀预期", "rate hike", "hawkish"],
+      "targets": {
+        "aShare": ["黄金ETF", "出口链家电"],
+        "usStock": ["FXE", "DXY", "GLD"],
+        "crypto": ["BTC", "ETH"]
+      },
+      "analysis": {
+        "bull": "欧央行偏鸽有助于缓解全球协同紧缩压力，欧洲风险偏好回升并对冲部分紧缩冲击。",
+        "bear": "欧央行偏鹰或加息强化全球高利率周期，推升欧洲长债收益率并压制全球风险偏好，同时通过欧元强弱间接扰动美元指数。",
+        "mixed": "欧央行内部对通胀与增长的权衡出现分歧，短线主要通过欧元兑美元汇率间接传导至大宗商品与全球资产。",
+        "neutral": "欧央行官员例行发声，关注其对欧洲能源价格与通胀路径的最新定调。"
+      },
+      "eventKeywords": ["欧洲央行", "ECB", "欧日央行"]
+    },
+    {
+      "id": "cn-monetary",
+      "name": "中国央行货币政策与流动性",
+      "markets": ["A股", "加密"],
+      "concepts": ["降准降息", "LPR报价", "社融信贷", "逆回购与MLF", "人民币汇率"],
+      "keywords": [
+        "中国央行", "人民银行", "央行降准", "央行降息", "降准", "降息", "LPR", "MLF",
+        "社融", "M2", "新增人民币贷款", "适度宽松", "人民币汇率", "离岸人民币", "央行公开市场", "PBoC"
+      ],
+      "excludePatterns": ["印度央行", "欧洲央行", "日本央行", "英国央行", "澳洲联储", "加拿大央行"],
+      "positiveKeywords": ["降准", "降息", "适度宽松", "净投放", "超预期", "下调", "流动性充裕", "增持黄金"],
+      "negativeKeywords": ["净回笼", "收紧", "不及预期", "人民币急贬", "社融回落"],
+      "targets": {
+        "aShare": ["证券ETF", "东方财富", "科创50ETF", "招商银行", "恒生科技ETF"],
+        "usStock": ["KWEB", "FXI", "BABA"],
+        "crypto": ["BTC", "ETH"]
+      },
+      "analysis": {
+        "bull": "国内货币宽松与流动性投放直接改善 A 股风险偏好与融资环境，券商/科技成长与港股中概弹性最大，同时全球广义流动性预期回升也对加密市场偏友好。",
+        "bear": "流动性边际收紧或信用数据偏弱易使顺周期与小微盘承压，资金大概率回流红利高股息与国债防守端，等待下一轮政策窗口。",
+        "mixed": "货币端维持稳健微调与汇率平衡并重，市场呈现结构性轮动，紧盯两市成交额能否持续站稳放量。",
+        "neutral": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。"
+      },
+      "eventKeywords": ["中央经济工作会议", "两会", "政治局会议"]
+    },
+    {
+      "id": "cn-fiscal",
+      "name": "中国财政扩张与重大政策会议",
+      "markets": ["A股"],
+      "concepts": ["特别国债", "投资于人", "扩内需", "政治局会议", "经济工作会议", "化债"],
+      "keywords": [
+        "中央经济工作会议", "政治局会议", "国常会", "全国两会", "财政部", "发改委",
+        "特别国债", "赤字率", "投资于人", "以旧换新", "扩内需", "消费补贴", "财政政策", "十五五"
+      ],
+      "positiveKeywords": ["更加积极", "加力", "扩围", "补贴", "发债", "增发", "刺激", "落地", "深化"],
+      "negativeKeywords": ["低于预期", "收紧", "暂缓", "退坡", "严控"],
+      "targets": {
+        "aShare": ["沪深300ETF", "消费ETF", "美的集团", "海尔智家", "东方财富"],
+        "usStock": ["FXI", "KWEB"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "重磅财政与顶层扩内需定调提振中长期盈利预期，北向与内资机构偏好向内需消费、顺周期核心资产及政策点名的新质生产力方向切换。",
+        "bear": "财政力度或落地节奏不及市场乐观预期时，此前抢跑博弈政策的顺周期板块易出现兑现回踩，宜观察缩量回踩支撑后再定。",
+        "mixed": "政策窗口期消息密集，市场按「预期升温—会议兑现—细则分化」节奏博弈，重在识别超预期新提法而非追逐旧词。",
+        "neutral": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。"
+      },
+      "eventKeywords": ["中央经济工作会议", "全国两会", "中央农村工作会议"]
+    },
+    {
+      "id": "tariff-geopolitics",
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "markets": ["A股", "美股", "加密"],
+      "concepts": ["中美关税", "芯片出口管制", "国产替代", "避险资产", "航运与军工"],
+      "keywords": [
+        "关税", "出口管制", "芯片法案", "制裁", "反制", "贸易战", "贸易摩擦",
+        "停火", "冲突", "袭击", "遇袭", "波斯湾", "中东", "俄乌", "红海", "胡塞", "关税战",
+        "tariff", "sanction", "export control", "geopolitical", "ceasefire", "strike"
+      ],
+      "positiveKeywords": ["停火", "缓和", "谈判进展", "豁免", "取消关税", "达成协议", "ceasefire", "truce", "exemption"],
+      "negativeKeywords": ["加征关税", "反制", "制裁", "遇袭", "封锁", "升级", "禁令", "限制出口", "tariff", "sanction", "strike", "retaliate"],
+      "targets": {
+        "aShare": ["中芯国际", "北方华创", "山东黄金", "中远海控", "军工ETF"],
+        "usStock": ["GLD", "USO", "LMT", "SOXX"],
+        "crypto": ["BTC"]
+      },
+      "analysis": {
+        "bull": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "bear": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。",
+        "mixed": "地缘与关税博弈反复拉锯，市场呈典型的「风险资产承压 + 黄金/国产替代对冲走强」双轨格局，避免情绪高点追涨避险品。",
+        "neutral": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。"
+      },
+      "eventKeywords": ["国会", "关税", "珠海航展", "中期选举"]
+    },
+    {
+      "id": "us-economy-data",
+      "name": "美国通胀、就业与衰退/滞胀定价",
+      "markets": ["A股", "美股", "加密"],
+      "concepts": ["非农就业NFP", "美国CPI/PCE", "滞胀风险", "软着陆交易"],
+      "keywords": [
+        "非农", "美国CPI", "美国PCE", "核心PCE", "初请失业金", "美国GDP", "ISM制造业",
+        "美国通胀", "滞胀", "美国零售销售", "nonfarm payroll", "US CPI", "PCE inflation", "jobless claims"
+      ],
+      "positiveKeywords": ["通胀降温", "低于预期", "软着陆", "温和增长", "cooling inflation"],
+      "negativeKeywords": ["通胀超预期", "反弹", "失业率上升", "衰退", "滞胀", "hotter than expected", "recession", "stagflation"],
+      "targets": {
+        "aShare": ["纳指ETF", "黄金ETF", "科创50ETF"],
+        "usStock": ["SPY", "QQQ", "TLT", "GLD"],
+        "crypto": ["BTC", "ETH"]
+      },
+      "analysis": {
+        "bull": "美国通胀温和回落且就业韧性仍在，强化「软着陆 + 宽松空间」组合，利好美股大盘、科技成长与加密货币同步上行。",
+        "bear": "通胀粘性超预期或就业急转直下触发「再紧缩/衰退」担忧，美股与 BTC 短线承压，资金转向黄金与美债防御。",
+        "mixed": "经济数据冷热交织，市场在“好消息即坏消息（怕加息）”与“坏消息即坏消息（怕衰退）”间快速切换，盯紧数据公布后首小时美债方向。",
+        "neutral": "美国宏观常规数据披露，与市场一致预期偏离有限，重点观察后续美联储表态。"
+      },
+      "eventKeywords": ["非农", "FOMC", "CPI"]
+    },
+    {
+      "id": "ai-compute",
+      "name": "AI 算力、光模块与液冷基建",
+      "markets": ["A股", "美股"],
+      "concepts": ["算力GPU", "800G/1.6T光模块", "CPO", "液冷散热", "服务器PCB", "智算中心"],
+      "keywords": [
+        "AI算力", "算力中心", "智算中心", "光模块", "光通信", "光器件", "OIO", "CPO", "液冷",
+        "英伟达", "NVIDIA", "GPU", "Blackwell", "Rubin", "数据中心", "服务器", "算力芯片",
+        "HBM", "铜缆高速连接", "AI infrastructure", "data center", "AI chip", "hyperscaler"
+      ],
+      "positiveKeywords": ["资本开支上调", "大单", "放量", "涨价", "超预期", "量产", "扩容", "需求爆发", "capex"],
+      "negativeKeywords": ["砍单", "延迟", "限售", "出口管制", "泡沫", "资本开支放缓", "delay", "curb", "bubble"],
+      "targets": {
+        "aShare": ["中际旭创", "新易盛", "工业富联", "寒武纪", "浪潮信息", "沪电股份"],
+        "usStock": ["NVDA", "AVGO", "AMD", "SMCI", "VRT"],
+        "crypto": ["RNDR", "TAO"]
+      },
+      "analysis": {
+        "bull": "算力基建与云巨头资本开支景气度获验证，资金沿「海外映射（英伟达/博通）→ A 股光模块/PCB/液冷/国产算力」共振扩散，重点看中军量能持续性。",
+        "bear": "算力限售、交付延迟或资本开支质疑引发高位获利盘回吐，A 股海外算力链短线承压，部分资金可能高低切换至国产算力或应用端。",
+        "mixed": "算力链内部出现「海外链 vs 国产链」及「硬件 vs 应用」跷跷板效应，优选有订单验证与低位补涨分支。",
+        "neutral": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。"
+      },
+      "eventKeywords": ["英伟达", "GTC", "CES"]
+    },
+    {
+      "id": "cn-semiconductor",
+      "name": "国产芯片、半导体设备与自主可控",
+      "markets": ["A股", "美股"],
+      "concepts": ["先进制程", "光刻机", "半导体设备材料", "存储芯片", "先进封装", "国产替代"],
+      "keywords": [
+        "半导体", "光刻机", "晶圆厂", "中芯国际", "华为芯片", "国产芯片", "存储芯片",
+        "先进封装", "EDA", "半导体设备", "芯片自主", "刻蚀机", "碳化硅", "DRAM", "NAND",
+        "semiconductor", "foundry", "lithography", "wafer"
+      ],
+      "positiveKeywords": ["突破", "量产", "国产化", "涨价", "扩产", "大基金", "订单", "自主可控"],
+      "negativeKeywords": ["出口管制", "制裁", "芯片法案", "库存积压", "降价", "砍单"],
+      "targets": {
+        "aShare": ["中芯国际", "北方华创", "海光信息", "寒武纪", "兆易创新", "半导体ETF"],
+        "usStock": ["ASML", "TSM", "AMAT", "MU", "SOXX"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "国产先进制程突破、存储涨价或大基金加码直接提振 A 股半导体自主可控主线，设备、材料与国产算力芯片弹性居前。",
+        "bear": "外部芯片法案/管制升级对海外设备商偏空，但在 A 股往往走出「开盘情绪承压 → 盘中资金博弈国产替代反抽」的特殊剧本，需盯紧科创 50 承接力度。",
+        "mixed": "半导体周期与地缘催化交织，存储/封测看周期景气，设备/光刻机看国产替代催化，节奏上忌追高、重回踩低吸。",
+        "neutral": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。"
+      },
+      "eventKeywords": ["CES", "MWC", "两会"]
+    },
+    {
+      "id": "humanoid-robot",
+      "name": "人形机器人与具身智能",
+      "markets": ["A股", "美股"],
+      "concepts": ["减速器", "丝杠", "灵巧手", "伺服电机", "传感器", "机器人热管理"],
+      "keywords": [
+        "人形机器人", "具身智能", "宇树", "众擎机器人", "优必选", "智元机器人", "机器人发布",
+        "Optimus", "擎天柱", "灵巧手", "谐波减速器", "行星滚柱丝杠", "机器狗", "机器人产线",
+        "机器人本体", "humanoid robot", "embodied AI"
+      ],
+      "positiveKeywords": ["落地", "量产", "交付", "订单", "定点", "产线", "发布", "融资", "扩产", "商业化"],
+      "negativeKeywords": ["推迟", "收入较少", "占比极低", "暂无直接业务", "未开展", "澄清", "减持"],
+      "targets": {
+        "aShare": ["绿的谐波", "拓普集团", "三花智控", "鸣志电器", "机器人ETF"],
+        "usStock": ["TSLA", "NVDA"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "头部人形机器人产线落地与批量交付验证商业化拐点，A 股资金高度认可 T 链与国产本体链（宇树/华为系），核心零部件（减速器、丝杠、灵巧手、传感器）易成连板与趋势主线。",
+        "bear": "上市公司澄清机器人业务收入极低或量产延期，容易刺破蹭概念题材股的短期泡沫，资金向有真实定点与业绩支撑的核心龙头回流。",
+        "mixed": "机器人板块进入「真订单 vs 蹭概念」去伪存真阶段，高位跟风标的波动加大，盯紧 CES 展与头部主机厂实机进展。",
+        "neutral": "人形机器人产业持续推进，关注核心供应链定点公告与量产成本下降速度。"
+      },
+      "eventKeywords": ["CES", "GTC", "跨年布局窗"]
+    },
+    {
+      "id": "ai-edge-hardware",
+      "name": "AI 端侧硬件、消费电子与智能家居",
+      "markets": ["A股", "美股"],
+      "concepts": ["AI眼镜", "AI手机", "AIPC", "端侧SoC", "AI智能家居", "声学光学"],
+      "keywords": [
+        "AI眼镜", "智能眼镜", "AI手机", "AIPC", "消费电子", "端侧AI", "智能家居",
+        "苹果链", "果链", "折叠屏", "可穿戴", "豆包手机", "CES", "Meta眼镜", "smart glasses", "Apple"
+      ],
+      "positiveKeywords": ["发布", "爆卖", "出货量增长", "备货", "创新", "新品", "订单"],
+      "negativeKeywords": ["砍单", "销量下滑", "推迟发布", "召回"],
+      "targets": {
+        "aShare": ["立讯精密", "歌尔股份", "恒玄科技", "瑞芯微", "九阳股份", "消费电子ETF"],
+        "usStock": ["AAPL", "META", "QCOM"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "端侧 AI 新品放量与重磅展会催化提升消费电子换机预期，A 股芯片 SoC、光学声学模组及 AI 家居硬件易受资金轮动追捧，适合事件前左侧潜伏。",
+        "bear": "终端销量不及预期或砍单消息压制果链与消费电子估值，短线规避高估值纯概念端侧标的。",
+        "mixed": "AI 端侧处于爆款单品验证期，资金倾向围绕 CES/MWC 等节点做波段催化，兑现期注意防利好出尽。",
+        "neutral": "消费电子供应链常规动态，持续关注 AI 眼镜与端侧大模型出货数据。"
+      },
+      "eventKeywords": ["CES", "MWC", "苹果", "羊年"]
+    },
+    {
+      "id": "ai-models-apps",
+      "name": "AI 大模型、Agent 与软件商业化",
+      "markets": ["A股", "美股", "加密"],
+      "concepts": ["AI Agent", "多模态大模型", "AI SaaS", "AI编程", "AI营销与办公"],
+      "keywords": [
+        "大模型", "AI Agent", "智能体", "OpenAI", "Claude", "Anthropic", "Gemini", "DeepSeek",
+        "豆包", "AI投研", "多模态", "AI应用", "AI编程", "AI搜索", "SaaS", "人工智能就业", "LLM", "generative AI"
+      ],
+      "positiveKeywords": ["发布", "开源", "付费用户", "ARR", "降价", "突破", "商业化", "launch", "release"],
+      "negativeKeywords": ["监管", "版权诉讼", "宕机", "安全漏洞", "就业冲击", "亏损扩大", "lawsuit"],
+      "targets": {
+        "aShare": ["金山办公", "科大讯飞", "昆仑万维", "软件ETF", "传媒ETF"],
+        "usStock": ["MSFT", "GOOG", "META", "PLTR", "APP"],
+        "crypto": ["FET", "TAO", "VIRTUAL"]
+      },
+      "analysis": {
+        "bull": "大模型能力跃升与推理成本下降加速 AI Agent 商业化闭环，资金从纯算力向软件应用、SaaS 与端云协同扩散，弹性看付费转化与用户增长。",
+        "bear": "AI 监管趋严、版权纠纷或商业变现不及预期会压制应用端估值，A 股纯题材软件股回撤往往较快。",
+        "mixed": "模型迭代极快导致旧应用护城河受冲击，市场聚焦真正具备高频场景与数据壁垒的头部 Agent 平台。",
+        "neutral": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。"
+      },
+      "eventKeywords": ["CES", "GTC", "中央经济工作会议"]
+    },
+    {
+      "id": "low-altitude-space",
+      "name": "商业航天、卫星互联网与低空经济",
+      "markets": ["A股", "美股"],
+      "concepts": ["低轨星座", "可回收火箭", "卫星通信", "eVTOL飞行汽车", "低空空管"],
+      "keywords": [
+        "商业航天", "低空经济", "eVTOL", "卫星互联网", "星链", "Starlink", "SpaceX",
+        "火箭发射", "可回收火箭", "千帆星座", "无人机物流", "通航", "数字地球", "航天", "satellite"
+      ],
+      "positiveKeywords": ["成功发射", "入轨", "获批", "适航证", "组网", "中标", "补贴", "结项"],
+      "negativeKeywords": ["发射失败", "爆炸", "事故", "推迟", "监管收紧"],
+      "targets": {
+        "aShare": ["中国卫星", "中科星图", "万丰奥威", "宗申动力", "航天电子", "军工ETF"],
+        "usStock": ["RKLB", "ASTS", "JOBY"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "火箭密集发射、星座组网提速或 eVTOL 适航/政策催化直接点燃 A 股高弹性主题资金，卫星载荷、遥感应用与低空整机链活跃度提升。",
+        "bear": "发射失利或安全事故会迅速打击高风偏题材情绪，高位连板与纯概念标的需严守止损纪律。",
+        "mixed": "商业航天与低空经济属于典型事件驱动赛道，适合围绕发射窗口与政策会议波段操作，不宜在高潮一致时追涨。",
+        "neutral": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。"
+      },
+      "eventKeywords": ["珠海航展", "两会"]
+    },
+    {
+      "id": "ev-solid-battery",
+      "name": "新能源车、智能驾驶与固态电池/储能",
+      "markets": ["A股", "美股"],
+      "concepts": ["固态电池", "储能出海", "高阶智驾FSD", "碳酸锂", "快充与电池回收"],
+      "keywords": [
+        "固态电池", "新能源汽车", "锂电池", "碳酸锂", "储能", "宁德时代", "比亚迪",
+        "特斯拉", "Tesla", "FSD", "自动驾驶", "Robotaxi", "光伏", "硅料", "反内卷", "EV"
+      ],
+      "positiveKeywords": ["装机超预期", "量产", "突破", "出海大单", "去库存", "反内卷", "提价", "FSD落地"],
+      "negativeKeywords": ["价格战", "产能过剩", "关税壁垒", "召回", "销量下滑", "补贴退坡"],
+      "targets": {
+        "aShare": ["宁德时代", "比亚迪", "阳光电源", "德赛西威", "新能源车ETF"],
+        "usStock": ["TSLA", "RIVN", "FSLR"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "固态电池技术突破、储能出海放量或行业“反内卷”稳价改善新能源盈利预期，资金回流龙头电池、储能逆变器与高阶智驾主线。",
+        "bear": "价格战加剧、海外关税壁垒或产能出清不及预期会压制产业链毛利率，优先规避二三线高成本产能。",
+        "mixed": "新能源板块分化显著：传统产能受内卷压制，而固态电池、海外大储与智驾仍是机构与游资共振的突破口。",
+        "neutral": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。"
+      },
+      "eventKeywords": ["CES", "业绩预告", "两会"]
+    },
+    {
+      "id": "biotech-pharma",
+      "name": "创新药、CXO 与医药出海",
+      "markets": ["A股", "美股"],
+      "concepts": ["BD出海授权", "ADC与双抗", "GLP-1减肥药", "医保谈判", "CXO订单"],
+      "keywords": [
+        "创新药", "医药", "CXO", "FDA", "临床试验", "BD授权", "License-out", "ADC",
+        "减肥药", "GLP-1", "JPM医药", "医保谈判", "集采", "生物医药", "biotech", "pharma"
+      ],
+      "positiveKeywords": ["获批", "达成授权", "BD大单", "临床成功", "纳入医保", "超预期", "FDA approved"],
+      "negativeKeywords": ["临床失败", "集采降价", "法案制裁", "FDA拒绝", "安全警示"],
+      "targets": {
+        "aShare": ["恒瑞医药", "药明康德", "百济神州", "创新药ETF", "恒生医药ETF"],
+        "usStock": ["LLY", "NVO", "XBI"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "创新药重磅 BD 出海授权或 FDA 获批打开估值天花板，叠加 JPM 医药大会催化与港股流动性修复，创新药与 CXO 具备较强补涨弹性。",
+        "bear": "临床数据不及预期、集采压价或海外生物安全法案扰动易造成个股剧烈回调，医药投资忌单押未盈利管线。",
+        "mixed": "医药板块呈现「出海创新药走强 vs 仿制药承压」格局，重在盯紧重磅临床读出与大额首付款 BD 交易。",
+        "neutral": "医药行业常规进展，持续跟踪 JPM 大会合作签约与医保支付政策动向。"
+      },
+      "eventKeywords": ["JPM", "医药"]
+    },
+    {
+      "id": "quantum-cyber",
+      "name": "量子科技、密码迁移与网络安全",
+      "markets": ["A股", "美股"],
+      "concepts": ["量子计算", "抗量子密码PQC", "量子通信", "网络安全", "信创国产化"],
+      "keywords": [
+        "量子科技", "量子计算", "量子通信", "量子密码", "抗量子", "密码学", "网络安全",
+        "网络攻击", "黑客攻击", "恶意流量", "勒索软件", "数据安全", "quantum", "cybersecurity", "ransomware"
+      ],
+      "positiveKeywords": ["突破", "商用", "迁移窗口", "采购大单", "安全升级", "投入加大"],
+      "negativeKeywords": ["未开展", "暂无直接业务", "澄清", "被攻破", "暂停网站"],
+      "targets": {
+        "aShare": ["国盾量子", "启明星辰", "奇安信", "信创ETF"],
+        "usStock": ["IONQ", "PANW", "CRWD"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "量子计算突破或重大网络威胁倒逼企业加速安全架构与抗量子密码升级，A 股量子通信与网安龙头易迎主题性脉冲行情。",
+        "bear": "多家上市公司互动澄清“无相关业务”往往是纯题材炒作退潮信号，切忌高位盲目接力蹭概念标的。",
+        "mixed": "量子与网安兼具前沿催化与业绩兑现慢的特征，更适合事件催化初期轻仓试探，见滞涨即兑现。",
+        "neutral": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。"
+      },
+      "eventKeywords": ["CES", "两会"]
+    },
+    {
+      "id": "grid-power-ai",
+      "name": "电力电网、核电与 AI 能源基建",
+      "markets": ["A股", "美股"],
+      "concepts": ["特高压电网", "变压器出海", "核电与SMR", "绿电消纳", "AI数据中心供电"],
+      "keywords": [
+        "特高压", "电网投资", "变压器", "核电", "小型模块化反应堆", "SMR", "数据中心用电",
+        "电力设备", "电力现货", "电力市场", "虚拟电厂", "算电协同", "燃气轮机", "核聚变", "nuclear power", "power grid"
+      ],
+      "positiveKeywords": ["核准", "招标放量", "出海订单", "投资增长", "签约供电", "缺电"],
+      "negativeKeywords": ["电价下调", "审批放缓", "项目延期"],
+      "targets": {
+        "aShare": ["国电南瑞", "思源电气", "中国核电", "电力ETF"],
+        "usStock": ["CEG", "VST", "GEV"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "AI 算力耗电激增叠加海内外电网改造周期，变压器出海、核电与电力设备兼具成长与现金流属性，机构配置承接力强。",
+        "bear": "电价下行或招标节奏放缓短期压制板块估值，但回调后防御价值仍较突出。",
+        "mixed": "出海电力设备看订单增速，国内火电/水电看电价与股息，资金按风格轮动配置。",
+        "neutral": "能源电网常规进展，跟踪国网招标额与海外数据中心供电协议。"
+      },
+      "eventKeywords": ["英伟达", "两会"]
+    },
+    {
+      "id": "gold-precious",
+      "name": "黄金与贵金属避险周期",
+      "markets": ["A股", "美股", "加密"],
+      "concepts": ["央行购金", "实际利率", "地缘避险", "去美元化", "白银弹性"],
+      "keywords": [
+        "黄金", "金价", "COMEX黄金", "现货黄金", "央行购金", "白银", "贵金属", "紫金矿业",
+        "gold price", "bullion", "silver", "precious metals"
+      ],
+      "positiveKeywords": ["新高", "避险升温", "央行增持", "降息预期", "地缘冲突", "大涨"],
+      "negativeKeywords": ["暴跌", "鹰派加息", "美债飙升", "地缘缓和", "获利了结"],
+      "targets": {
+        "aShare": ["山东黄金", "中金黄金", "紫金矿业", "黄金ETF"],
+        "usStock": ["GLD", "GDX", "SLV"],
+        "crypto": ["BTC", "PAXG"]
+      },
+      "analysis": {
+        "bull": "央行购金、地缘风险或降息预期强化黄金中长期逻辑，资金流入黄金 ETF 与金矿股；若由流动性宽松驱动，BTC 往往同步受益。",
+        "bear": "美债实际利率急升或地缘局势降温易引发黄金高位获利回吐，短线留意趋势均线支撑而非追高。",
+        "mixed": "黄金兼具避险与抗通胀双属性，在高利率压制与避险买盘之间拉锯，适合逢回调分批配置。",
+        "neutral": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。"
+      },
+      "eventKeywords": ["FOMC", "超级央行周"]
+    },
+    {
+      "id": "copper-metals",
+      "name": "铜铝、稀土与战略有色金属",
+      "markets": ["A股", "美股"],
+      "concepts": ["工业铜", "稀土永磁", "电解铝", "资源供给收缩", "工业有色ETF"],
+      "keywords": [
+        "铜价", "沪铜", "伦铜", "电解铝", "稀土", "有色金属", "工业有色", "钨", "锡",
+        "锂矿", "矿山停产", "copper", "aluminum", "rare earth"
+      ],
+      "positiveKeywords": ["停产", "供应紧张", "涨价", "库存下降", "需求回暖", "出口管制", "上市交易"],
+      "negativeKeywords": ["累库", "需求疲软", "大跌", "扩产", "经济衰退"],
+      "targets": {
+        "aShare": ["紫金矿业", "洛阳钼业", "北方稀土", "中国铝业", "有色ETF"],
+        "usStock": ["FCX", "SCCO", "COPX"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "矿端供给收缩叠加电网/AI 基建需求预期推升有色景气度，铜、铝及战略小金属盈利弹性显著，顺周期机构资金偏好加仓。",
+        "bear": "全球制造业需求走弱或美元急涨压制大宗金属价格，周期股弹性反向放大，注意控仓。",
+        "mixed": "有色内部呈现「供给刚性品种（铜/稀土）强于过剩品种」的分化，盯紧期货夜盘与库存拐点。",
+        "neutral": "有色金属平稳运行，观察中美 PMI 与交易所库存周度变化。"
+      },
+      "eventKeywords": ["中央经济工作会议", "两会"]
+    },
+    {
+      "id": "oil-energy-chem",
+      "name": "原油、天然气与能源化工周期",
+      "markets": ["A股", "美股"],
+      "concepts": ["国际油价", "欧洲天然气", "OPEC+产量", "煤化工", "油运航运"],
+      "keywords": [
+        "原油", "油价", "布伦特", "WTI", "OPEC", "天然气", "LNG", "液化天然气",
+        "煤炭", "焦煤", "化工", "燃油", "沥青", "乙二醇", "crude oil", "natural gas"
+      ],
+      "positiveKeywords": ["减产", "遇袭", "供应中断", "大涨", "寒潮", "涨停", "提价"],
+      "negativeKeywords": ["增产", "跌超", "暴跌", "需求下调", "停火", "累库"],
+      "targets": {
+        "aShare": ["中国海油", "中国石油", "中国神华", "中远海能", "能源ETF"],
+        "usStock": ["XLE", "XOM", "CVX", "USO"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "地缘遇袭、产油国减产或供应扰动推高油气价格，利好上游油气开采、油服油运与煤化工替代，但若油价失控上涨会反过来加剧全球通胀担忧。",
+        "bear": "原油与化工品大跌短期压制上游能源股盈利预期，但对航空、物流及中下游制造业形成成本端减负，同时缓和欧美通胀压力。",
+        "mixed": "能源化工在「地缘溢价 vs 需求偏弱」间宽幅震荡，夜盘期货大幅异动通常直接影响次日 A 股能源与化工板块开盘定价。",
+        "neutral": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。"
+      },
+      "eventKeywords": ["FOMC", "CPI"]
+    },
+    {
+      "id": "broker-capital-mkt",
+      "name": "券商、互金、并购重组与资本市场改革",
+      "markets": ["A股"],
+      "concepts": ["券商并购", "成交额放大", "两融杠杆", "主动ETF", "平准与稳市机制"],
+      "keywords": [
+        "券商", "证券公司", "上交所", "深交所", "证监会", "并购重组", "平准基金",
+        "资本市场", "主动ETF", "两融", "融资余额", "中金", "中信证券", "东方财富", "退市新规"
+      ],
+      "positiveKeywords": ["稳市", "并购重组", "鼓励中长期资金", "首批上市", "成交放量", "降费", "改革深化"],
+      "negativeKeywords": ["严查", "立案", "处罚", "收紧融资", "减持", "缩量"],
+      "targets": {
+        "aShare": ["东方财富", "中信证券", "同花顺", "证券ETF", "金融科技ETF"],
+        "usStock": [],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "资本市场稳市机制、中长期资金入市或并购重组政策落地，直接提振大盘情绪风向标，券商与互金软件往往充当突破冲关旗手。",
+        "bear": "监管严查违规杠杆或市场持续缩量会压制券商经纪与自营弹性，板块易回归箱体震荡。",
+        "mixed": "券商板块重在看两市成交额与大盘指数共振，无量拉升易冲高回落，放量突破才具持续性。",
+        "neutral": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。"
+      },
+      "eventKeywords": ["中央经济工作会议", "两会", "业绩预告"]
+    },
+    {
+      "id": "high-dividend-bank",
+      "name": "红利高股息、银行与保险防守链",
+      "markets": ["A股"],
+      "concepts": ["高股息红利", "国有大行", "险资举牌", "市值管理", "长债收益率下行"],
+      "keywords": [
+        "高股息", "红利", "分红", "市值管理", "险资", "举牌", "国有大行", "银行股",
+        "净息差", "中特估", "保险资金", "特别分红"
+      ],
+      "positiveKeywords": ["高分红", "增持", "举牌", "市值管理", "国债收益率下行", "长期资金"],
+      "negativeKeywords": ["息差收窄", "减持", "风险偏好大幅回升"],
+      "targets": {
+        "aShare": ["长江电力", "中国神华", "工商银行", "中国平安", "红利低波ETF"],
+        "usStock": [],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "险资增配、分红强化与低利率环境巩固红利资产配置价值，在大盘震荡或题材退潮期具备明显资金避风港效应。",
+        "bear": "银行净息差承压或市场全面转向高风偏题材进攻时，红利防守板块往往出现阶段性跑输与资金抽血。",
+        "mixed": "红利与科技成长在 A 股常呈跷跷板关系，适合作为组合底仓平衡波动。",
+        "neutral": "高股息板块稳健运行，关注年报分红预案与 10Y 国债收益率走势。"
+      },
+      "eventKeywords": ["业绩预告", "中央经济工作会议"]
+    },
+    {
+      "id": "consumer-policy",
+      "name": "大消费、家电补贴与春节旺季",
+      "markets": ["A股"],
+      "concepts": ["家电以旧换新", "春节消费", "文旅出行", "生育养老", "生肖跨年题材"],
+      "keywords": [
+        "大消费", "社零", "消费补贴", "以旧换新", "家电", "美的集团", "白酒", "免税",
+        "春节档", "票房", "电影院线", "旅游出行", "生育补贴", "促消费", "消费券", "羊年"
+      ],
+      "positiveKeywords": ["补贴扩围", "旺季超预期", "消费券", "提振消费", "涨价", "回购"],
+      "negativeKeywords": ["社零偏弱", "价格倒挂", "协议转让", "减持", "消费降级"],
+      "targets": {
+        "aShare": ["美的集团", "贵州茅台", "中国中免", "九阳股份", "消费ETF"],
+        "usStock": ["BABA", "PDD", "JD"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "促消费政策加码、家电补贴扩围或节假日出行超预期推动内需修复，资金偏好低位绩优家电、白酒及春节消费链。",
+        "bear": "大股东转让/减持或高频消费数据偏弱短线压制板块情绪，需等待业绩与价格企稳信号。",
+        "mixed": "消费内部明显分化：有补贴和出海支撑的家电/性价比消费强于传统高库存品类，跨年阶段兼顾生肖/节日情绪催化。",
+        "neutral": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。"
+      },
+      "eventKeywords": ["羊年", "春节", "中央经济工作会议"]
+    },
+    {
+      "id": "agri-rural",
+      "name": "农业种业、粮食安全与一号文件",
+      "markets": ["A股"],
+      "concepts": ["生物育种", "高标准农田", "农资化肥", "生猪养殖", "中央一号文件"],
+      "keywords": [
+        "中央农村工作会议", "一号文件", "粮食安全", "种业", "转基因", "农资",
+        "高标准农田", "农业农村部", "生猪", "棉花", "农产品"
+      ],
+      "positiveKeywords": ["一号文件", "补贴", "单产提升", "猪价上涨", "种业振兴", "高标准农田"],
+      "negativeKeywords": ["单产下降", "产能过剩", "猪价下跌", "进口冲击"],
+      "targets": {
+        "aShare": ["隆平高科", "大北农", "牧原股份", "北大荒", "农业ETF"],
+        "usStock": [],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "农村工作会议与中央一号文件窗口期自带季节性催化，农业种业、农机与农资方向易有波段资金埋伏，适合事件前低吸、文件落地前后兑现。",
+        "bear": "农产品价格疲弱或利好落地后缺乏业绩持续性，一号文件题材历来兑现较快，忌追高恋战。",
+        "mixed": "农业板块兼具政策日历催化与周期属性，种业看政策、养殖看猪周期产能去化。",
+        "neutral": "农业与农产品常规统计数据发布，结合一号文件时间窗择机观察。"
+      },
+      "eventKeywords": ["农村工作会议", "一号文件"]
+    },
+    {
+      "id": "property-infra",
+      "name": "地产化债、城中村与基建托底",
+      "markets": ["A股"],
+      "concepts": ["保交楼", "收储去库", "城中村改造", "地产链建材", "地方化债"],
+      "keywords": [
+        "房地产", "楼市", "房贷利率", "存量房", "收储", "城中村改造", "住建部",
+        "土地出让", "地产债", "限购放开", "基建投资"
+      ],
+      "positiveKeywords": ["放开限购", "下调房贷", "收储落地", "成交回暖", "止跌回稳", "化债"],
+      "negativeKeywords": ["违约", "展期", "销售下滑", "房价下跌", "清算"],
+      "targets": {
+        "aShare": ["保利发展", "招商蛇口", "东方雨虹", "地产ETF", "建材ETF"],
+        "usStock": ["BEKE"],
+        "crypto": []
+      },
+      "analysis": {
+        "bull": "一线放松限购、房贷利率下调或收储政策加力短线刺激地产及家居建材反弹，资金博弈政策预期修复为主。",
+        "bear": "房企债务违约或高频销售走弱会迅速打断反弹节奏，宜严控仓位并回避高负债主体。",
+        "mixed": "地产链呈政策脉冲式波动，央国企龙头抗跌性明显优于出险民企。",
+        "neutral": "房地产与基建常规数据，核心观察一二线二手房成交量与挂牌价企稳信号。"
+      },
+      "eventKeywords": ["中央经济工作会议", "两会"]
+    },
+    {
+      "id": "btc-etf-treasury",
+      "name": "BTC 现货 ETF、机构增持与储备叙事",
+      "markets": ["加密", "美股"],
+      "concepts": ["现货ETF净流入", "企业BTC财库", "主权储备", "减半周期", "数字黄金"],
+      "keywords": [
+        "比特币", "Bitcoin", "BTC", "现货ETF", "Bitcoin ETF", "Strategy", "MicroStrategy",
+        "BlackRock", "IBIT", "战略储备", "比特币储备", "Bitcoin reserve", "Saylor", "halving"
+      ],
+      "positiveKeywords": ["净流入", "增持", "买入", "获批", "纳入储备", "创历史新高", "inflow", "accumulat", "reserve", "buy", "surge"],
+      "negativeKeywords": ["净流出", "抛售", "抛压", "放弃", "跌破", "outflow", "sell-off", "dump", "plunge", "crash"],
+      "targets": {
+        "aShare": [],
+        "usStock": ["IBIT", "MSTR", "COIN", "MARA"],
+        "crypto": ["BTC", "ETH", "SOL"]
+      },
+      "analysis": {
+        "bull": "现货 ETF 净流入或机构/主权增持强化比特币「机构资产」定价，资金率先推动 BTC 领涨并带动美股加密概念股（MSTR/COIN），随后向 ETH 与主流山寨溢出。",
+        "bear": "ETF 连续净流出或大额抛压削弱增量买盘，BTC 承压下山寨币往往出现更大倍率回撤，此时宜降杠杆、等恐慌指标探底。",
+        "mixed": "比特币在宏观高利率压制与机构逢低吸筹间博弈，盯紧每日美股盘后 ETF 净流入数据确认方向。",
+        "neutral": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。"
+      },
+      "eventKeywords": ["Consensus", "FOMC", "跨年布局窗"]
+    },
+    {
+      "id": "eth-upgrade-l2",
+      "name": "以太坊主网升级、质押与 L2 生态",
+      "markets": ["加密"],
+      "concepts": ["Glamsterdam升级", "ETH现货ETF质押", "Layer2扩容", "DeFi生态", "Gas费优化"],
+      "keywords": [
+        "以太坊", "Ethereum", "ETH", "Glamsterdam", "Pectra", "Vitalik", "Layer 2",
+        "L2", "Arbitrum", "Optimism", "Base", "以太坊质押", "ETH ETF", "staking", "DeFi"
+      ],
+      "positiveKeywords": ["升级", "主网上线", "质押获批", "净流入", "TVL增长", "upgrade", "staking", "launch", "inflow"],
+      "negativeKeywords": ["推迟", "漏洞", "流出", "抛售", "基金会卖出", "delay", "outflow", "exploit", "sell"],
+      "targets": {
+        "aShare": [],
+        "usStock": ["ETHA", "COIN"],
+        "crypto": ["ETH", "ARB", "OP", "LDO", "AAVE"]
+      },
+      "analysis": {
+        "bull": "主网升级落地或 ETH ETF 质押收益预期落地，直接改善以太坊资金吸引力，往往带动 ETH/BTC 汇率修复并激活 L2 与头部 DeFi 龙头。",
+        "bear": "升级延期、ETF 流出或链上活跃度下滑会压制 ETH 相对表现，资金容易回流 BTC 防守或切往其他高活跃公链。",
+        "mixed": "以太坊升级窗口常走「升级前 2–4 周左侧炒预期、主网上线前后分歧兑现」剧本，重在盯紧 ETH/BTC 汇率强弱。",
+        "neutral": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。"
+      },
+      "eventKeywords": ["Glamsterdam", "ETHDenver", "跨年布局窗"]
+    },
+    {
+      "id": "sol-ecosystem-meme",
+      "name": "Solana 生态、链上活跃与 Meme 情绪",
+      "markets": ["加密"],
+      "concepts": ["Solana公链", "DEX交易量", "Meme币周期", "SOL ETF", "链上风偏"],
+      "keywords": [
+        "Solana", "SOL", "memecoin", "meme coin", "Meme币", "Pump.fun", "Jupiter",
+        "Raydium", "DEX交易量", "SOL ETF", "Solana ETF"
+      ],
+      "positiveKeywords": ["新高", "获批", "交易量激增", "生态爆发", "launch", "approve", "surge", "record"],
+      "negativeKeywords": ["宕机", "解锁抛压", "跑路", "暴跌", "rug", "outage", "unlock", "crash"],
+      "targets": {
+        "aShare": [],
+        "usStock": ["COIN"],
+        "crypto": ["SOL", "JUP", "RAY", "WIF"]
+      },
+      "analysis": {
+        "bull": "Solana 链上交易量放量或 ETF 进展推升场内高风偏资金活跃度，SOL 与生态 DEX 代币弹性突出，也是观察加密散户情绪回暖的晴雨表。",
+        "bear": "网络拥堵宕机、大额解锁或 Meme 退潮会快速抽干链上流动性，高弹性山寨回撤剧烈，切忌高倍合约扛单。",
+        "mixed": "高 Beta 链上行情来去极快，顺势时可小仓位跟随龙头，破位立即止损不恋战。",
+        "neutral": "Solana 生态常规动态，跟踪 DEX 成交额与新资金净流入变化。"
+      },
+      "eventKeywords": ["Consensus", "ETHDenver"]
+    },
+    {
+      "id": "stablecoin-rwa",
+      "name": "稳定币、RWA 资产上链与合规支付",
+      "markets": ["加密", "美股"],
+      "concepts": ["美元稳定币", "美债RWA代币化", "链上支付清算", "Circle与Tether"],
+      "keywords": [
+        "稳定币", "RWA", "USDT", "USDC", "Tether", "Circle", "代币化", "资产上链",
+        "stablecoin", "tokenization", "tokenized", "PYUSD", "RLUSD", "Ondo"
+      ],
+      "positiveKeywords": ["法案通过", "增发", "牌照", "银行接入", "合作", "规模新高", "bill", "launch", "license", "mint"],
+      "negativeKeywords": ["脱锚", "监管限制", "下架", "调查", "冻结", "depeg", "ban", "probe", "freeze"],
+      "targets": {
+        "aShare": ["四方精创", "拉卡拉"],
+        "usStock": ["COIN", "BLK", "PYPL"],
+        "crypto": ["ETH", "LINK", "ONDO", "ENA"]
+      },
+      "analysis": {
+        "bull": "稳定币增发与传统金融巨头推进 RWA 上链代表真实增量资金入场，长期利好以太坊结算层、预言机（LINK）与 RWA 赛道龙头。",
+        "bear": "稳定币脱锚担忧或合规受阻会直接冲击加密市场底层流动性，短线需第一时间避险并核查资金安全。",
+        "mixed": "稳定币合规化淘汰不透明发行方、利好持牌巨头，中长期仍是 Web3 最稳健的落地赛道。",
+        "neutral": "稳定币与 RWA 常规进展，关注 USDT/USDC 总市值环比扩张速度。"
+      },
+      "eventKeywords": ["国会", "Consensus"]
+    },
+    {
+      "id": "crypto-regulation",
+      "name": "加密监管法案、SEC 执法与银行牌照",
+      "markets": ["加密", "美股"],
+      "concepts": ["SEC监管", "加密市场结构法案", "加密银行牌照", "合规交易所"],
+      "keywords": [
+        "加密监管", "加密银行", "加密法案", "虚拟资产", "香港证监会", "数字资产牌照",
+        "Coinbase", "Binance", "币安", "CFTC", "SEC加密", "SEC crypto", "SEC ETF",
+        "crypto regulation", "crypto bill", "crypto bank", "digital asset", "crypto enforcement"
+      ],
+      "positiveKeywords": ["撤销诉讼", "通过", "发牌", "友好", "合规落地", "批准", "approve", "dismiss", "clarity", "license"],
+      "negativeKeywords": ["起诉", "指控", "处罚", "放弃", "否决", "严打", "禁令", "charges", "lawsuit", "sue", "crackdown", "abandon", "reject"],
+      "targets": {
+        "aShare": [],
+        "usStock": ["COIN", "HOOD", "MSTR"],
+        "crypto": ["BTC", "ETH", "BNB", "SOL", "XRP"]
+      },
+      "analysis": {
+        "bull": "监管框架明朗化、诉讼撤回或银行/牌照获批消除合规折价，直接利好美股合规交易所（COIN）及受监管困扰的主流代币估值修复。",
+        "bear": "SEC 执法指控、加密银行合作生变或法案遇阻会引发短线风偏降温，合规敏感标的与中小山寨承压最重。",
+        "mixed": "美国新国会与监管机构政策博弈加剧，市场围绕立法进度反复定价，适合盯紧正式表决节点而非情绪传闻。",
+        "neutral": "加密监管例行沟通或听证推进，关注政策落地时间表。"
+      },
+      "eventKeywords": ["国会", "Consensus"]
+    },
+    {
+      "id": "crypto-security-liq",
+      "name": "加密安全漏洞、交易所风险与合约爆仓",
+      "markets": ["加密"],
+      "concepts": ["协议被黑", "资产安全", "多空爆仓清算", "去杠杆出清"],
+      "keywords": [
+        "爆仓", "合约清算", "交易所被黑", "加密被黑", "盗币", "暂停提币", "私钥泄露", "脱锚",
+        "token approvals", "crypto hack", "DeFi hack", "wallet drain", "exploit losses",
+        "crypto liquidation", "liquidated", "rug pull", "revoke"
+      ],
+      "positiveKeywords": ["追回", "全额赔付", "恢复提币", "recovered", "reimbursed"],
+      "negativeKeywords": ["被盗", "黑客", "爆仓", "漏洞", "暂停提币", "hack", "exploit", "liquidation", "stolen", "drain"],
+      "targets": {
+        "aShare": [],
+        "usStock": ["COIN"],
+        "crypto": ["BTC", "ETH", "SOL"]
+      },
+      "analysis": {
+        "bull": "被盗资金追回或风险顺利兜底有助于恐慌情绪快速修复，短线超跌盘存在技术性反抽机会。",
+        "bear": "协议遭黑客攻击或全网大额连环爆仓直接触发恐慌踩踏；历史经验显示「极端爆仓出清后」往往接近阶段性底部，但需等插针企稳放量再看，严禁在连环强平中盲目抄底。",
+        "mixed": "高杠杆清算阶段波动极大，先保护本金远离高倍合约，待资金费率归零或转负再评估左侧机会。",
+        "neutral": "链上安全预警信息，提醒核查钱包授权与合约风险敞口。"
+      },
+      "eventKeywords": ["跨年布局窗", "Glamsterdam"]
+    },
+    {
+      "id": "ai-crypto-depin",
+      "name": "AI × Crypto、去中心化算力与 DePIN",
+      "markets": ["加密", "美股"],
+      "concepts": ["AI Agent代币", "去中心化GPU算力", "DePIN硬件网络", "跨市场AI共振"],
+      "keywords": [
+        "DePIN", "AI代币", "AI crypto", "AI agent token", "Bittensor", "TAO", "Render",
+        "去中心化算力", "AI区块链", "crypto AI", "Fetch.ai", "Virtuals"
+      ],
+      "positiveKeywords": ["接入", "算力增长", "上线", "合作", "生态突破", "surge", "launch", "partnership"],
+      "negativeKeywords": ["下架", "抛售", "泡沫", "退潮", "hack", "dump"],
+      "targets": {
+        "aShare": [],
+        "usStock": ["NVDA"],
+        "crypto": ["TAO", "RNDR", "FET", "VIRTUAL"]
+      },
+      "analysis": {
+        "bull": "美股 AI 主线走强叠加链上 AI Agent / DePIN 叙事共振，资金常把 AI 加密标的当作高弹性杠杆工具炒作。",
+        "bear": "美股 AI 科技股回调或链上叙事退潮时，AI 加密代币跌幅往往放大数倍，适合快进快出严格止盈止损。",
+        "mixed": "高度依赖英伟达与头部大模型消息面联动，宜结合美股 AI 节奏做跨市场共振参考。",
+        "neutral": "AI × Web3 赛道常规进展，观察真实协议收入与算力调用需求。"
+      },
+      "eventKeywords": ["英伟达", "GTC", "CES"]
+    }
+  ]
+}

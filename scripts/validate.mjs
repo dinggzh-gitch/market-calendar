@@ -5,11 +5,13 @@ const ROOT = process.cwd();
 const EVENTS_PATH = path.join(ROOT, 'data', 'events.json');
 const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
 const NOTES_PATH = path.join(ROOT, 'data', 'shared_notes.json');
+const TAXONOMY_PATH = path.join(ROOT, 'data', 'news_taxonomy.json');
 
 const VALID_STATUS = new Set(['done', 'confirmed', 'habit', 'statutory']);
 const VALID_CATEGORY = new Set(['macro', 'policy', 'tech', 'crypto', 'cycle']);
 const VALID_TIER = new Set(['S', 'A']);
 const VALID_MARKET = new Set(['A股', '美股', '加密']);
+const VALID_DIRECTION = new Set(['利好催化', '利空承压', '分化博弈', '中性观察']);
 const PERIOD_REGEX = /^(20\d{2})-(past|dec|q[1-4])$/;
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -40,6 +42,8 @@ try {
   process.exit(1);
 }
 
+const seenIds = new Set();
+
 if (!Array.isArray(data?.events) || data.events.length === 0) {
   fail('events 必须是非空数组');
 } else {
@@ -47,7 +51,6 @@ if (!Array.isArray(data?.events) || data.events.length === 0) {
     fail(`eventsCount (${data.eventsCount}) 与实际 events.length (${data.events.length}) 不一致`);
   }
 
-  const seenIds = new Set();
   const requiredStrings = ['id', 'date', 'dateDisplay', 'period', 'status', 'category', 'tier', 'title', 'summary', 'objective', 'macroView', 'techView'];
 
   data.events.forEach((ev, idx) => {
@@ -110,7 +113,69 @@ if (!Array.isArray(data?.events) || data.events.length === 0) {
 }
 
 if (!Array.isArray(data?.monthlyMatrix) || data.monthlyMatrix.length !== 12) {
-  fail(`monthlyMatrix 必须包含 12 个月的数据`);
+  fail('monthlyMatrix 必须包含 12 个月的数据');
+}
+
+// Validate news_taxonomy.json
+let taxonomyCount = 0;
+if (!fs.existsSync(TAXONOMY_PATH)) {
+  fail('缺少 data/news_taxonomy.json');
+} else {
+  try {
+    const tax = JSON.parse(fs.readFileSync(TAXONOMY_PATH, 'utf8'));
+    if (!Array.isArray(tax?.themes) || tax.themes.length < 20) {
+      fail('news_taxonomy.json 的 themes 数量不得少于 20 条');
+    } else {
+      taxonomyCount = tax.themes.length;
+      const seenTaxIds = new Set();
+      tax.themes.forEach((t, i) => {
+        const tag = `news_taxonomy.themes[${i}] (${t?.id || '无id'})`;
+        checkNonEmptyStr(t?.id, `${tag}.id`);
+        checkNonEmptyStr(t?.name, `${tag}.name`);
+        if (t?.id) {
+          if (seenTaxIds.has(t.id)) fail(`${tag}: id 重复`);
+          seenTaxIds.add(t.id);
+        }
+        if (!Array.isArray(t?.markets) || !t.markets.length || t.markets.some(m => !VALID_MARKET.has(m))) {
+          fail(`${tag}: markets 非法`);
+        }
+        if (!Array.isArray(t?.keywords) || !t.keywords.length) fail(`${tag}: keywords 必须是非空数组`);
+        if (!Array.isArray(t?.concepts) || !t.concepts.length) fail(`${tag}: concepts 必须是非空数组`);
+        if (!t?.targets || !Array.isArray(t.targets.aShare) || !Array.isArray(t.targets.usStock) || !Array.isArray(t.targets.crypto)) {
+          fail(`${tag}: targets 必须包含 aShare/usStock/crypto 数组`);
+        }
+        if (!t?.analysis || typeof t.analysis !== 'object') {
+          fail(`${tag}: 缺少 analysis 对象`);
+        } else {
+          for (const k of ['bull', 'bear', 'mixed', 'neutral']) checkNonEmptyStr(t.analysis[k], `${tag}.analysis.${k}`);
+        }
+      });
+    }
+  } catch (err) {
+    fail(`news_taxonomy.json 解析失败: ${err.message}`);
+  }
+}
+
+function validateImpact(impact, label) {
+  if (!impact) return;
+  if (typeof impact !== 'object') { fail(`${label}.impact 必须是对象`); return; }
+  if (typeof impact.matched !== 'boolean') fail(`${label}.impact.matched 必须是布尔值`);
+  if (!VALID_DIRECTION.has(impact.direction)) fail(`${label}.impact.direction "${impact.direction}" 非法`);
+  if (!Array.isArray(impact.markets) || impact.markets.some(m => !VALID_MARKET.has(m))) fail(`${label}.impact.markets 非法`);
+  if (!Array.isArray(impact.themes) || !Array.isArray(impact.concepts)) fail(`${label}.impact.themes/concepts 必须是数组`);
+  if (!impact.targets || !Array.isArray(impact.targets.aShare) || !Array.isArray(impact.targets.usStock) || !Array.isArray(impact.targets.crypto)) {
+    fail(`${label}.impact.targets 结构非法`);
+  }
+  if (!Array.isArray(impact.relatedEventIds)) {
+    fail(`${label}.impact.relatedEventIds 必须是数组`);
+  } else {
+    for (const eid of impact.relatedEventIds) {
+      if (!seenIds.has(eid)) fail(`${label}.impact.relatedEventIds 包含不存在的事件 ID "${eid}"`);
+    }
+  }
+  if (impact.matched === false && (impact.themes.length > 0 || (impact.analysis && impact.analysis.trim()))) {
+    fail(`${label}.impact.matched=false 时不得强行填充 themes 或 analysis`);
+  }
 }
 
 for (const [label, filePath] of [['live_pulse.json', LIVE_PATH], ['shared_notes.json', NOTES_PATH]]) {
@@ -118,16 +183,25 @@ for (const [label, filePath] of [['live_pulse.json', LIVE_PATH], ['shared_notes.
     try {
       const obj = JSON.parse(fs.readFileSync(filePath, 'utf8'));
       if (!obj || typeof obj !== 'object') fail(`${label} 必须是 JSON 对象`);
+      if (label === 'live_pulse.json') {
+        if (obj.schemaVersion !== 2) fail(`live_pulse.json schemaVersion 必须保持为 2`);
+        if (Array.isArray(obj.cnFlash)) {
+          obj.cnFlash.forEach((it, idx) => validateImpact(it?.impact, `live_pulse.cnFlash[${idx}]`));
+        }
+        if (Array.isArray(obj.headlines)) {
+          obj.headlines.forEach((it, idx) => validateImpact(it?.impact, `live_pulse.headlines[${idx}]`));
+        }
+      }
     } catch (err) {
-      fail(`${label} JSON 解析失败: ${err.message}`);
+      fail(`${label} 解析失败: ${err.message}`);
     }
   }
 }
 
 if (errors.length > 0) {
   console.error(`❌ 数据校验失败（共 ${errors.length} 处错误）：`);
-  for (const e of errors.slice(0, 30)) console.error('  -', e);
+  errors.slice(0, 25).forEach(e => console.error('  -', e));
   process.exit(1);
 }
 
-console.log(`✅ 校验通过：${data.events.length} 条深度事件 + 12 个月度规律 + 实时数据全部合法。`);
+console.log(`✅ 校验通过：${data.events.length} 条深度事件 + 12 个月度规律 + ${taxonomyCount} 条新闻主题图谱 + 实时数据全部合法。`);
