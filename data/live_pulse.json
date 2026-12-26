@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T07:40:51+08:00",
+  "updatedAt": "2026-12-26T12:30:48+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49856,
-      "changePct": 1.16,
+      "price": 48817,
+      "changePct": -0.86,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1587.31,
-      "changePct": 1.63,
+      "price": 1554.94,
+      "changePct": -0.52,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 61.32,
-      "changePct": 0.16,
+      "price": 59.61,
+      "changePct": -2.87,
       "source": "CoinGecko"
     }
   },
@@ -90,9 +90,9 @@
   },
   "cnFlash": [
     {
-      "time": "12-26 07:39",
-      "text": "【今天寒潮携大风降温影响北京 全天将维持冰冻模式】今天（12月26日），北京以晴到多云为主，有大风、降温天气，寒潮预警信号仍在生效中，全天气温将处于冰点以下，山区阵风可达6至7级。明天，北京气温将有所上升，寒意略有缓和。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcer6158420.shtml",
+      "time": "12-26 12:29",
+      "text": "【南非厄尔尼诺冲击可可产量 巧克力制造商承压】近日，世界气象组织发布报告称，当前强厄尔尼诺现象预计将持续至2027年第一季度，非洲多国面临强降雨、洪涝和干旱等极端天气带来的挑战。世界银行数据显示，受市场对厄尔尼诺现象可能冲击可可主要产区的担忧影响，今年第三季度国际可可价格环比上涨46%。极端天气的…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmuai5946907.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -113,10 +113,102 @@
       }
     },
     {
-      "time": "12-26 07:27",
-      "text": "【拉夫罗夫：G7多数经济指标均已落后金砖国家】近日，俄罗斯外交部长拉夫罗夫在接受媒体采访时表示，西方正试图通过制裁、关税限制和其他不公平竞争手段“惩罚”强劲竞争者，不让竞争者以自然方式在全球市场、世界经济中占据领先地位。这是试图阻挡历史的自然进程——走向多极化。拉夫罗夫指出，如今七国集团（G7）在…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6780902.shtml",
+      "time": "12-26 12:23",
+      "text": "【华为云通过国家首批智算云服务安全评估试点】据华为云消息，近日，由国家网信办牵头、四部委联合组织的智算云安全评估总结会召开，华为云试点通过首批智算云服务安全评估。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmuaa6585303.shtml",
       "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 12:10",
+      "text": "国内核电零碳电力交易迎来首单",
+      "link": "https://wallstreetcn.com/livenews/3221166",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "电力电网、核电与 AI 能源基建"
+        ],
+        "concepts": [
+          "特高压电网",
+          "变压器出海",
+          "核电与SMR",
+          "绿电消纳",
+          "AI数据中心供电"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国电南瑞",
+            "思源电气",
+            "中国核电",
+            "电力ETF"
+          ],
+          "usStock": [
+            "CEG",
+            "VST",
+            "GEV"
+          ],
+          "crypto": []
+        },
+        "analysis": "能源电网常规进展，跟踪国网招标额与海外数据中心供电协议。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-02-nvda-q4"
+        ]
+      }
+    },
+    {
+      "time": "12-26 12:02",
+      "text": "【寒潮大风双预警 浙江99条水上客运航线停航】中央气象台今天（26日）继续发布寒潮蓝色预警、大风蓝色预警。根据中国气象局与交通运输部联合发布的全国主要公路气象预报，从昨天20时至今天20时，新疆、西藏、山东等地有雪。受大到暴雪影响的主要路段有：荣乌高速山东威海境内路段；219国道新疆提热艾力—赛图…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpue6701593.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:56",
+      "text": "【印度央行就金价下跌征求黄金放贷机构纾困意见】知情人士称，印度央行正面向主营黄金贷款的大型非银行放贷机构征集意见，研讨可出台哪些监管举措，缓解金价下跌带来的冲击。相关机构提出多项建议：临时放宽不良资产认定标准、允许部分还款的借款人延长贷款期限，以及下调黄金贷款公司的资本充足率要求。放贷机构还重申此…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpup6636859.shtml",
+      "ashare": true,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
@@ -128,46 +220,44 @@
           "加密"
         ],
         "themes": [
-          "关税摩擦、出口管制与地缘冲突"
+          "黄金与贵金属避险周期"
         ],
         "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
         ],
-        "direction": "利空承压",
+        "direction": "中性观察",
         "targets": {
           "aShare": [
-            "拉夫罗夫",
-            "中芯国际",
-            "北方华创",
             "山东黄金",
-            "中远海控",
-            "军工ETF"
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
           ],
           "usStock": [
             "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
+            "GDX",
+            "SLV"
           ],
           "crypto": [
-            "BTC"
+            "BTC",
+            "PAXG"
           ]
         },
-        "analysis": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。",
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
         "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
         ]
       }
     },
     {
-      "time": "12-26 07:17",
-      "text": "【秘鲁泥石流冲击公路死亡人数升至73人】据秘鲁方面25日消息，秘鲁南部普诺省圣加班区21日晚发生的泥石流冲击公路事故已造成73人死亡、71人受伤。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6774939.shtml",
+      "time": "12-26 11:53",
+      "text": "【向新向智 外企在华投建创新型基础设施】今年以来，随着一批地区总部、智慧工厂、研发中心相继落地。外商投资向智能制造、数字经济、绿色低碳等新质生产力相关赛道加速汇集。依托中国完整的产业体系和创新生态，加快推动数智化转型，成为外企在华投资的新趋势。根据世界经济论坛的最新数据，2026年中国新增24个“…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpue6695390.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -188,9 +278,101 @@
       }
     },
     {
-      "time": "12-26 07:07",
-      "text": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、谌贻琴在湖北调研时强调 强化就业优先政策加力稳就业 促进家政服务业提质扩容 2、持续用力、突出提效 更加积极有效的财政政策如何落地 3、中央企业资产总额首超百万亿元 4、世界人工智能合作组织正式投入实体化运行——携手促进人工智能向上向善…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0589911.shtml",
+      "time": "12-26 11:52",
+      "text": "【应急管理部召开党委会议】12月25日，应急管理部召开党委会议，认真传达学习贯彻习近平总书记重要指示精神，研究部署落实工作。党委书记、部长张成中主持会议并讲话。会议强调，要深入学习贯彻习近平总书记对做好“三农”工作作出的重要指示，按照中央农村工作会议部署，立足应急管理工作职责，助力推进乡村全面振兴…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpum6053922.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "农业种业、粮食安全与一号文件"
+        ],
+        "concepts": [
+          "生物育种",
+          "高标准农田",
+          "农资化肥",
+          "生猪养殖",
+          "中央一号文件"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "隆平高科",
+            "大北农",
+            "牧原股份",
+            "北大荒",
+            "农业ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "农业与农产品常规统计数据发布，结合一号文件时间窗择机观察。",
+        "relatedEventIds": [
+          "2026-12-rural",
+          "2027-02-no1"
+        ]
+      }
+    },
+    {
+      "time": "12-26 11:47",
+      "text": "【“天下银楼”及景区相关资产以2095.21万被拍下】阿里资产官网显示，12月25日，位于湖南郴州市永兴县的地标建筑“天下银楼”及景区相关资产，被竞买人以起拍价2095.21万元拍下，较上次下调约524万元。自年初以来，该资产已流拍两次。永兴银楼年初首拍恰逢白银价格处于历史高位。景区整体起拍价25…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmptw0511647.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "time": "12-26 11:47",
+      "text": "【全国数据工作会议：深化数据领域投资工作】据国家数据局消息，12月25日，2027年全国数据工作会议在北京召开。会议要求，全国数据系统要把思想和行动统一到党中央对形势的科学判断上来，全面贯彻2027年中央经济工作会议的总体要求和政策取向，把握数据事业发展大势，分析面临的挑战和机遇，聚焦重点和关键，…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpue6690008.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -234,56 +416,10 @@
       }
     },
     {
-      "time": "12-26 07:07",
-      "text": "今天《人民日报》头版的主要内容有： 1、中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话 2、推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作） 3、修好“心学”强党性（今日谈） 4、前11月 …",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:58",
-      "text": "中国地震台网自动测定：12月26日06时55分在四川泸州市泸县附近（北纬29.08度，东经105.46度）发生3.6级左右地震，最终结果以正式速报为准。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0583784.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:55",
-      "text": "印尼将引进俄方专家技术支持浮动核电站建设",
-      "link": "https://wallstreetcn.com/livenews/3221113",
-      "ashare": false,
+      "time": "12-26 11:47",
+      "text": "“五万两白银”打造的银楼，2095.21万卖了",
+      "link": "https://wallstreetcn.com/livenews/3221164",
+      "ashare": true,
       "important": false,
       "source": "见闻·全球",
       "feedGroup": "cn",
@@ -291,44 +427,48 @@
         "matched": true,
         "markets": [
           "A股",
-          "美股"
+          "美股",
+          "加密"
         ],
         "themes": [
-          "电力电网、核电与 AI 能源基建"
+          "黄金与贵金属避险周期"
         ],
         "concepts": [
-          "特高压电网",
-          "变压器出海",
-          "核电与SMR",
-          "绿电消纳",
-          "AI数据中心供电"
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
-            "国电南瑞",
-            "思源电气",
-            "中国核电",
-            "电力ETF"
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
           ],
           "usStock": [
-            "CEG",
-            "VST",
-            "GEV"
+            "GLD",
+            "GDX",
+            "SLV"
           ],
-          "crypto": []
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
         },
-        "analysis": "能源电网常规进展，跟踪国网招标额与海外数据中心供电协议。",
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
         "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-02-nvda-q4"
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
         ]
       }
     },
     {
-      "time": "12-26 06:50",
-      "text": "市场消息：伊朗方面声称又有两艘油轮触雷，当日触雷油轮总数达到六艘。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6758471.shtml",
+      "time": "12-26 11:46",
+      "text": "【12月份沪牌拍卖结果公布：平均成交价为93784元】“上海发布”消息，12月沪牌拍卖结果刚刚出炉：个人额度合计拍卖总数5198个，参加拍卖人数17738人，中标率29.3%。最低成交价93700元，平均成交价为93784元，比上个月93779元增加了5元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmptw0510702.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -349,55 +489,9 @@
       }
     },
     {
-      "time": "12-26 06:50",
-      "text": "乌兹别克斯坦总统：将继续致力于同上合组织密切合作",
-      "link": "https://wallstreetcn.com/livenews/3221112",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:48",
-      "text": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
-      "link": "https://wallstreetcn.com/livenews/3221111",
-      "ashare": false,
-      "important": true,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:44",
-      "text": "市场消息：基辅市长表示乌克兰首都响起爆炸声，并呼吁居民前往避难场所。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0576136.shtml",
+      "time": "12-26 11:46",
+      "text": "【刘烈宏：做好2027年数据工作，要更加重视战略引领，在服务经济社会发展大局中找准数据工作定位】据国家数据局消息，12月25日，2027年全国数据工作会议在北京召开。国家发展改革委党组成员、国家数据局局长刘烈宏指出，2026年全国数据系统深入学习贯彻习近平总书记关于数据发展和安全的重要论述，在成立…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpum6048531.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -418,9 +512,32 @@
       }
     },
     {
-      "time": "12-26 06:42",
-      "text": "《金融时报》记者表示，基辅目前正遭到弹道导弹袭击。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6753951.shtml",
+      "time": "12-26 11:44",
+      "text": "【郑栅洁：要聚焦数据要素转化利用，持续抓好高质量数据集建设，加快培育全国一体化数据市场】据国家数据局消息，12月25日，2027年全国数据工作会议在北京召开。国家发展改革委党组书记、主任郑栅洁指出，今年以来，全国数据系统坚决贯彻落实党中央、国务院决策部署，统筹推进数字中国建设，数字经济动能强劲，数…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpue6688045.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:43",
+      "text": "【乌克兰和欧洲多国呼吁延长俄乌停火期限后，普京发声】综合塔斯社等媒体24日报道，俄罗斯总统普京在接受俄记者扎鲁宾采访时称，俄方未收到任何关于延长俄乌新一轮停火期限的提议。据俄媒报道，普京在采访中就包括俄乌冲突在内多个问题作出表态。当被问及乌克兰与欧洲其他一些国家呼吁延长俄乌新一轮停火期限相关问题时…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpue6686324.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -442,7 +559,7 @@
           "避险资产",
           "航运与军工"
         ],
-        "direction": "中性观察",
+        "direction": "利好催化",
         "targets": {
           "aShare": [
             "中芯国际",
@@ -461,7 +578,7 @@
             "BTC"
           ]
         },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
         "relatedEventIds": [
           "2027-01-congress",
           "2026-11-midterms"
@@ -469,9 +586,9 @@
       }
     },
     {
-      "time": "12-26 06:33",
-      "text": "【唐志文公使出席2026年全美中文教师座谈会】12月22日，中国驻美国大使馆举办主题为“中文教育的核心实践与创新发展”的全美中文教师座谈会。唐志文公使出席开幕式并致辞。来自美国12个州和哥伦比亚特区的100多位教师参加。负责教育事务的沈雪松公参做总结发言。唐公使表示，2026年是中美关系历史性、标…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0571146.shtml",
+      "time": "12-26 11:39",
+      "text": "【力诺药包中硼硅玻管窑炉技改项目成功点火】据力诺药包消息，12月26日，力诺药包中硼硅玻管窑炉技改完成并成功点火。作为公司中硼硅玻管生产的重要一环，此次点火标志着项目建设取得重要阶段性进展，也为后续生产调试与稳定运行奠定了基础。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmpue6683453.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -492,77 +609,150 @@
       }
     },
     {
-      "time": "12-26 06:32",
-      "text": "【美国想动欧洲的奶酪？意大利农民协会谴责美国“窃取农产品身份”】美国总统特朗普12月23日签署一项近千页的法案，其中有条款责令美国农业部协助贸易代表通过双边、多边谈判等方式，争取美国相关农产品或食品能在海外使用意大利火腿、法国卡蒙贝尔奶酪和布里奶酪、德国黑森林火腿和十月节啤酒等欧洲知名产品名称。欧…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcea0570472.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "农业种业、粮食安全与一号文件"
-        ],
-        "concepts": [
-          "生物育种",
-          "高标准农田",
-          "农资化肥",
-          "生猪养殖",
-          "中央一号文件"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "隆平高科",
-            "大北农",
-            "牧原股份",
-            "北大荒",
-            "农业ETF"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "农业与农产品常规统计数据发布，结合一号文件时间窗择机观察。",
-        "relatedEventIds": [
-          "2026-12-rural",
-          "2027-02-no1"
-        ]
-      }
-    },
-    {
-      "time": "12-26 06:29",
-      "text": "狂欢节前夕，巴西猴痘威胁暴露疫苗缺口",
-      "link": "https://wallstreetcn.com/livenews/3221108",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:27",
-      "text": "AI眼镜年底密集上新，海外客人扎堆深圳门店体验",
-      "link": "https://wallstreetcn.com/livenews/3221107",
+      "time": "12-26 11:38",
+      "text": "香港受强烈冬季季候风影响，预计周日跌破9度",
+      "link": "https://wallstreetcn.com/livenews/3221163",
       "ashare": true,
       "important": false,
       "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:35",
+      "text": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "link": "https://wallstreetcn.com/livenews/3221162",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:23",
+      "text": "中国工商银行与中国农业发展银行全面加强战略协作",
+      "link": "https://wallstreetcn.com/livenews/3221160",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:20",
+      "text": "阿里B2B将进一步打通1688和阿里国际站",
+      "link": "https://wallstreetcn.com/livenews/3221159",
+      "ashare": true,
+      "important": true,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:09",
+      "text": "30摄氏度 以色列特拉维夫冬季高温刷新百年纪录",
+      "link": "https://wallstreetcn.com/livenews/3221158",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:07",
+      "text": "普京说确保经济稳定是俄政府今年最主要成绩",
+      "link": "https://wallstreetcn.com/livenews/3221157",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-26 11:04",
+      "text": "工信部：综合整治无序非理性竞争，做好光伏、锂电池等的产能调控",
+      "link": "https://wallstreetcn.com/livenews/3221156",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -571,251 +761,35 @@
           "美股"
         ],
         "themes": [
-          "AI 端侧硬件、消费电子与智能家居"
+          "新能源车、智能驾驶与固态电池/储能"
         ],
         "concepts": [
-          "AI眼镜",
-          "AI手机",
-          "AIPC",
-          "端侧SoC",
-          "AI智能家居",
-          "声学光学"
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
-            "立讯精密",
-            "歌尔股份",
-            "恒玄科技",
-            "瑞芯微",
-            "九阳股份",
-            "消费电子ETF"
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
           ],
           "usStock": [
-            "AAPL",
-            "META",
-            "QCOM"
+            "TSLA",
+            "RIVN",
+            "FSLR"
           ],
           "crypto": []
         },
-        "analysis": "消费电子供应链常规动态，持续关注 AI 眼镜与端侧大模型出货数据。",
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
         "relatedEventIds": [
           "2026-12-ambush-window",
           "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-26 06:25",
-      "text": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
-      "link": "https://wallstreetcn.com/livenews/3221106",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:22",
-      "text": "【12月26日隔夜要闻一览】 1、马斯克表示SpaceX现在仅需约20天，就能在22万块GB300上训练一个3.6万亿参数、循环层数k=2、训练数据量约130万亿token的模型。 2、Meta新闻授权合同曝光，仅一家媒体的年费就超1亿元。 3、伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火。 4、以…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcek6744840.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "商业航天、卫星互联网与低空经济"
-        ],
-        "concepts": [
-          "低轨星座",
-          "可回收火箭",
-          "卫星通信",
-          "eVTOL飞行汽车",
-          "低空空管"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国卫星",
-            "中科星图",
-            "万丰奥威",
-            "宗申动力",
-            "航天电子",
-            "军工ETF"
-          ],
-          "usStock": [
-            "META",
-            "RKLB",
-            "ASTS",
-            "JOBY"
-          ],
-          "crypto": []
-        },
-        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-03-lianghui"
-        ]
-      }
-    },
-    {
-      "time": "12-26 06:16",
-      "text": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
-      "link": "https://wallstreetcn.com/livenews/3221105",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:15",
-      "text": "【四季度已有9只消费主题基金净值涨幅超过10%，消费主题基金也在加快成立】根据Choice资讯，四季度至12月24日，有9只消费主题基金净值涨幅超过10%，其中，汇丰晋信消费红利股票基金净值涨幅接近15%。根据基金定期报告，截至三季度末，前十大重仓股主要是白酒、家电、乳业、服装等行业龙头公司股票。…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-26/doc-inkfmcet6702301.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "大消费、家电补贴与春节旺季"
-        ],
-        "concepts": [
-          "家电以旧换新",
-          "春节消费",
-          "文旅出行",
-          "生育养老",
-          "生肖跨年题材"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "美的集团",
-            "贵州茅台",
-            "中国中免",
-            "九阳股份",
-            "消费ETF"
-          ],
-          "usStock": [
-            "BABA",
-            "PDD",
-            "JD"
-          ],
-          "crypto": []
-        },
-        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2026-12-ambush-window"
-        ]
-      }
-    },
-    {
-      "time": "12-26 06:12",
-      "text": "乌克兰基辅响起爆炸声",
-      "link": "https://wallstreetcn.com/livenews/3221103",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 06:10",
-      "text": "周五（12月25日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6849元，较周四纽约尾盘跌39点，日内整体交投于6.6809-6.6887元区间。",
-      "link": "https://wallstreetcn.com/livenews/3221102",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "加密"
-        ],
-        "themes": [
-          "中国央行货币政策与流动性"
-        ],
-        "concepts": [
-          "降准降息",
-          "LPR报价",
-          "社融信贷",
-          "逆回购与MLF",
-          "人民币汇率"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "证券ETF",
-            "东方财富",
-            "科创50ETF",
-            "招商银行",
-            "恒生科技ETF"
-          ],
-          "usStock": [
-            "KWEB",
-            "FXI",
-            "BABA"
-          ],
-          "crypto": [
-            "BTC",
-            "ETH"
-          ]
-        },
-        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-03-lianghui"
         ]
       }
     },
@@ -1010,77 +984,6 @@
           "2027-01-congress",
           "2026-11-midterms"
         ]
-      }
-    },
-    {
-      "time": "12-26 03:11",
-      "text": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
-      "link": "https://wallstreetcn.com/livenews/3221090",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "12-26 03:11",
-      "text": "Ilya旗下SSI被曝在欧盟申请三个商标",
-      "link": "https://wallstreetcn.com/livenews/3221089",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
       }
     },
     {
