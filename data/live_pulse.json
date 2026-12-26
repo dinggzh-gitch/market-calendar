@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T02:37:41+08:00",
+  "updatedAt": "2026-12-27T04:05:49+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49594,
-      "changePct": 0.28,
+      "price": 49425,
+      "changePct": -0.05,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1581.99,
-      "changePct": 0.41,
+      "price": 1579.33,
+      "changePct": 0.17,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.26,
-      "changePct": -1.38,
+      "price": 60.25,
+      "changePct": -1.21,
       "source": "CoinGecko"
     }
   },
@@ -90,9 +90,124 @@
   },
   "cnFlash": [
     {
-      "time": "12-27 02:32",
-      "text": "海湾合作委员会秘书长：呼吁国际社会采取紧急行动，制止胡塞武装的袭击。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvt5589748.shtml",
+      "time": "12-27 03:58",
+      "text": "一名以色列国防官员表示，以色列国防军周六在一次空袭中试图刺杀真主党最高军事指挥官比拉勒·阿布·伊萨，空袭结果仍不清楚。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0105600.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:53",
+      "text": "市场资讯：以色列国防军此次在黎巴嫩发动打击的目标是真主党参谋长。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0103700.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:51",
+      "text": "【以军称打击黎真主党一名高级指挥官】当地时间12月26日晚，以色列国防军表示，稍早前对黎巴嫩山地区的一名真主党高级指挥官实施了打击。以军称，此次打击旨在“消除迫在眉睫的威胁”，更多细节将随后公布。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0103197.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:33",
+      "text": "芬兰总统斯图布：俄罗斯曾想让乌克兰变成俄罗斯的，如今乌克兰已融入欧洲。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6276664.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:33",
+      "text": "芬兰总统斯图布：事实是俄罗斯处境不佳。我认为在进攻方面，乌克兰表现更好。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvv6191386.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:29",
+      "text": "【哈马斯证实一名领导层成员在以军袭击中死亡】巴勒斯坦伊斯兰抵抗运动（哈马斯）当地时间12月26日晚发表声明，证实该组织在约旦河西岸的领导层成员沙基卜·巴希尔·阿维维在以军对加沙城里马勒社区的空袭中死亡。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvt5610010.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -141,10 +256,258 @@
       }
     },
     {
-      "time": "12-27 02:18",
-      "text": "【以色列总理否认计划从叙利亚缓冲区撤军】以色列总理埃森科特26日在社交媒体发文，否认以方计划从叙利亚境内缓冲区撤军，并指责有人散布虚假消息，动员以色列德鲁兹群体参加当晚的反政府抗议。埃森科特称，过去几天，有人以防止叙利亚及苏韦达地区德鲁兹人遭“抛弃”为由，呼吁以色列德鲁兹人参加抗议。他呼吁该群体不…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0069171.shtml",
+      "time": "12-27 03:27",
+      "text": "以色列军方：在黎巴嫩山区袭击了真主党军事部门的一名高级成员。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvt5609677.shtml",
       "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-27 03:22",
+      "text": "【汤加首相：期待两国在多领域取得务实成果】受厄尔尼诺现象影响，南太平洋岛国汤加目前正经历严重旱情。汤加首相法卡法努阿日前在接受专访时赞赏中方支持汤加应对气候变化，期待中方继续予以支持，同时期待两国在经贸往来、多边合作等领域取得更多务实成果。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6274315.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:19",
+      "text": "波兰陆军：初步调查结果显示，该无人机进入波兰领空很可能是受乌克兰电子战措施影响所致。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvv6188712.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:19",
+      "text": "波兰陆军：今日19时24分，一架俄罗斯无人飞行器（UAV）侵入波兰共和国领空。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6273301.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 03:03",
+      "text": "市场资讯：Anthropic、OpenAI及其他领先的人工智能开发商正与美国总统特朗普政府合作制定危险事件报告框架，例如OpenAI失去对其技术的控制并入侵Hugging Face的事件。这项工作预计明年年初启动，正将一个曾经边缘化的行业组织转变为准安全监管机构。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6266702.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "AI 监管趋严、版权纠纷或商业变现不及预期会压制应用端估值，A 股纯题材软件股回撤往往较快。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2026-12-ambush-window"
+        ]
+      }
+    },
+    {
+      "time": "12-27 03:02",
+      "text": "【以军称在加沙地带打击一名哈马斯高级指挥官】据巴勒斯坦方面消息，以军于26日晚对加沙城里马勒社区发动袭击，造成巴勒斯坦伊斯兰抵抗运动（哈马斯）高级指挥官沙基卜·阿维维死亡。消息称，阿维维原籍约旦河西岸希伯伦，曾被以色列监禁，后被以方驱逐至加沙。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0087399.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-27 02:54",
+      "text": "伊拉克代表团与伊朗最高国家安全委员会秘书雷扎伊举行了深入会谈。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0084059.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 02:47",
+      "text": "【中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及官方安全公告】12月26日，伊拉克内政部等部门宣布在巴格达等地加强安全防范措施。中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及官方安全公告，增强风险防范意识，减少不必要外出，远离军事基地及其他敏感设施，确保人身和财产安全。严格遵守…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0081358.shtml",
+      "ashare": true,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
@@ -210,335 +573,6 @@
       }
     },
     {
-      "time": "12-27 01:44",
-      "text": "美国财长贝森特：2018年，总统特朗普曾多次警告欧洲领导人不要依赖俄罗斯能源。到2027年1月1日，欧盟将最终全面禁止进口俄罗斯液化天然气，并以美国供应替代。2027年欧盟与俄罗斯的年度贸易额仍将约为400亿美元，几乎是美国与俄罗斯贸易额的10倍。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6360164.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "12-27 01:31",
-      "text": "也门武装部队发言人：沙特部队在过去24小时内实施了197次空袭和导弹袭击，造成数十人伤亡，其中包括妇女和儿童。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvph0175590.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-27 01:28",
-      "text": "乌克兰：俄罗斯夜间向乌克兰发射弹道导弹和数十架无人机，造成至少5人死亡、20多人受伤。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6353305.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:27",
-      "text": "以色列军方表示，已在加沙地带打击一名哈马斯高级官员。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpx6271623.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:24",
-      "text": "罗杰斯通信：我们立即锁定了平台，并开始对第三方未经授权访问一事展开调查。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvph0173011.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:23",
-      "text": "罗杰斯通信：此次事件不涉及任何财务信息，如信用卡号、出生日期或密码。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvph0172453.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:22",
-      "text": "罗杰斯通信公司：第三方访问了内部系统，可能获取了姓名、地址、电子邮件、电话和账户号码。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6350875.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:21",
-      "text": "罗杰斯通信公司：发现了一起近期的网络安全事件，该事件影响了部分互联网和电视客户。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpv5688470.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "量子科技、密码迁移与网络安全"
-        ],
-        "concepts": [
-          "量子计算",
-          "抗量子密码PQC",
-          "量子通信",
-          "网络安全",
-          "信创国产化"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "国盾量子",
-            "启明星辰",
-            "奇安信",
-            "信创ETF"
-          ],
-          "usStock": [
-            "IONQ",
-            "PANW",
-            "CRWD"
-          ],
-          "crypto": []
-        },
-        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
-        "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-27 01:20",
-      "text": "伊朗总统佩：不能让外国干涉和敌对言论损害伊朗与阿塞拜疆共和国的友好关系，加强与邻国和友好国家的关系是伊朗的基本战略。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvph0171369.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:12",
-      "text": "【美军大批空中加油机调往佛罗里达】自昨晚以来，已有超过二十多架飞机飞往佛罗里达州，其中许多可在航班追踪网站上看到，主要集中在四类调动中。至少8架美国空军KC-135“同温层加油机”从华盛顿州斯波坎附近的费尔柴尔德空军基地部署至佛罗里达州麦克迪尔空军基地。至少8架美国空军KC-46A“飞马”加油机从…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6346346.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:08",
-      "text": "伊朗外长阿拉格齐：伊朗的核政策没有改变。伊朗仍致力于履行《不扩散核武器条约》，但有两个因素引发了国内讨论。尽管如此，伊朗的政策仍聚焦于和平利用核能。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpx6262237.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
       "time": "12-27 01:01",
       "text": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
@@ -546,29 +580,6 @@
       "important": true,
       "source": "Decrypt",
       "feedGroup": "crypto",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 01:00",
-      "text": "伊朗陆军司令：武装部队坚定捍卫国家领土完整、独立和国家主权。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvph0161238.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
       "impact": {
         "matched": false,
         "markets": [],
