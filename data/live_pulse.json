@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T04:05:49+08:00",
+  "updatedAt": "2026-12-27T07:23:12+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -52,8 +52,8 @@
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.06,
-      "changePct": 0,
+      "price": 106.12,
+      "changePct": 0.06,
       "source": "Yahoo"
     },
     "us10y": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49425,
-      "changePct": -0.05,
+      "price": 49257,
+      "changePct": -1.21,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1579.33,
-      "changePct": 0.17,
+      "price": 1574.8,
+      "changePct": -0.9,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.25,
-      "changePct": -1.21,
+      "price": 59.93,
+      "changePct": -2.39,
       "source": "CoinGecko"
     }
   },
@@ -90,9 +90,9 @@
   },
   "cnFlash": [
     {
-      "time": "12-27 03:58",
-      "text": "一名以色列国防官员表示，以色列国防军周六在一次空袭中试图刺杀真主党最高军事指挥官比拉勒·阿布·伊萨，空袭结果仍不清楚。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0105600.shtml",
+      "time": "12-27 07:22",
+      "text": "【黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班】黎巴嫩民航局和贝鲁特机场管理局26日发表联合声明说，受抗议者封锁通往机场道路的影响，贝鲁特拉菲克·哈里里国际机场将于当地时间27日6时至12时暂停所有进出港航班。据黎巴嫩方面消息，黎真主党支持者26日在贝鲁特机场附近道路设置路障，将建筑废料和泥土…",
+      "link": "",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -113,9 +113,9 @@
       }
     },
     {
-      "time": "12-27 03:53",
-      "text": "市场资讯：以色列国防军此次在黎巴嫩发动打击的目标是真主党参谋长。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0103700.shtml",
+      "time": "12-27 07:20",
+      "text": "【《北京高质量发展报告（2026）》蓝皮书发布】日前，第八届首都高质量发展研讨会在北京举办，会上正式发布《北京高质量发展报告（2026）》蓝皮书。蓝皮书显示，2017年至2024年，北京高质量发展指数由0.513提升至0.891，年均增速达8.21%，始终保持领先地位，呈现经济和创新“双轮驱动”态…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6113541.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -136,9 +136,102 @@
       }
     },
     {
-      "time": "12-27 03:51",
-      "text": "【以军称打击黎真主党一名高级指挥官】当地时间12月26日晚，以色列国防军表示，稍早前对黎巴嫩山地区的一名真主党高级指挥官实施了打击。以军称，此次打击旨在“消除迫在眉睫的威胁”，更多细节将随后公布。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0103197.shtml",
+      "time": "12-27 07:20",
+      "text": "【殷勇在通州区督导推进高标准农田建设突出问题和农村集体“三资”专项整治问题整改工作时强调切实把整改实效体现到集体经济发展和农民持续增收上】日前，市委副书记、市长殷勇在通州区督导推进高标准农田建设突出问题和农村集体“三资”专项整治问题整改工作。他强调，要深入贯彻党的二十届五中全会精神，认真落实中央农…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmp5434481.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "农业种业、粮食安全与一号文件"
+        ],
+        "concepts": [
+          "生物育种",
+          "高标准农田",
+          "农资化肥",
+          "生猪养殖",
+          "中央一号文件"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "隆平高科",
+            "大北农",
+            "牧原股份",
+            "北大荒",
+            "农业ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "农村工作会议与中央一号文件窗口期自带季节性催化，农业种业、农机与农资方向易有波段资金埋伏，适合事件前低吸、文件落地前后兑现。",
+        "relatedEventIds": [
+          "2026-12-rural",
+          "2027-02-no1"
+        ]
+      }
+    },
+    {
+      "time": "12-27 07:18",
+      "text": "【俄称打击乌多地设施 乌称发生74次战斗】俄罗斯国防部26日通报说，首轮持续48小时的节日停火结束后，俄军继续使用陆基高精度武器和无人机对乌克兰实施打击，目标包括热电厂、变电站、军工企业，以及一艘正在海上航行、向敖德萨港运送军用物资的干货船。俄军还拦截了172架乌克兰固定翼无人机。同一天，乌克兰武…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6111572.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-27 07:18",
+      "text": "【从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化】记者从中国钢铁工业协会了解到，今年以来，我国钢铁行业持续调整生产结构，加快向高端化、智能化、绿色化转型，制造业用钢需求占比进一步提升。数据显示，11月份，全国粗钢产量6788万吨，同比下降2.9%。今年前11个月，全国累计生产粗钢8.64亿吨…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6110906.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -159,55 +252,9 @@
       }
     },
     {
-      "time": "12-27 03:33",
-      "text": "芬兰总统斯图布：俄罗斯曾想让乌克兰变成俄罗斯的，如今乌克兰已融入欧洲。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6276664.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 03:33",
-      "text": "芬兰总统斯图布：事实是俄罗斯处境不佳。我认为在进攻方面，乌克兰表现更好。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvv6191386.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 03:29",
-      "text": "【哈马斯证实一名领导层成员在以军袭击中死亡】巴勒斯坦伊斯兰抵抗运动（哈马斯）当地时间12月26日晚发表声明，证实该组织在约旦河西岸的领导层成员沙基卜·巴希尔·阿维维在以军对加沙城里马勒社区的空袭中死亡。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvt5610010.shtml",
+      "time": "12-27 07:17",
+      "text": "叙利亚外交部谴责也门胡塞武装对沙特阿拉伯的袭击。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6110301.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -256,9 +303,55 @@
       }
     },
     {
-      "time": "12-27 03:27",
-      "text": "以色列军方：在黎巴嫩山区袭击了真主党军事部门的一名高级成员。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvt5609677.shtml",
+      "time": "12-27 07:16",
+      "text": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、一条地铁连京冀，通勤线也是发展线； 2、“揭榜挂帅”，江苏一企业与科研机构联合攻关 应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长）； 3、中国企业正在更广泛参与全球发展（民营企业“走出去”）； 4、为健康中国建…",
+      "link": "",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 07:16",
+      "text": "今天《人民日报》头版的主要内容有： 1、四川加力夯实农业农村现代化基础； 2、甘肃筑牢国家西部生态安全屏障； 3、破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）； 4、为健康中国建设贡献中医力量； 5、山西浑源县累计解决1.6万余宗历史遗留不动产登记问题 化解“登记难” 安居又安心…",
+      "link": "",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 07:15",
+      "text": "【以军袭击加沙多地 造成10人死亡】据巴勒斯坦方面26日消息，以军当天袭击了加沙北部萨夫塔维地区和加沙城西部的沙提难民营、加沙地带中部的努赛赖特难民营以及加沙北部的拜特拉希亚难民营和杰巴利耶难民营，造成多人死伤。当晚，以军无人机袭击加沙城市中心附近一个路口，又造成1人死亡。消息称，当天凌晨以来，以…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmr6011507.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -307,9 +400,9 @@
       }
     },
     {
-      "time": "12-27 03:22",
-      "text": "【汤加首相：期待两国在多领域取得务实成果】受厄尔尼诺现象影响，南太平洋岛国汤加目前正经历严重旱情。汤加首相法卡法努阿日前在接受专访时赞赏中方支持汤加应对气候变化，期待中方继续予以支持，同时期待两国在经贸往来、多边合作等领域取得更多务实成果。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6274315.shtml",
+      "time": "12-27 07:05",
+      "text": "多米尼加共和国称，周六扣押了一批运往古巴的柴油。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmr6003935.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -330,9 +423,9 @@
       }
     },
     {
-      "time": "12-27 03:19",
-      "text": "波兰陆军：初步调查结果显示，该无人机进入波兰领空很可能是受乌克兰电子战措施影响所致。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvv6188712.shtml",
+      "time": "12-27 06:57",
+      "text": "以色列军方处于戒备状态，正密切关注黎巴嫩、伊朗和也门的局势发展。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6089545.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -353,9 +446,9 @@
       }
     },
     {
-      "time": "12-27 03:19",
-      "text": "波兰陆军：今日19时24分，一架俄罗斯无人飞行器（UAV）侵入波兰共和国领空。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6273301.shtml",
+      "time": "12-27 06:57",
+      "text": "以色列军方：在真主党参谋长遭暗杀后，已做好应对任何情况的准备。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnkx9910666.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -376,114 +469,9 @@
       }
     },
     {
-      "time": "12-27 03:03",
-      "text": "市场资讯：Anthropic、OpenAI及其他领先的人工智能开发商正与美国总统特朗普政府合作制定危险事件报告框架，例如OpenAI失去对其技术的控制并入侵Hugging Face的事件。这项工作预计明年年初启动，正将一个曾经边缘化的行业组织转变为准安全监管机构。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzvn6266702.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "AI 大模型、Agent 与软件商业化"
-        ],
-        "concepts": [
-          "AI Agent",
-          "多模态大模型",
-          "AI SaaS",
-          "AI编程",
-          "AI营销与办公"
-        ],
-        "direction": "利空承压",
-        "targets": {
-          "aShare": [
-            "金山办公",
-            "科大讯飞",
-            "昆仑万维",
-            "软件ETF",
-            "传媒ETF"
-          ],
-          "usStock": [
-            "MSFT",
-            "GOOG",
-            "META",
-            "PLTR",
-            "APP"
-          ],
-          "crypto": [
-            "FET",
-            "TAO",
-            "VIRTUAL"
-          ]
-        },
-        "analysis": "AI 监管趋严、版权纠纷或商业变现不及预期会压制应用端估值，A 股纯题材软件股回撤往往较快。",
-        "relatedEventIds": [
-          "2027-12-cewc-monkey",
-          "2026-12-ambush-window"
-        ]
-      }
-    },
-    {
-      "time": "12-27 03:02",
-      "text": "【以军称在加沙地带打击一名哈马斯高级指挥官】据巴勒斯坦方面消息，以军于26日晚对加沙城里马勒社区发动袭击，造成巴勒斯坦伊斯兰抵抗运动（哈马斯）高级指挥官沙基卜·阿维维死亡。消息称，阿维维原籍约旦河西岸希伯伦，曾被以色列监禁，后被以方驱逐至加沙。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0087399.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-27 02:54",
-      "text": "伊拉克代表团与伊朗最高国家安全委员会秘书雷扎伊举行了深入会谈。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0084059.shtml",
+      "time": "12-27 06:54",
+      "text": "乌克兰总统泽连斯基：向乌克兰供应“爱国者”拦截导弹是首要任务。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmr5995847.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -504,10 +492,10 @@
       }
     },
     {
-      "time": "12-27 02:47",
-      "text": "【中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及官方安全公告】12月26日，伊拉克内政部等部门宣布在巴格达等地加强安全防范措施。中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及官方安全公告，增强风险防范意识，减少不必要外出，远离军事基地及其他敏感设施，确保人身和财产安全。严格遵守…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnzve0081358.shtml",
-      "ashare": true,
+      "time": "12-27 06:54",
+      "text": "以色列空袭贝鲁特以南的达希耶胡斯地区。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6088444.shtml",
+      "ashare": false,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
