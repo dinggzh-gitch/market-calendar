@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T07:23:12+08:00",
+  "updatedAt": "2026-12-27T12:12:46+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -66,33 +66,80 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49257,
-      "changePct": -1.21,
+      "price": 49353,
+      "changePct": 0.97,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1574.8,
-      "changePct": -0.9,
+      "price": 1580.6,
+      "changePct": 1.42,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.93,
-      "changePct": -2.39,
+      "price": 59.96,
+      "changePct": 0.4,
       "source": "CoinGecko"
     }
   },
   "sentiment": {
-    "value": 15,
+    "value": 16,
     "label": "极度恐慌",
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
     {
-      "time": "12-27 07:22",
-      "text": "【黎巴嫩贝鲁特机场因抗议活动暂停27日部分时段航班】黎巴嫩民航局和贝鲁特机场管理局26日发表联合声明说，受抗议者封锁通往机场道路的影响，贝鲁特拉菲克·哈里里国际机场将于当地时间27日6时至12时暂停所有进出港航班。据黎巴嫩方面消息，黎真主党支持者26日在贝鲁特机场附近道路设置路障，将建筑废料和泥土…",
-      "link": "",
+      "time": "12-27 12:09",
+      "text": "比亚迪官方今日发文称，比亚迪智能化发布会将于12月27日19:00正式开始，一同见证比亚迪智能化技术的再进化。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzi5320185.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "比亚迪",
+            "宁德时代",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "time": "12-27 12:07",
+      "text": "白宫表示，特朗普的移民议程正在降低辛勤工作的美国人的生活成本。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwza6019275.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -113,9 +160,60 @@
       }
     },
     {
-      "time": "12-27 07:20",
-      "text": "【《北京高质量发展报告（2026）》蓝皮书发布】日前，第八届首都高质量发展研讨会在北京举办，会上正式发布《北京高质量发展报告（2026）》蓝皮书。蓝皮书显示，2017年至2024年，北京高质量发展指数由0.513提升至0.891，年均增速达8.21%，始终保持领先地位，呈现经济和创新“双轮驱动”态…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6113541.shtml",
+      "time": "12-27 12:07",
+      "text": "黎巴嫩真主党：参谋长阿布·伊萨在以色列针对黎巴嫩山的袭击中丧生。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0835047.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-27 12:07",
+      "text": "【银川至巴彦浩特铁路明日建成通车】记者从国铁兰州局获悉，银川至巴彦浩特铁路（以下简称“银巴铁路”）将于12月28日建成通车，阿拉善盟盟府巴彦浩特接入全国快速铁路网，为边疆地区高质量发展注入新动能。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0834999.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -136,12 +234,422 @@
       }
     },
     {
-      "time": "12-27 07:20",
-      "text": "【殷勇在通州区督导推进高标准农田建设突出问题和农村集体“三资”专项整治问题整改工作时强调切实把整改实效体现到集体经济发展和农民持续增收上】日前，市委副书记、市长殷勇在通州区督导推进高标准农田建设突出问题和农村集体“三资”专项整治问题整改工作。他强调，要深入贯彻党的二十届五中全会精神，认真落实中央农…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmp5434481.shtml",
+      "time": "12-27 12:04",
+      "text": "【协鑫集成分别与新芜开发区和德衡数据签署项目投资协议及合资协议】据协鑫集团消息，12月25日，协鑫集成科技股份有限公司分别与安徽新芜经济开发区管委会、上海德衡数据科技有限公司签署项目投资协议及合资协议。根据协议，协鑫集成与德衡数据旗下上海蓝色帛缔智能工程有限公司将共同出资设立合资公司，聚焦预制模块…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0833322.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 12:01",
+      "text": "【俄高级外交官：国际原子能机构专家驻守扎波罗热核电站，对乌军袭击该电站形成牵制】俄罗斯常驻维也纳联合国和其他国际组织代表乌里扬诺夫在接受采访时表示，国际原子能机构专家驻留在扎波罗热核电站使乌军保持一定克制，避免对核电站区域内发动袭击，但他们仍在持续向核电站周边地区及民用基础设施开火。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0831693.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-27 12:00",
+      "text": "乌克兰前总检察长卢岑科表示，乌克兰的人口已减少至2100万。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0831168.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 11:57",
+      "text": "【知情人士：美军征兵人数回升 国防部财务压力激增】知情现任及前任官员透露，五角大楼难以控制征兵规模上升带来的人力成本激增问题；叠加伊朗战事持续，国防部正承受巨大财务压力。这一局面也让国会加强了对相关事项的审查。国防部长皮特·赫格塞思此前一直将征兵成果列为自己的标志性政绩之一：在多年难以完成人力招募…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzm5893985.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 11:49",
+      "text": "【上海今晨气温创今年新低】今天（2026年12月27日），上海气象部门介绍，受辐射降温和冷空气双重影响，上海今晨气温创2026年新低，市区徐家汇站-1.7℃，郊区在-7℃~-1℃之间，最低的是崇明-6.9℃，金山-6.8℃次之。（澎湃）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzm5889821.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 11:48",
+      "text": "【深圳市发布森林火险黄色预警信号】深圳市森林防灭火指挥部和深圳市气象台2026年12月27日11时10分联合发布全市陆地森林火险黄色预警信号，预计我市天气将持续干燥，森林火险气象等级较高，林内可燃物较易燃烧，森林火灾较易发生。有关主管部门加大巡山护林力度，严格管制野外火源。（深圳天气）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0824280.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 11:46",
+      "text": "【机构：HBM需求不再高度依赖英伟达 明年占比将降至43%】市场调研机构Omdia在近期报告中预测：英伟达在全部HBM需求中的占比将从去年的71%降至今年的57%，明年进一步下滑至43%，两年累计下降28个百分点。 Omdia称，近期英伟达管理层相关风波，加剧了市场对AI行业增长节奏的不确定性。 …",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzm5888620.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "算力链内部出现「海外链 vs 国产链」及「硬件 vs 应用」跷跷板效应，优选有订单验证与低位补涨分支。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2026-12-ambush-window"
+        ]
+      }
+    },
+    {
+      "time": "12-27 11:43",
+      "text": "【法国雷诺因起火风险要求逾千辆电动汽车停驶】据法国商业调频电视台26日报道，法国汽车制造商雷诺集团因车辆零部件存在缺陷、可能引发电机起火，已要求1152辆阿尔派A390电动汽车停止行驶。据介绍，该车型后部驱动电机逆变器存在缺陷，可能导致电机过热。由于无法排除起火风险，雷诺集团要求相关车主停止使用车…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzm5887240.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 11:40",
+      "text": "也门军方发言人：也门军队袭击了胡塞武装的油罐车，正将原本运往塔伊兹市的燃料供应转用于支持其军事行动。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzp0819752.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "12-27 11:39",
+      "text": "【美媒：因PS5游戏机起争执，俄亥俄州一男子遭两名朋友殴打并被枪杀，后者被控谋杀罪】据美国《纽约邮报》等媒体当地时间26日报道，美国俄亥俄州一24岁男子因一台PS5游戏机与朋友发生争执期间，遭两名朋友殴打后被枪杀。两名嫌疑人已被控谋杀罪。（环球网）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpwzm5884981.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 11:15",
+      "text": "吉利星座完成一期组网收官，有能力向全球用户提供通信服务",
+      "link": "https://wallstreetcn.com/livenews/3221294",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 10:15",
+      "text": "中信建投：固态电池政策脉络逐步清晰，预计2027年上半年规模化全固态产线有望启动设备招标",
+      "link": "https://wallstreetcn.com/livenews/3221293",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "time": "12-27 10:13",
+      "text": "我国海洋垃圾污染态势得到有效遏制，重点海湾清洁程度稳中向好",
+      "link": "https://wallstreetcn.com/livenews/3221292",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 10:06",
+      "text": "中证协最新报告建议：完善央行工具配套，支持平准基金稳市能力",
+      "link": "https://wallstreetcn.com/livenews/3221291",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -149,92 +657,41 @@
           "A股"
         ],
         "themes": [
-          "农业种业、粮食安全与一号文件"
+          "券商、互金、并购重组与资本市场改革"
         ],
         "concepts": [
-          "生物育种",
-          "高标准农田",
-          "农资化肥",
-          "生猪养殖",
-          "中央一号文件"
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
         ],
         "direction": "利好催化",
         "targets": {
           "aShare": [
-            "隆平高科",
-            "大北农",
-            "牧原股份",
-            "北大荒",
-            "农业ETF"
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
           ],
           "usStock": [],
           "crypto": []
         },
-        "analysis": "农村工作会议与中央一号文件窗口期自带季节性催化，农业种业、农机与农资方向易有波段资金埋伏，适合事件前低吸、文件落地前后兑现。",
+        "analysis": "资本市场稳市机制、中长期资金入市或并购重组政策落地，直接提振大盘情绪风向标，券商与互金软件往往充当突破冲关旗手。",
         "relatedEventIds": [
-          "2026-12-rural",
-          "2027-02-no1"
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
         ]
       }
     },
     {
-      "time": "12-27 07:18",
-      "text": "【俄称打击乌多地设施 乌称发生74次战斗】俄罗斯国防部26日通报说，首轮持续48小时的节日停火结束后，俄军继续使用陆基高精度武器和无人机对乌克兰实施打击，目标包括热电厂、变电站、军工企业，以及一艘正在海上航行、向敖德萨港运送军用物资的干货船。俄军还拦截了172架乌克兰固定翼无人机。同一天，乌克兰武…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6111572.shtml",
-      "ashare": false,
+      "time": "12-27 10:02",
+      "text": "中央广播电视总台将集中发布一批“人工智能+传媒”技术创新成果",
+      "link": "https://wallstreetcn.com/livenews/3221290",
+      "ashare": true,
       "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "利好催化",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-27 07:18",
-      "text": "【从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化】记者从中国钢铁工业协会了解到，今年以来，我国钢铁行业持续调整生产结构，加快向高端化、智能化、绿色化转型，制造业用钢需求占比进一步提升。数据显示，11月份，全国粗钢产量6788万吨，同比下降2.9%。今年前11个月，全国累计生产粗钢8.64亿吨…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6110906.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
+      "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -252,63 +709,12 @@
       }
     },
     {
-      "time": "12-27 07:17",
-      "text": "叙利亚外交部谴责也门胡塞武装对沙特阿拉伯的袭击。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6110301.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-27 07:16",
-      "text": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、一条地铁连京冀，通勤线也是发展线； 2、“揭榜挂帅”，江苏一企业与科研机构联合攻关 应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长）； 3、中国企业正在更广泛参与全球发展（民营企业“走出去”）； 4、为健康中国建…",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
+      "time": "12-27 09:36",
+      "text": "国家统计局：1—11月份规模以上工业企业利润继续较快增长，电子行业对利润增长带动作用明显",
+      "link": "https://wallstreetcn.com/livenews/3221289",
+      "ashare": true,
+      "important": true,
+      "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -326,12 +732,12 @@
       }
     },
     {
-      "time": "12-27 07:16",
-      "text": "今天《人民日报》头版的主要内容有： 1、四川加力夯实农业农村现代化基础； 2、甘肃筑牢国家西部生态安全屏障； 3、破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）； 4、为健康中国建设贡献中医力量； 5、山西浑源县累计解决1.6万余宗历史遗留不动产登记问题 化解“登记难” 安居又安心…",
-      "link": "",
+      "time": "12-27 09:31",
+      "text": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+      "link": "https://wallstreetcn.com/livenews/3221288",
       "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
+      "important": true,
+      "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -349,155 +755,86 @@
       }
     },
     {
-      "time": "12-27 07:15",
-      "text": "【以军袭击加沙多地 造成10人死亡】据巴勒斯坦方面26日消息，以军当天袭击了加沙北部萨夫塔维地区和加沙城西部的沙提难民营、加沙地带中部的努赛赖特难民营以及加沙北部的拜特拉希亚难民营和杰巴利耶难民营，造成多人死伤。当晚，以军无人机袭击加沙城市中心附近一个路口，又造成1人死亡。消息称，当天凌晨以来，以…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmr6011507.shtml",
-      "ashare": false,
+      "time": "12-27 09:30",
+      "text": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。",
+      "link": "https://wallstreetcn.com/livenews/3221287",
+      "ashare": true,
+      "important": true,
+      "source": "见闻·A股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-27 08:44",
+      "text": "高盛：今年存储芯片价格暴涨300%，明年电脑价格再涨10%",
+      "link": "https://wallstreetcn.com/livenews/3221278",
+      "ashare": true,
       "important": false,
-      "source": "新浪7×24",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
         "markets": [
           "A股",
-          "美股",
-          "加密"
+          "美股"
         ],
         "themes": [
-          "关税摩擦、出口管制与地缘冲突"
+          "国产芯片、半导体设备与自主可控"
         ],
         "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
             "中芯国际",
             "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
+            "海光信息",
+            "寒武纪",
+            "兆易创新",
+            "半导体ETF"
           ],
           "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
             "SOXX"
           ],
-          "crypto": [
-            "BTC"
-          ]
+          "crypto": []
         },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "analysis": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。",
         "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
+          "2026-12-ambush-window",
+          "2027-01-ces"
         ]
       }
     },
     {
-      "time": "12-27 07:05",
-      "text": "多米尼加共和国称，周六扣押了一批运往古巴的柴油。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmr6003935.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 06:57",
-      "text": "以色列军方处于戒备状态，正密切关注黎巴嫩、伊朗和也门的局势发展。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6089545.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 06:57",
-      "text": "以色列军方：在真主党参谋长遭暗杀后，已做好应对任何情况的准备。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnkx9910666.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 06:54",
-      "text": "乌克兰总统泽连斯基：向乌克兰供应“爱国者”拦截导弹是首要任务。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmr5995847.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-27 06:54",
-      "text": "以色列空袭贝鲁特以南的达希耶胡斯地区。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfpnmh6088444.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
+      "time": "12-27 08:34",
+      "text": "SK海力士完成“HBM4E”开发并启动量产",
+      "link": "https://wallstreetcn.com/livenews/3221277",
+      "ashare": true,
+      "important": true,
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -612,7 +949,7 @@
       "link": "https://wallstreetcn.com/livenews/3221272",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -630,60 +967,12 @@
       }
     },
     {
-      "time": "12-26 21:50",
-      "text": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
-      "link": "https://wallstreetcn.com/livenews/3221271",
-      "ashare": false,
-      "important": true,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
       "time": "12-26 21:42",
       "text": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
       "link": "https://wallstreetcn.com/livenews/3221270",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -706,7 +995,7 @@
       "link": "https://wallstreetcn.com/livenews/3221269",
       "ashare": false,
       "important": true,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -727,123 +1016,6 @@
       "time": "12-26 21:29",
       "text": "雷诺因发动机起火风险对Alpine车型发布紧急召回。",
       "link": "https://wallstreetcn.com/livenews/3221268",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 21:28",
-      "text": "伊拉克军事车队正从巴格达以北的塔吉营向首都方向移动，将在巴格达多条街道、多个区域以及绿区周边部署。",
-      "link": "https://wallstreetcn.com/livenews/3221267",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 21:28",
-      "text": "福建首座超大容积LNG储罐气压顶升作业完成",
-      "link": "https://wallstreetcn.com/livenews/3221266",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "12-26 21:13",
-      "text": "平陆运河新建江海联运码头开工",
-      "link": "https://wallstreetcn.com/livenews/3221265",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-26 21:11",
-      "text": "美军舰现身古巴近海",
-      "link": "https://wallstreetcn.com/livenews/3221264",
       "ashare": false,
       "important": false,
       "source": "见闻·美股",
