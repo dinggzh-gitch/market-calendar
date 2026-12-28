@@ -12,6 +12,7 @@ const VALID_CATEGORY = new Set(['macro', 'policy', 'tech', 'crypto', 'cycle']);
 const VALID_TIER = new Set(['S', 'A']);
 const VALID_MARKET = new Set(['A股', '美股', '加密']);
 const VALID_DIRECTION = new Set(['利好催化', '利空承压', '分化博弈', '中性观察']);
+const VALID_SCRIPT_HIT = new Set(['超预期走强', '符合预期兑现', '买预期卖事实', '不及预期走弱']);
 const PERIOD_REGEX = /^(20\d{2})-(past|dec|q[1-4])$/;
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -104,6 +105,33 @@ if (!Array.isArray(data?.events) || data.events.length === 0) {
       fail(`${tag}: 缺少 actionPlan 对象`);
     } else {
       for (const k of ['watch', 'ambush', 'entry', 'exit']) checkNonEmptyStr(ev.actionPlan[k], `${tag}.actionPlan.${k}`);
+    }
+
+    const pm = ev.postmortem;
+    if (pm !== undefined) {
+      if (!pm || typeof pm !== 'object' || Array.isArray(pm)) {
+        fail(`${tag}.postmortem 必须是对象`);
+      } else {
+        if (!VALID_SCRIPT_HIT.has(pm.scriptHit)) fail(`${tag}.postmortem.scriptHit 非法`);
+        for (const field of ['outcome', 'marketReaction', 'takeaway']) {
+          checkNonEmptyStr(pm[field], `${tag}.postmortem.${field}`);
+        }
+        if (pm.sources !== undefined && (!Array.isArray(pm.sources) ||
+            pm.sources.some(s => !s || typeof s.title !== 'string' || !s.title.trim() ||
+              typeof s.url !== 'string' || !/^https:\/\/[^\s]+$/.test(s.url)))) {
+          fail(`${tag}.postmortem.sources 资料来源非法`);
+        }
+        if (pm.moves !== undefined && (!Array.isArray(pm.moves) || pm.moves.length !== 3 ||
+            pm.moves.some(m => !m || typeof m.name !== 'string' || !m.name.trim() ||
+              !isValidDateStr(m.date) || !isValidDateStr(m.end) || m.end <= m.date ||
+              !Number.isFinite(m.dayPct) || !Number.isFinite(m.threeDayPct)))) {
+          fail(`${tag}.postmortem.moves 跨市场数据非法`);
+        }
+      }
+    } else if (ev.status === 'done') {
+      // Automatic date rollover can precede the close of the review window.
+      if (process.argv.includes('--require-postmortems')) fail(`${tag}: 缺少事后复盘`);
+      else console.warn(`${tag}: 待补复盘`);
     }
 
     if (!Array.isArray(ev.prompts) || ev.prompts.length === 0 || ev.prompts.some(p => typeof p !== 'string' || !p.trim())) {
@@ -204,4 +232,6 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
+const reviewed = data.events.filter(ev => ev.status === 'done');
+console.log(`事后复盘覆盖 ${reviewed.filter(ev => ev.postmortem).length}/${reviewed.length}`);
 console.log(`✅ 校验通过：${data.events.length} 条深度事件 + 12 个月度规律 + ${taxonomyCount} 条新闻主题图谱 + 实时数据全部合法。`);

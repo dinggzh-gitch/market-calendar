@@ -365,9 +365,7 @@
     }
     .flash-top-link {
       min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      overflow-wrap: anywhere;
       color: var(--ink);
     }
     .flash-filter-row {
@@ -506,6 +504,41 @@
     .chip:hover { border-color: var(--border-strong); color: var(--ink); }
     .chip.active { background: var(--ink); border-color: var(--ink); color: var(--surface); }
 
+    .review-filters, .watch-actions, .review-heading {
+      display: flex; align-items: center; gap: 7px; flex-wrap: wrap;
+    }
+    .review-filters:not([hidden]) { margin: 0 0 12px; }
+    .review-filters[hidden] { display: none; }
+    .review-filters .chip:not(.active)::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--dot, var(--accent));
+    }
+    .badge.review-weak { color: var(--down); background: var(--surface); border-color: var(--down); }
+    .review-card {
+      padding: 14px; border: 1px solid var(--border); border-radius: var(--radius-md);
+      background: var(--surface-subtle); overflow-wrap: anywhere;
+    }
+    .review-heading { justify-content: space-between; margin-bottom: 10px; }
+    .review-heading h3 { margin: 0; display: block; }
+    .review-card p + p { margin-top: 7px; }
+    .review-card p strong { color: var(--ink); margin-right: 7px; }
+    .review-card .lesson, .watch-item .lesson {
+      background: var(--accent-soft); border-radius: var(--radius-sm);
+      color: var(--accent-ink); padding: 9px 11px; margin: 10px 0 0; line-height: 1.65; font-size: 13px;
+    }
+    .lesson strong { display: block; margin-bottom: 2px; }
+    .moves { min-width: 0; width: 100%; margin-top: 8px; font-size: 12px; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    .moves th, .moves td { padding: 4px 0; text-align: right; border-bottom: 1px solid var(--border); }
+    .moves th { color: var(--ink-secondary); font-weight: 500; }
+    .moves tr > :first-child { text-align: left; }
+    .moves-note, .watch-hint { color: var(--ink-muted); font-size: 11.5px; line-height: 1.55; margin-top: 6px; }
+    .review-card details summary { cursor: pointer; font-size: 12px; color: var(--accent-ink); margin-top: 8px; }
+    .review-card details p { padding-top: 5px; }
+    .review-card details a { color: var(--accent-ink); margin-right: 10px; font-size: 12px; }
+    .detail-content, .field, .watch-head > div { min-width: 0; }
+    .field > :is(input, select) { min-width: 0; width: 100%; }
+    #view-calendar :is(.event-summary,.radar-title,.radar-sub), #view-news .news-title-text {
+      display: block; overflow-wrap: anywhere;
+    }
     /* Master-Detail Workspace */
     .workspace {
       display: grid;
@@ -889,6 +922,38 @@
       gap: 8px;
     }
     .watch-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    [hidden] { display: none !important; }
+    .watch-prices { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
+    .watch-item, .lesson, #watchReviewDialog { overflow-wrap: anywhere; }
+    .watch-item .watch-actions { margin-top: auto; padding-top: 5px; }
+    .watch-head h3 { font-size: 15px; margin: 5px 0 0; }
+    .watch-risk { flex-shrink: 0; }
+    .watch-metrics:not(:empty) {
+      background: var(--surface-subtle); padding: 9px 11px; border-radius: var(--radius-sm);
+      display: grid; grid-template-columns: repeat(auto-fit,minmax(105px,1fr)); gap: 8px 12px;
+    }
+    .watch-metrics span { font-size: 11.5px; color: var(--ink-muted); }
+    .watch-metrics b { display: block; margin-top: 2px; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--ink); }
+    .watch-metrics:empty, .watch-risk:empty { display: none; }
+    .watch-summary { font-size: 12px; line-height: 1.6; color: var(--ink-secondary); }
+    .watch-section { margin-top: 22px; }
+    #watchReviewDialog {
+      width: min(430px, 92vw); padding: 20px; margin: auto;
+      background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+      border-radius: var(--radius-md); box-shadow: var(--shadow-md);
+    }
+    #watchReviewDialog::backdrop { background: rgba(15,23,42,.35); }
+    #watchReviewForm { display: grid; gap: 12px; }
+    #watchReviewForm textarea { resize: vertical; min-height: 74px; }
+    #watchReviewForm .watch-actions { justify-content: flex-end; }
+    @media (max-width: 640px) {
+      .watch-prices { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .moves { font-size: 11px; }
+      .review-card { padding: 11px; }
+      #reviewStats { gap: 5px; }
+      #reviewStats .chip { padding-inline: 8px; }
+      .review-heading h3 { font-size: 13px; }
+    }
     .empty-state { padding: 30px 18px; text-align: center; color: var(--ink-muted); font-size: 13px; }
 
     .code-box {
@@ -1091,8 +1156,8 @@
         overflow-x: auto;
         scroll-snap-type: x mandatory;
         gap: 10px;
-        margin: 0 -12px 12px;
-        padding: 0 12px 2px;
+        margin: 0 0 12px;
+        padding: 0 0 2px;
         scrollbar-width: none;
       }
       .radar-strip::-webkit-scrollbar { display: none; }
@@ -1100,6 +1165,9 @@
       .grid-3, .dual-grid, .form-grid { grid-template-columns: 1fr; }
       .event-row { grid-template-columns: 1fr; gap: 6px; padding: 12px; }
       .event-date-col { flex-direction: row; align-items: center; justify-content: space-between; }
+      .flash-top-bar > div { flex-wrap: wrap; }
+      .flash-top-bar .flash-top-link { flex: 1 0 100%; }
+      .flash-top-bar { align-items: flex-start; }
       .filter-toggle-mobile { display: inline-flex; }
       .filter-rows { display: none; }
       .filter-rows.open { display: flex; }
@@ -1250,6 +1318,7 @@
       </div>
     </div>
 
+    <div class="review-filters" id="reviewStats" role="group" aria-label="按复盘结论筛选" hidden></div>
     <div class="workspace">
       <div class="event-list-wrap">
         <div class="list-header">
@@ -1287,6 +1356,7 @@
         </div>
 
         <div class="detail-content" id="detailContent">
+          <section class="detail-block review-card" id="postmortemCard" hidden></section>
           <!-- 1. Objective Description -->
           <div class="detail-block">
             <h3>
@@ -1433,6 +1503,10 @@
                       <option value="观望防守">观望防守</option>
                       <option value="偏空警惕">偏空警惕</option>
                       <option value="事后复盘">事后复盘</option>
+                      <option>复盘：买预期卖事实</option>
+                      <option>复盘：符合预期兑现</option>
+                      <option>复盘：超预期反转</option>
+                      <option>复盘：踩坑教训</option>
                     </select>
                   </div>
                 </div>
@@ -1640,7 +1714,7 @@
   <section id="view-lab" class="view-section">
     <div class="grid-2">
       <div class="panel">
-        <h2 class="section-heading">新建事件潜伏 / 跟踪标的</h2>
+        <h2 class="section-heading" id="watchFormTitle">新建事件潜伏 / 跟踪标的</h2>
         <p class="section-desc">把你看中的事件催化，落到具体标的、双止损和 5 项进场自查清单上（数据保存在本机）。</p>
 
         <form id="watchForm" style="display:flex;flex-direction:column;gap:10px;">
@@ -1655,9 +1729,21 @@
             </div>
           </div>
 
+          <div class="watch-prices">
+            <div class="field"><label for="wfCode">标准代码</label>
+              <input id="wfCode" placeholder="BTC / 600519" maxlength="20" autocapitalize="characters" /></div>
+            <div class="field"><label for="wfEntryPrice">参考入场价</label>
+              <input id="wfEntryPrice" type="number" step="any" min="0" inputmode="decimal" placeholder="100" /></div>
+            <div class="field"><label for="wfStopPrice">空间止损价</label>
+              <input id="wfStopPrice" type="number" step="any" min="0" inputmode="decimal" placeholder="92" /></div>
+            <div class="field"><label for="wfTargetPrice">目标止盈价</label>
+              <input id="wfTargetPrice" type="number" step="any" min="0" inputmode="decimal" placeholder="120" /></div>
+          </div>
+          <div class="watch-hint" style="margin-top:-4px;">以上选填，按做多计划计算。常用币种取 OKX 现货价（USDT），页面打开时刷新，仅提醒，不下单。</div>
+
           <div class="field">
             <label for="wfLogic">核心逻辑（产业明线 + 情绪/预期差暗线）</label>
-            <input id="wfLogic" required placeholder="例如：明线CES端侧AI新品催化 + 暗线底部筹码干净、业绩无雷" />
+            <input id="wfLogic" required placeholder="例如：CES 新品发布，低位放量且业绩稳定" />
           </div>
 
           <div class="form-grid">
@@ -1667,7 +1753,7 @@
             </div>
             <div class="field">
               <label for="wfTimeStop">时间止损日（到期不动则换）</label>
-              <input id="wfTimeStop" type="date" value="2027-01-05" />
+              <input id="wfTimeStop" type="date" />
             </div>
           </div>
 
@@ -1678,7 +1764,7 @@
                 <option value="观望跟踪">观望跟踪（等量价试盘）</option>
                 <option value="左侧埋伏">左侧埋伏（底仓试错中）</option>
                 <option value="右侧主升">右侧主升（准备分批兑现）</option>
-                <option value="已兑现复盘">已兑现 / 已止损复盘</option>
+                <option value="已复盘归档">已复盘归档</option>
               </select>
             </div>
             <div class="field">
@@ -1767,8 +1853,30 @@
         <h2 class="section-heading" style="margin:0;">当前潜伏观察池（本地自动保存）</h2>
         <button class="btn btn-sm" id="resetDemoWatchBtn">恢复示范条目</button>
       </div>
+      <div class="watch-actions" id="watchFilters" style="margin-bottom:10px;" role="group" aria-label="观察池阶段">
+        <button class="chip active" data-archive="false" aria-pressed="true">进行中</button>
+        <button class="chip" data-archive="true" aria-pressed="false">已复盘归档</button>
+      </div>
       <div id="watchlistGrid" class="grid-2"></div>
     </div>
+    <div class="watch-section">
+      <h2 class="section-heading">好友正在潜伏的标的</h2>
+      <p class="section-desc">共享频道可公开读取。点击分享会发送昵称、标的、代码、事件、逻辑、价格及止损退出计划。自查与结案记录仅保存在本机。</p>
+      <div id="sharedWatchGrid" class="grid-2"></div>
+    </div>
+    <dialog id="watchReviewDialog" aria-labelledby="watchReviewTitle">
+      <form id="watchReviewForm">
+        <h2 class="section-heading" id="watchReviewTitle">结案复盘</h2>
+        <div class="field"><label for="reviewResult">结案结果</label>
+          <textarea id="reviewResult" maxlength="600" placeholder="实际退出时间、价格及结果" required></textarea></div>
+        <div class="field"><label for="reviewLesson">教训与下次行动</label>
+          <textarea id="reviewLesson" maxlength="600" placeholder="哪个信号有效？下次会如何处理？" required></textarea></div>
+        <div class="watch-actions">
+          <button class="btn btn-sm" id="cancelReview" type="button">取消</button>
+          <button class="btn btn-primary" type="submit">保存并归档</button>
+        </div>
+      </form>
+    </dialog>
   </section>
 
   <!-- VIEW 4: FRIEND COLLAB, MOBILE PWA & BACKUP -->
@@ -1829,7 +1937,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
 
     <div class="panel" style="margin-top:16px;">
       <h2 class="section-heading">完整研判文档导出 &amp; 个人数据备份</h2>
-      <p class="section-desc">一键把全部 65 条深度研判、你的私密笔记、好友共享笔记与观察池合并导出为 Markdown 文档，或做跨设备 JSON 同步。</p>
+      <p class="section-desc">完整导出事件研判、事后复盘、私密笔记、共享思考与观察池结案记录，或用 JSON 跨设备同步。</p>
 
       <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
         <button class="btn btn-primary" id="exportMdBtn">
@@ -1948,11 +2056,19 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       createdAt: TODAY_ISO
     }
   ];
-  let watchlist = loadJSON(LS_WATCH, DEMO_WATCHLIST);
+  let watchlist = loadJSON(LS_WATCH, JSON.parse(JSON.stringify(DEMO_WATCHLIST)));
+  const WATCH_CHANNEL = '__watch_share__';
+  const isWatchShare = n => n?.eventId === WATCH_CHANNEL || n?.event_id === WATCH_CHANNEL;
+  let sharedWatches = [];
+  let watchConnection = null;
+  let showArchived = false;
+  const archived = w => ['已兑现复盘', '已复盘归档'].includes(w.stage);
+  const activeWatch = w => !archived(w);
 
   let state = {
     view: 'calendar',
     period: 'all',
+    reviewHit: '',
     category: 'all',
     tier: 'all',
     market: 'all',
@@ -2059,6 +2175,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
 
   // Shared Notes Aggregation for an Event
   const getAllSharedNotesForEvent = eventId => {
+    if (eventId === WATCH_CHANNEL) return [];
     const combined = [
       ...CLOUD_SHARED_NOTES.filter(n => n.eventId === eventId),
       ...REMOTE_SHARED_NOTES.filter(n => n.eventId === eventId),
@@ -2295,7 +2412,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
   };
 
   const addTargetFromNews = (symbol, marketLabel, item) => {
-    const exists = watchlist.some(w => (w.symbol || '').toLowerCase() === symbol.toLowerCase());
+    const exists = watchlist.some(w => activeWatch(w) && (w.symbol || '').toLowerCase() === symbol.toLowerCase());
     if (exists) {
       showToast(`「${symbol}」已在你的潜伏观察池中`);
       return;
@@ -2314,6 +2431,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       checks: [],
       createdAt: TODAY_ISO
     });
+    showArchived = false;
     saveJSON(LS_WATCH, watchlist);
     renderWatchlist();
     updateStorageStats();
@@ -2328,6 +2446,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     document.body.style.overflow = '';
     // Ensure target event is visible in calendar filters
     state.period = 'all';
+    state.reviewHit = '';
     state.category = 'all';
     state.tier = 'all';
     state.market = 'all';
@@ -2384,7 +2503,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
             <div class="target-group-label"><span class="badge ${marketCls(mktLabel)}">${esc(mktLabel)}</span><span>点击任意标的直接加入潜伏观察池</span></div>
             <div class="tag-row" style="margin-bottom:0;">
               ${arr.map(sym => {
-                const inW = watchlist.some(w => (w.symbol || '').toLowerCase() === sym.toLowerCase());
+                const inW = watchlist.some(w => activeWatch(w) && (w.symbol || '').toLowerCase() === sym.toLowerCase());
                 return `<button class="target-chip ${inW ? 'in-watch' : ''}" data-add-sym="${esc(sym)}" data-add-mkt="${esc(mktLabel)}">
                   <span>${inW ? '✓' : '+'}</span><span>${esc(sym)}</span>
                 </button>`;
@@ -2649,14 +2768,35 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     e.currentTarget.setAttribute('aria-expanded', String(open));
   });
 
+  // Coalesce duplicate requests from the ticker strip and the watchlist.
+  const quoteRequests = new Map();
+  const quotes = new Map();
+  const okxTicker = inst => {
+    const previous = quotes.get(inst);
+    if (previous && Date.now() - previous.at < 15000) return Promise.resolve(previous.payload);
+    if (quoteRequests.has(inst)) return quoteRequests.get(inst);
+    const request = fetch(`https://www.okx.com/api/v5/market/ticker?instId=${encodeURIComponent(inst)}`, {
+      cache: 'no-store', signal: AbortSignal.timeout(5500)
+    }).then(res => res.ok ? res.json() : null).then(payload => {
+      const tick = payload?.data?.[0];
+      if (!tick || (tick.instId && tick.instId !== inst) || !positive(tick.last) ||
+          (tick.ts && Math.abs(Date.now() - Number(tick.ts)) > 120000)) throw Error('quote');
+      quotes.set(inst, { at: Date.now(), payload });
+      return payload;
+    }).catch(() => {
+      quotes.delete(inst);
+      return null;
+    }).finally(() => quoteRequests.delete(inst));
+    quoteRequests.set(inst, request);
+    return request;
+  };
+
   // Non-blocking browser-side live refresh: latest WSCN flash + OKX crypto + Fear & Greed
   const refreshBrowserCryptoLive = async () => {
-    if (!LIVE_PULSE) return;
+    if (!LIVE_PULSE || !navigator.onLine) return;
     try {
       const [okxR, fngR, wscnGR, wscnAR, taxR] = await Promise.allSettled([
-        Promise.all(['BTC-USDT', 'ETH-USDT', 'SOL-USDT'].map(inst =>
-          fetch(`https://www.okx.com/api/v5/market/ticker?instId=${inst}`, { signal: AbortSignal.timeout(4500) }).then(r => r.json())
-        )),
+        Promise.all(['BTC-USDT', 'ETH-USDT', 'SOL-USDT'].map(okxTicker)),
         fetch('https://api.alternative.me/fng/?limit=1', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
         fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=global-channel&limit=10', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
         fetch('https://api-one-wscn.awtmt.com/apiv1/content/lives?channel=a-stock-channel&limit=8', { signal: AbortSignal.timeout(4500) }).then(r => r.json()),
@@ -2757,23 +2897,33 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
 
   // Supabase Realtime Cloud Notes Loader & Publisher
   const fetchCloudNotes = async (silent = false) => {
-    if (!supabaseCfg?.url || !supabaseCfg?.key) {
+    const cfg = supabaseCfg;
+    if (!navigator.onLine) {
+      watchConnection = false;
+      renderSharedWatches();
+      updateCollabUI(false);
+      return false;
+    }
+    if (!cfg?.url || !cfg?.key) {
       CLOUD_SHARED_NOTES = [];
+      resetSharedWatches();
       updateCollabUI();
       return false;
     }
     try {
       const base = normalizeSbUrl(supabaseCfg.url);
-      const res = await fetch(`${base}/rest/v1/shared_notes?select=*&order=created_at.desc&limit=250`, {
+      fetchSharedWatches(cfg);
+      const res = await fetch(`${base}/rest/v1/shared_notes?select=*&event_id=neq.${WATCH_CHANNEL}&order=created_at.desc&limit=250`, {
         headers: buildSbHeaders(supabaseCfg.key),
         cache: 'no-cache',
         signal: AbortSignal.timeout(7000)
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const rows = await res.json();
+      if (cfg !== supabaseCfg) return false;
       const prevCount = CLOUD_SHARED_NOTES.length;
       const prevTopId = CLOUD_SHARED_NOTES[0]?.id || null;
-      CLOUD_SHARED_NOTES = rows.map(r => ({
+      CLOUD_SHARED_NOTES = rows.filter(r => !isWatchShare(r)).map(r => ({
         id: `sb-${r.id}`,
         eventId: r.event_id,
         author: r.author || '朋友',
@@ -2784,7 +2934,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       }));
       updateCollabUI(true);
       const changed = CLOUD_SHARED_NOTES.length !== prevCount || (CLOUD_SHARED_NOTES[0]?.id || null) !== prevTopId;
-      if (silent && changed && prevCount > 0) {
+      if (silent && changed) {
         renderSharedNotesForSelected();
         renderList();
         updateStorageStats();
@@ -2792,7 +2942,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       }
       return true;
     } catch {
-      updateCollabUI(false);
+      if (cfg === supabaseCfg) updateCollabUI(false);
       return false;
     }
   };
@@ -2801,6 +2951,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     const base = normalizeSbUrl(supabaseCfg.url);
     const res = await fetch(`${base}/rest/v1/shared_notes`, {
       method: 'POST',
+      signal: AbortSignal.timeout(9000),
       headers: buildSbHeaders(supabaseCfg.key, {
         'Content-Type': 'application/json',
         Prefer: 'return=representation'
@@ -2811,6 +2962,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       const txt = await res.text().catch(() => '');
       throw new Error(`HTTP ${res.status} ${txt.slice(0, 80)}`);
     }
+    if (eventId === WATCH_CHANNEL) return (await res.json())[0];
     await fetchCloudNotes(false);
   };
 
@@ -2820,7 +2972,11 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     const hint = document.getElementById('sharedModeHint');
     const status = document.getElementById('sbStatusText');
     const pubBtn = document.getElementById('publishSharedBtn');
-    if (hasSb) {
+    if (hasSb && !navigator.onLine) {
+      meta.textContent = '离线浏览 · 已暂停云同步';
+      hint.textContent = '联网后可发布给朋友';
+      status.textContent = '当前离线，联网后将自动重试';
+    } else if (hasSb) {
       meta.textContent = '免登录好友实时共享已开启 · 每 30 秒自动同步';
       hint.textContent = '免登录实时共享已就绪：填昵称点发布，1 秒同步给所有朋友（每 30 秒自动拉新）';
       pubBtn.textContent = '实时发布给所有朋友';
@@ -2865,9 +3021,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     }).join('');
     strip.querySelectorAll('[data-jump]').forEach(btn => {
       btn.addEventListener('click', () => {
-        state.selectedId = btn.dataset.jump;
-        renderList();
-        renderDetail(true);
+        jumpToCalendarEvent(btn.dataset.jump);
       });
     });
   };
@@ -2888,6 +3042,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       if (q) {
         const sharedTxt = getAllSharedNotesForEvent(ev.id).map(n => `${n.author} ${n.content}`).join(' ');
         const hay = [
+          ...Object.values(reviewOf(ev) || {}).filter(v => typeof v === 'string'),
           ev.title, ev.summary, ev.objective, ev.macroView, ev.techView, ev.dateDisplay,
           ev.markets.join(' '),
           ev.capitalFlow?.direction, ev.capitalFlow?.aShare, ev.capitalFlow?.usStock, ev.capitalFlow?.crypto,
@@ -2908,8 +3063,81 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     });
   };
 
+  const REVIEW_TYPES = {
+    '买预期卖事实': ['badge-policy', '--policy'],
+    '符合预期兑现': ['badge-cycle', '--cycle'],
+    '超预期走强': ['badge-macro', '--up'],
+    '不及预期走弱': ['review-weak', '--down']
+  };
+  const MOVE_NOTE = '腾讯证券指数日线、OKX 现货日线（UTC）。以首日前收盘为基准，累计至第 3 个交易日。同期变化仅供对照。';
+  const reviewOf = ev => ev.status === 'done' ? ev.postmortem : null;
+  const signedPct = n => `${n > 0 ? '+' : ''}${n.toFixed(2)}%`;
+  const reviewBadge = pm => `<span class="badge ${REVIEW_TYPES[pm.scriptHit][0]}">${esc(pm.scriptHit)}</span>`;
+  const reviewStats = document.getElementById('reviewStats');
+  const renderReviewStats = events => {
+    const samples = events.filter(reviewOf);
+    reviewStats.hidden = !state.period.endsWith('-past');
+    if (reviewStats.hidden) {
+      state.reviewHit = '';
+      reviewStats.innerHTML = '';
+      return;
+    }
+    const filter = (hit, label, color) => {
+      const active = state.reviewHit === hit;
+      return `<button class="chip ${active ? 'active' : ''}" data-hit="${hit}" aria-pressed="${active}"
+        style="--dot:var(${color})">${label}</button>`;
+    };
+    reviewStats.innerHTML = filter('', `已复盘 ${samples.length} 项`, '--ink-muted') +
+      Object.entries(REVIEW_TYPES).map(([hit, [, color]]) =>
+        filter(hit, `${hit} ${samples.filter(e => e.postmortem.scriptHit === hit).length}`, color)
+      ).join('');
+  };
+  reviewStats.addEventListener('click', e => {
+    const btn = e.target.closest('[data-hit]');
+    if (!btn) return;
+    state.reviewHit = btn.dataset.hit === state.reviewHit ? '' : btn.dataset.hit;
+    renderList();
+    renderDetail();
+  });
+
+  const stanceInput = document.getElementById('snStance');
+  const sharedContent = document.getElementById('snContent');
+  const defaultHint = sharedContent.placeholder;
+  const renderReview = ev => {
+    const pm = reviewOf(ev);
+    const card = document.getElementById('postmortemCard');
+    card.hidden = !pm;
+    if (stanceInput.dataset.event !== ev.id) {
+      stanceInput.dataset.event = ev.id;
+      if (!sharedContent.value.trim()) stanceInput.value = ev.status === 'done' ? '事后复盘' : '观察思考';
+      sharedContent.placeholder = ev.status === 'done'
+        ? '记录复盘结论：事前押了哪个剧本？实际发生了什么？下次会在哪一步减仓？' : defaultHint;
+    }
+    if (!pm) { card.innerHTML = ''; return; }
+    const cell = n => `<td class="${n > 0 ? 'chg-up' : n < 0 ? 'chg-down' : ''}">${signedPct(n)}</td>`;
+    card.innerHTML = `
+      <div class="review-heading"><h3>事后复盘验证（事前剧本 vs 事后规律）</h3>${reviewBadge(pm)}</div>
+      <p><strong>实际落地</strong>${esc(pm.outcome)}</p>
+      <p><strong>跨市场反应</strong>${esc(pm.marketReaction)}</p>
+      ${pm.moves ? `<table class="moves" aria-label="跨市场收盘表现">
+        <thead><tr><th>市场</th><th>起止日期</th><th>首日</th><th>三日累计</th></tr></thead>
+        <tbody>${pm.moves.map(m => `<tr><td>${esc(m.name)}</td><td>${esc(m.date.slice(5))} 至 ${esc(m.end.slice(5))}</td>
+          ${cell(m.dayPct)}${cell(m.threeDayPct)}</tr>`).join('')}</tbody>
+      </table><div class="moves-note">${MOVE_NOTE}</div>` : ''}
+      <details><summary>对照事前基准剧本${pm.sources ? '与资料来源' : ''}</summary>
+        <p>${esc(ev.scenarios.base)}</p>
+        <div class="moves-note">结论按本事件主线与事前剧本对照归类，另列市场基准供比较。</div>
+        ${(pm.sources || []).filter(s => s.url.startsWith('https://')).map(s =>
+          `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`).join('')}
+      </details>
+      <div class="lesson"><strong>下次同类事件抄作业规律</strong>${esc(pm.takeaway)}</div>`;
+  };
+
   const renderList = () => {
-    const list = getFilteredEvents();
+    const candidates = getFilteredEvents();
+    renderReviewStats(candidates);
+    const list = state.reviewHit ? candidates.filter(e => reviewOf(e)?.scriptHit === state.reviewHit) : candidates;
+    document.getElementById('detailPanel').hidden = !list.length;
     document.getElementById('totalEventsCount').textContent = EVENTS.length;
     document.getElementById('listResultStat').textContent = `共匹配 ${list.length} / ${EVENTS.length} 项事件`;
 
@@ -2949,7 +3177,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
             <div class="event-badges">
               ${ev.tier === 'S' ? '<span class="badge-tier-s">S级</span>' : ''}
               <span class="badge ${cm.cls}">${cm.label}</span>
-              <span class="badge badge-neutral">${cd.phase}</span>
+              ${reviewOf(ev) ? reviewBadge(ev.postmortem) : `<span class="badge badge-neutral">${cd.phase}</span>`}
               ${isStar ? '<span class="badge badge-policy">重点</span>' : ''}
               ${shCnt > 0 ? `<span class="badge badge-tech">共享 ${shCnt}</span>` : ''}
               ${hasPriv ? '<span class="badge badge-note-dot">私密笔记</span>' : ''}
@@ -3018,6 +3246,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       <span class="countdown-pill mono ${cd.cls}">${cd.text} · ${cd.phase}</span>
     `;
 
+    renderReview(ev);
     document.getElementById('detailObjective').textContent = ev.objective || '';
     document.getElementById('detailFlowDir').textContent = ev.capitalFlow?.direction || '';
     document.getElementById('detailFlowA').textContent = ev.capitalFlow?.aShare || '';
@@ -3096,6 +3325,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     saveJSON(LS_NICKNAME, author);
 
     if (supabaseCfg?.url && supabaseCfg?.key) {
+      if (!navigator.onLine) return showToast('当前离线，联网后再发布');
       const btn = document.getElementById('publishSharedBtn');
       btn.disabled = true;
       try {
@@ -3185,6 +3415,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         const cfg = fromB64(hash.slice(8));
         if (cfg?.url && cfg?.key) {
           supabaseCfg = { url: cfg.url, key: cfg.key };
+          resetSharedWatches();
           saveJSON(LS_SUPABASE, supabaseCfg);
           history.replaceState(null, '', location.pathname);
           fetchCloudNotes().then(() => { renderList(); renderDetail(false); });
@@ -3194,7 +3425,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     } else if (hash.startsWith('#share=')) {
       try {
         const p = fromB64(hash.slice(7));
-        if (p?.e && p?.t) {
+        if (p?.e && p.e !== WATCH_CHANNEL && p?.t) {
           pendingIncomingShare = {
             id: `sh-${Date.now()}`,
             eventId: p.e,
@@ -3252,6 +3483,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       return;
     }
     supabaseCfg = { url, key };
+    resetSharedWatches();
     saveJSON(LS_SUPABASE, supabaseCfg);
     const ok = await fetchCloudNotes(false);
     renderList();
@@ -3275,6 +3507,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     document.getElementById('sbUrl').value = '';
     document.getElementById('sbKey').value = '';
     CLOUD_SHARED_NOTES = [];
+    resetSharedWatches();
     updateCollabUI();
     renderList();
     renderDetail(false);
@@ -3373,6 +3606,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     document.getElementById('detailPanel').classList.remove('mobile-open');
     document.body.style.overflow = '';
     switchView('lab');
+    if (editingWatch) watchForm.reset();
     document.getElementById('wfEvent').value = `${ev.title}（${ev.date}）`;
     document.getElementById('wfTimeStop').value = ev.date;
     document.getElementById('wfSymbol').focus();
@@ -3381,6 +3615,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
 
   const switchView = v => {
     state.view = v;
+    if (v === 'lab') refreshWatchPrices();
     document.querySelectorAll('.nav-tab').forEach(t => {
       const active = t.dataset.view === v;
       t.classList.toggle('active', active);
@@ -3424,6 +3659,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     const btn = e.target.closest('[data-period]');
     if (!btn) return;
     state.period = btn.dataset.period;
+    state.reviewHit = '';
     document.querySelectorAll('#periodChips .chip').forEach(c => c.classList.toggle('active', c === btn));
     renderList();
     renderDetail(false);
@@ -3468,77 +3704,340 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     `).join('');
   };
 
-  // Watchlist
-  const renderWatchlist = () => {
-    document.getElementById('watchlistCount').textContent = watchlist.length;
-    const grid = document.getElementById('watchlistGrid');
-    if (!watchlist.length) {
-      grid.innerHTML = `<div class="panel empty-state" style="grid-column:1/-1;">观察池目前为空。可以在上方新建标的，或在任意事件详情里一键带入。</div>`;
-      return;
-    }
-    const stageCls = s => s.includes('主升') ? 'badge-macro' : s.includes('埋伏') ? 'badge-cycle' : s.includes('复盘') ? 'badge-neutral' : 'badge-tech';
-    grid.innerHTML = watchlist.map(w => `
-      <div class="watch-item">
-        <div class="watch-head">
-          <div>
-            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
-              <span class="badge ${stageCls(w.stage)}">${esc(w.stage)}</span>
-              <span class="badge badge-neutral mono">风控自查 ${w.checks.length}/5</span>
-            </div>
-            <div style="font-size:15px;font-weight:700;">${esc(w.symbol)}</div>
-          </div>
-          <button class="btn btn-sm btn-danger" data-del-watch="${w.id}">删除</button>
-        </div>
-        <ul class="kv-list">
-          <li><strong>锚定催化：</strong>${esc(w.event)}</li>
-          <li><strong>核心逻辑：</strong>${esc(w.logic)}</li>
-          <li><strong>空间止损：</strong>${esc(w.spaceStop || '未填写')}</li>
-          <li><strong>时间止损：</strong><span class="mono">${esc(w.timeStop || '未填写')}</span></li>
-          <li><strong>兑现计划：</strong>${esc(w.exitPlan || '未填写')}</li>
-          <li><strong>已勾选自查：</strong>${w.checks.length ? w.checks.map(esc).join('、') : '尚未自查'}</li>
-        </ul>
-      </div>
-    `).join('');
+  // Watchlist. Preserve the v1 objects and only write fields the user changes.
+  const watchGrid = document.getElementById('watchlistGrid');
+  const watchForm = document.getElementById('watchForm');
+  const reviewDialog = document.getElementById('watchReviewDialog');
+  const sharedGrid = document.getElementById('sharedWatchGrid');
+  let editingWatch = null;
+  let closingWatch = null;
 
-    grid.querySelectorAll('[data-del-watch]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        watchlist = watchlist.filter(x => x.id !== btn.dataset.delWatch);
-        saveJSON(LS_WATCH, watchlist);
-        renderWatchlist();
-        updateStorageStats();
-        showToast('已从观察池移除');
-      });
+  const positive = value => {
+    if (!['number', 'string'].includes(typeof value)) return null;
+    const n = Number(value);
+    return Number.isFinite(n) && n > 0 ? n : null;
+  };
+  const priceText = value => positive(value)?.toLocaleString('zh-CN', { maximumSignificantDigits: 12 });
+  const norm = s => String(s || '').trim().toUpperCase();
+  const cryptoCodes = new Set('BTC ETH SOL BNB XRP DOGE LINK ONDO TAO ARB OP SUI LTC ADA TON AVAX APT UNI DOT BCH TRX OKB PEPE SHIB LDO NEAR FIL AAVE WLD ZEC ETC HBAR ATOM INJ POL ICP DASH CRV ENA HYPE PENGU TRUMP XLM'.split(' '));
+  const watchCode = w => norm(w.code || w.symbol).replace(/[-/]?USDT$/, '');
+  const hasPrices = w => [w.entryPrice, w.stopPrice, w.targetPrice].some(positive);
+  const instrument = w => {
+    const code = watchCode(w);
+    return activeWatch(w) && (hasPrices(w) || w.timeStop) && cryptoCodes.has(code) ? code + '-USDT' : '';
+  };
+  const validDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s) && Number.isFinite(Date.parse(s)) &&
+    new Date(s).toISOString().slice(0, 10) === s;
+  const priceIssue = ({ entryPrice: entry, stopPrice: stop, targetPrice: target }) => {
+    if (stop && entry && stop >= entry) return '做多计划的止损价应低于入场价';
+    if (target && target <= (entry || stop)) return '做多计划的目标价应高于入场价或止损价';
+    return '';
+  };
+  const watchPlan = w => [
+    ['标准代码', w.code], ['入场', priceText(w.entryPrice)], ['止损', priceText(w.stopPrice)],
+    ['止盈', priceText(w.targetPrice)]
+  ].filter(([, value]) => value).map(([key, value]) => key + ' ' + value).join(' · ');
+
+  const updateWatchMetrics = () => {
+    const today = Date.parse(fmtISO(new Date()));
+    watchGrid.querySelectorAll('[data-watch-index]').forEach(card => {
+      const w = watchlist[card.dataset.watchIndex];
+      if (!w || archived(w)) return;
+      const [entry, stop, target] = [w.entryPrice, w.stopPrice, w.targetPrice].map(positive);
+      const metrics = [], risks = [];
+      const add = (label, value) => metrics.push(`<span>${label}<b>${value}</b></span>`);
+      if (entry && stop && target && entry > stop && target > entry) {
+        const ratio = (target - entry) / (entry - stop);
+        if (Number.isFinite(ratio)) add('盈亏比', Number(ratio.toFixed(2)) + 'R');
+      }
+      if (validDate(w.timeStop)) {
+        const days = (Date.parse(w.timeStop) - today) / 86400000;
+        add('时间止损', days > 0 ? `剩 ${days} 天` : days === 0 ? '今日到期' : `已到期 ${Math.abs(days)} 天`);
+        if (days <= 0) risks.push(days === 0 ? '今日到期' : '已到期');
+      }
+      const quote = quotes.get(instrument(w));
+      if (navigator.onLine && quote && Date.now() - quote.at < 90000) {
+        const now = positive(quote.payload.data[0].last);
+        add('现价 · USDT', priceText(now));
+        const distance = (label, delta, base) => {
+          const pct = delta / base * 100;
+          if (Number.isFinite(pct)) add(label, signedPct(pct));
+        };
+        if (entry) distance('距入场涨跌', now - entry, entry);
+        if (stop) distance('止损安全垫', now - stop, now);
+        if (target) distance('距目标空间', target - now, now);
+        if (stop && now <= stop) risks.unshift('触及止损');
+      }
+      card.querySelector('.watch-metrics').innerHTML = metrics.join('');
+      card.querySelector('.watch-risk').textContent = risks.join(' · ');
     });
   };
+  const refreshWatchPrices = () => {
+    if (!EVENTS.length || state.view !== 'lab' || showArchived || document.hidden) return;
+    updateWatchMetrics();
+    if (!navigator.onLine) return;
+    const symbols = new Set(watchlist.map(instrument).filter(Boolean));
+    symbols.forEach(inst => okxTicker(inst).then(updateWatchMetrics));
+  };
 
-  document.getElementById('watchForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const checks = Array.from(document.querySelectorAll('input[name="wfCheck"]:checked')).map(c => c.value);
-    watchlist.unshift({
-      id: 'w-' + Date.now(),
-      symbol: document.getElementById('wfSymbol').value.trim(),
-      event: document.getElementById('wfEvent').value.trim(),
-      logic: document.getElementById('wfLogic').value.trim(),
-      spaceStop: document.getElementById('wfSpaceStop').value.trim(),
-      timeStop: document.getElementById('wfTimeStop').value,
-      stage: document.getElementById('wfStage').value,
-      exitPlan: document.getElementById('wfExitPlan').value.trim(),
-      checks,
-      createdAt: TODAY_ISO
+  const planDetails = w => {
+    const lines = [['锚定催化', w.event], ['核心逻辑', w.logic], ['空间止损', w.spaceStop],
+      ['时间止损', w.timeStop], ['兑现计划', w.exitPlan]];
+    return `${watchPlan(w) ? `<div class="watch-summary mono">${esc(watchPlan(w))}</div>` : ''}
+      <ul class="kv-list">${lines.filter(([, v]) => v).map(([k, v]) =>
+        `<li><strong>${k}：</strong>${esc(v)}</li>`).join('')}</ul>`;
+  };
+  const emptyWatch = msg => `<div class="panel empty-state" style="grid-column:1/-1;">${msg}</div>`;
+  const renderWatchlist = () => {
+    document.getElementById('watchlistCount').textContent = watchlist.filter(activeWatch).length;
+    document.querySelectorAll('[data-archive]').forEach(btn => {
+      const closed = btn.dataset.archive === 'true';
+      btn.classList.toggle('active', closed === showArchived);
+      btn.setAttribute('aria-pressed', String(closed === showArchived));
+      btn.textContent = (closed ? '已复盘归档 ' : '进行中 ') + watchlist.filter(w => archived(w) === closed).length;
     });
+    watchGrid.innerHTML = watchlist.map((w, idx) => {
+      if (archived(w) !== showArchived) return '';
+      const stage = showArchived ? '已复盘归档' : String(w.stage || '观望跟踪');
+      const stageCls = showArchived ? 'badge-neutral' : stage.includes('主升') ? 'badge-macro' : stage.includes('埋伏') ? 'badge-cycle' : 'badge-tech';
+      const checks = Array.isArray(w.checks) ? w.checks : [];
+      return `<article class="watch-item" data-watch-index="${idx}">
+        <div class="watch-head">
+          <div>
+            <div class="event-badges">
+              <span class="badge ${stageCls}">${esc(stage)}</span>
+              <span class="badge badge-neutral" title="${esc(checks.join('、'))}">风控自查 ${checks.length}/5</span>
+            </div>
+            <h3>${esc(w.symbol)}</h3>
+          </div>
+          <span class="badge badge-policy watch-risk"></span>
+        </div>
+        <div class="watch-metrics"></div>
+        ${planDetails(w)}
+        ${checks.length ? `<div class="watch-summary">已勾选自查：${checks.map(esc).join('、')}</div>` : ''}
+        ${w.review ? `<div class="lesson"><strong>结案记录 · ${esc(w.review.date)}</strong>
+          结果：${esc(w.review.result)}<br>教训：${esc(w.review.lesson)}</div>` : ''}
+        <div class="watch-actions">
+          <button class="btn btn-sm btn-primary" data-action="close">${w.review ? '编辑复盘' : '结案复盘'}</button>
+          <button class="btn btn-sm" data-action="share" title="公开分享标的与计划，不含自查和结案记录">分享给朋友</button>
+          ${!showArchived ? '<button class="btn btn-sm" data-action="edit">编辑</button>' : ''}
+          <button class="btn btn-sm btn-danger" data-action="delete">删除</button>
+        </div>
+      </article>`;
+    }).join('') || emptyWatch(showArchived ? '暂无归档，结案后可在此回看结果与教训。' : '暂无进行中的标的。可在上方新建，或从下方复制好友计划。');
+    renderSharedWatches();
+    refreshWatchPrices();
+  };
+  const commitWatchlist = (message, closed = false) => {
+    showArchived = closed;
     saveJSON(LS_WATCH, watchlist);
-    e.target.reset();
     renderWatchlist();
     updateStorageStats();
-    showToast(checks.length < 4 ? `已添加（提示：风控自查仅 ${checks.length}/5，开仓请谨慎）` : '已加入潜伏观察池');
+    showToast(message);
+  };
+
+  document.getElementById('watchFilters').addEventListener('click', e => {
+    const btn = e.target.closest('[data-archive]');
+    if (!btn) return;
+    showArchived = btn.dataset.archive === 'true';
+    renderWatchlist();
+  });
+  const planFields = ['symbol', 'event', 'logic', 'spaceStop', 'timeStop', 'exitPlan', 'code', 'entryPrice', 'stopPrice', 'targetPrice'];
+  const planField = key => document.getElementById('wf' + key[0].toUpperCase() + key.slice(1));
+  const checksInputs = [...watchForm.querySelectorAll('[name="wfCheck"]')];
+  const watchSubmit = watchForm.querySelector('[type="submit"]');
+  const fieldTitle = document.getElementById('watchFormTitle');
+  watchForm.addEventListener('reset', () => {
+    editingWatch = null;
+    fieldTitle.textContent = '新建事件潜伏 / 跟踪标的';
+    watchSubmit.textContent = '加入观察池';
+    watchForm.querySelector('[type="reset"]').textContent = '清空表单';
+  });
+  watchForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const plan = {};
+    for (const key of planFields) {
+      const value = planField(key).value.trim();
+      if (value && key.endsWith('Price') && !positive(value)) return showToast('价格须为正数');
+      plan[key] = key.endsWith('Price') ? positive(value) : value;
+    }
+    plan.code = norm(plan.code);
+    if (!plan.symbol || !plan.event || !plan.logic) return showToast('请填写标的、事件与核心逻辑');
+    if (priceIssue(plan)) return showToast(priceIssue(plan));
+    const stage = planField('stage').value;
+    const checks = checksInputs.filter(c => c.checked).map(c => c.value);
+    const item = { ...plan, stage, checks };
+    if (editingWatch) Object.assign(editingWatch, item);
+    else watchlist.unshift({ ...item, id: 'w-' + Date.now(), createdAt: fmtISO(new Date()) });
+    watchForm.reset();
+    commitWatchlist('观察池已保存', archived(item));
   });
 
+  watchGrid.addEventListener('click', e => {
+    const btn = e.target.closest('[data-action]');
+    if (!btn) return;
+    const w = watchlist[btn.closest('[data-watch-index]').dataset.watchIndex];
+    if (btn.dataset.action === 'delete') {
+      if (!confirm(`确认删除「${w.symbol}」及其本机记录？`)) return;
+      if (editingWatch === w) watchForm.reset();
+      watchlist = watchlist.filter(item => item !== w);
+      commitWatchlist('已从观察池移除', showArchived);
+    } else if (btn.dataset.action === 'share') {
+      shareWatch(w, btn);
+    } else if (btn.dataset.action === 'edit') {
+      editingWatch = w;
+      for (const key of planFields) planField(key).value = w[key] ?? '';
+      planField('stage').value = w.stage || '观望跟踪';
+      if (!planField('stage').value) planField('stage').value = '观望跟踪';
+      checksInputs.forEach(c => c.checked = (w.checks || []).includes(c.value));
+      watchSubmit.textContent = '保存修改';
+      watchForm.querySelector('[type="reset"]').textContent = '取消编辑';
+      fieldTitle.textContent = '编辑跟踪计划';
+      planField('code').focus({ preventScroll: true });
+      fieldTitle.scrollIntoView({ block: 'center' });
+    } else if (btn.dataset.action === 'close') {
+      closingWatch = w;
+      document.getElementById('watchReviewTitle').textContent = '结案复盘 · ' + w.symbol;
+      document.getElementById('reviewResult').value = w.review?.result || '';
+      document.getElementById('reviewLesson').value = w.review?.lesson || '';
+      reviewDialog.showModal();
+    }
+  });
+  document.getElementById('cancelReview').addEventListener('click', () => reviewDialog.close());
+  document.getElementById('watchReviewForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const result = document.getElementById('reviewResult').value.trim();
+    const lesson = document.getElementById('reviewLesson').value.trim();
+    if (!result || !lesson) {
+      document.getElementById(!result ? 'reviewResult' : 'reviewLesson').focus();
+      return;
+    }
+    if (editingWatch === closingWatch) watchForm.reset();
+    closingWatch.review = { result, lesson, date: closingWatch.review?.date || fmtISO(new Date()) };
+    closingWatch.stage = '已复盘归档';
+    reviewDialog.close();
+    commitWatchlist('已保存结案复盘', true);
+  });
   document.getElementById('resetDemoWatchBtn').addEventListener('click', () => {
-    watchlist = JSON.parse(JSON.stringify(DEMO_WATCHLIST));
-    saveJSON(LS_WATCH, watchlist);
-    renderWatchlist();
-    updateStorageStats();
-    showToast('已恢复示范条目');
+    if (!confirm('恢复示范条目将替换本机所有观察与归档记录，确认继续？')) return;
+    watchForm.reset();
+    watchlist = structuredClone(DEMO_WATCHLIST);
+    commitWatchlist('已恢复示范条目');
+  });
+
+  // Shared plans are public. Never serialize the full local object.
+  const publicPlan = w => {
+    const plan = {};
+    for (const key of planFields) {
+      const v = w[key];
+      if (v == null || v === '') continue;
+      if (key.endsWith('Price')) {
+        if (!positive(v)) return null;
+        plan[key] = positive(v);
+      } else {
+        if (typeof v !== 'string') return null;
+        plan[key] = v.trim();
+      }
+    }
+    if (!plan.symbol || (plan.code && plan.code.length > 20) || priceIssue(plan) ||
+        (plan.timeStop && !validDate(plan.timeStop))) return null;
+    return plan;
+  };
+  const parseSharedWatch = row => {
+    try {
+      if (!isWatchShare(row) || typeof row.content !== 'string' || row.content.length > 2000) return null;
+      const plan = publicPlan(JSON.parse(row.content));
+      if (!plan) return null;
+      return { plan, author: String(row.author || '好友').slice(0, 40), date: String(row.created_at || '').slice(0, 10) };
+    } catch { return null; }
+  };
+  const alreadyWatching = plan => watchlist.some(w => activeWatch(w) && (
+    norm(w.symbol) === norm(plan.symbol) || watchCode(w) === watchCode(plan) ||
+    norm(w.symbol) === watchCode(plan) || norm(plan.symbol) === watchCode(w)
+  ));
+  const renderSharedWatches = () => {
+    const empty = !navigator.onLine ? '离线浏览，联网后同步好友计划。'
+      : !supabaseCfg?.url || !supabaseCfg?.key ? '连接 Supabase 频道后即可分享和复制标的。'
+      : watchConnection === false ? '共享池暂时无法连接，稍后自动重试。'
+      : watchConnection ? '频道内还没有共享计划。' : '正在同步好友计划…';
+    sharedGrid.innerHTML = sharedWatches.map(({ plan, author, date }, index) => {
+      const exists = alreadyWatching(plan);
+      return `<article class="watch-item">
+        <div class="watch-head"><div><span class="watch-summary">${esc(author)} · ${esc(date)}</span>
+          <h3>${esc(plan.symbol)}</h3></div></div>
+        ${planDetails(plan)}
+        <div class="watch-actions">
+          <button class="btn btn-sm" data-copy-plan="${index}" ${exists ? 'disabled' : ''}>${exists ? '已在我的观察池' : '复制到我的观察池'}</button>
+        </div>
+      </article>`;
+    }).join('') || emptyWatch(empty);
+  };
+  let watchRequest = 0;
+  const resetSharedWatches = () => {
+    watchRequest++;
+    watchConnection = null;
+    sharedWatches = [];
+    renderSharedWatches();
+  };
+  const fetchSharedWatches = async cfg => {
+    const request = ++watchRequest;
+    try {
+      const base = normalizeSbUrl(cfg.url);
+      const res = await fetch(`${base}/rest/v1/shared_notes?select=event_id,author,content,created_at&event_id=eq.${WATCH_CHANNEL}&order=created_at.desc&limit=100`, {
+        headers: buildSbHeaders(cfg.key), cache: 'no-cache', signal: AbortSignal.timeout(7000)
+      });
+      if (!res.ok) throw Error('channel');
+      const rows = await res.json();
+      if (request !== watchRequest) return;
+      const plans = rows.map(parseSharedWatch).filter(Boolean);
+      const seen = new Set();
+      sharedWatches = plans.filter(({ plan, author }) => {
+        const key = JSON.stringify([author, watchCode(plan), plan.event]);
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+      watchConnection = true;
+    } catch {
+      if (request !== watchRequest) return;
+      watchConnection = false;
+    }
+    renderSharedWatches();
+  };
+  const shareWatch = async (w, btn) => {
+    const cfg = supabaseCfg;
+    if (!navigator.onLine) return showToast('当前离线，联网后再分享');
+    if (!cfg?.url || !cfg?.key || watchConnection === false) {
+      return showToast('请先在共享与备份中连接 Supabase 频道');
+    }
+    const plan = publicPlan(w);
+    const content = JSON.stringify(plan);
+    if (!plan || content.length > 2000) return showToast('请检查价格、日期或缩短计划文字再分享');
+    const author = snAuthorInput.value.trim().slice(0, 40) || '好友';
+    btn.disabled = true;
+    try {
+      const row = await publishCloudNote(WATCH_CHANNEL, author, '潜伏观察', content);
+      if (cfg !== supabaseCfg) return;
+      const item = parseSharedWatch(row);
+      if (item) {
+        watchRequest++;
+        sharedWatches.unshift(item);
+        renderSharedWatches();
+      } else fetchSharedWatches(cfg);
+      showToast('计划已发布到好友共享潜伏池');
+    } catch {
+      showToast('分享未确认，请检查频道连接后再试');
+    } finally {
+      btn.disabled = false;
+    }
+  };
+  sharedGrid.addEventListener('click', e => {
+    const btn = e.target.closest('[data-copy-plan]');
+    if (!btn) return;
+    const { plan } = sharedWatches[btn.dataset.copyPlan];
+    if (alreadyWatching(plan)) return showToast('该标的已在观察池中');
+    watchlist.unshift({ ...plan, id: 'w-' + Date.now(), stage: '观望跟踪', checks: [], createdAt: fmtISO(new Date()) });
+    commitWatchlist('已复制到我的观察池');
   });
 
   // Position Calculator
@@ -3613,7 +4112,10 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     md += `> 导出日期：${TODAY_ISO} | 数据更新时间：${fmtUpdatedShort(DATA_UPDATED_AT)} | 事件总数：${EVENTS.length}\n\n`;
     md += `## 一、潜伏观察池\n\n`;
     watchlist.forEach((w, idx) => {
-      md += `### ${idx + 1}. ${w.symbol}（${w.stage}）\n- 锚定催化：${w.event}\n- 核心逻辑：${w.logic}\n- 空间止损：${w.spaceStop}\n- 时间止损：${w.timeStop}\n- 兑现计划：${w.exitPlan}\n\n`;
+      md += `### ${idx + 1}. ${w.symbol}（${w.stage || '观望跟踪'}）\n- 锚定催化：${w.event || ''}\n- 核心逻辑：${w.logic || ''}\n- 空间止损：${w.spaceStop || ''}\n- 时间止损：${w.timeStop || ''}\n- 兑现计划：${w.exitPlan || ''}\n`;
+      if (watchPlan(w)) md += `- 价格计划：${watchPlan(w)}\n`;
+      if (w.review) md += `- 结案结果（${w.review.date}）：${w.review.result}\n- 复盘教训：${w.review.lesson}\n`;
+      md += '\n';
     });
 
     md += `## 二、全景事件深度研判与思考笔记\n\n`;
@@ -3627,6 +4129,18 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       const ep = getEffectivePeriod(ev);
       if (ep !== lastP) { lastP = ep; md += `### ${getPeriodLabel(lastP)}\n\n`; }
       md += `#### ${ev.dateDisplay} | [${(CAT_META[ev.category] || CAT_META.cycle).label}] ${ev.title}${starsMap[ev.id] ? ' [重点]' : ''}\n`;
+      const pm = reviewOf(ev);
+      if (pm) {
+        md += `- **剧本命中**：${pm.scriptHit}\n- **落地结果**：${pm.outcome}\n- **市场反应**：${pm.marketReaction}\n`;
+        if (pm.moves) {
+          for (const m of pm.moves) {
+            md += `  - ${m.name}（${m.date} 至 ${m.end}）首日 ${signedPct(m.dayPct)}，三日累计 ${signedPct(m.threeDayPct)}\n`;
+          }
+          md += `  - ${MOVE_NOTE}\n`;
+        }
+        md += `- **下次规律**：${pm.takeaway}\n`;
+        if (pm.sources) md += '- **资料来源**：' + pm.sources.map(s => `[${s.title}](${s.url})`).join(' · ') + '\n';
+      }
       md += `- **客观描述**：${ev.objective}\n`;
       md += `- **资金流向**：${ev.capitalFlow?.direction}（A股：${ev.capitalFlow?.aShare} / 美股：${ev.capitalFlow?.usStock} / 加密：${ev.capitalFlow?.crypto}）\n`;
       md += `- **宏观视角**：${ev.macroView}\n- **技术/筹码面**：${ev.techView}\n`;
@@ -3665,7 +4179,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         const data = JSON.parse(reader.result);
         if (data.notesMap) { notesMap = data.notesMap; saveJSON(LS_NOTES, notesMap); }
         if (data.starsMap) { starsMap = data.starsMap; saveJSON(LS_STARS, starsMap); }
-        if (Array.isArray(data.watchlist)) { watchlist = data.watchlist; saveJSON(LS_WATCH, watchlist); }
+        if (Array.isArray(data.watchlist)) { watchForm.reset(); watchlist = data.watchlist; saveJSON(LS_WATCH, watchlist); }
         if (Array.isArray(data.localSharedNotes)) { localSharedNotes = data.localSharedNotes; saveJSON(LS_LOCAL_SHARED, localSharedNotes); }
         renderList();
         renderDetail(false);
@@ -3683,7 +4197,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
   const updateStorageStats = () => {
     const privCnt = Object.keys(notesMap).length;
     const starCnt = Object.keys(starsMap).length;
-    const shCnt = REMOTE_SHARED_NOTES.length + CLOUD_SHARED_NOTES.length + localSharedNotes.length;
+    const shCnt = [...REMOTE_SHARED_NOTES, ...CLOUD_SHARED_NOTES, ...localSharedNotes].filter(n => !isWatchShare(n)).length;
     document.getElementById('storageStats').textContent = `私密笔记 ${privCnt} 条 · 共享思考 ${shCnt} 条 · 重点标星 ${starCnt} 项 · 观察池 ${watchlist.length} 只`;
   };
 
@@ -3707,7 +4221,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       if (liveRes && liveRes.ok) LIVE_PULSE = await liveRes.json();
       if (shRes && shRes.ok) {
         const shJson = await shRes.json();
-        REMOTE_SHARED_NOTES = (shJson.notes || []).map(n => ({ ...n, source: '全站共享' }));
+        REMOTE_SHARED_NOTES = (shJson.notes || []).filter(n => !isWatchShare(n)).map(n => ({ ...n, source: '全站共享' }));
       }
 
       // Render IMMEDIATELY from same-origin data (<150ms) — never block first paint on external APIs!
@@ -3729,7 +4243,8 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         updateStorageStats();
       });
       refreshBrowserCryptoLive();
-      if (manual) showToast('已同步最新行情、快讯与共享笔记');
+      refreshWatchPrices();
+      if (manual) showToast(navigator.onLine ? '静态数据已更新，正在后台同步行情与共享笔记' : '已读取本机缓存');
     } catch (err) {
       document.getElementById('eventList').innerHTML = `
         <div class="empty-state">
@@ -3762,7 +4277,10 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
             if (nw.state === 'installed' && navigator.serviceWorker.controller) promptUpdate(nw);
           });
         });
-        navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
+        const upgrading = !!navigator.serviceWorker.controller;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (upgrading) window.location.reload();
+        });
       }).catch(() => {});
     });
   }
@@ -3779,7 +4297,28 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     }
   });
 
+  setInterval(() => {
+    if (!document.hidden) refreshWatchPrices();
+  }, 30000);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) refreshWatchPrices();
+  });
+
+  window.addEventListener('offline', () => {
+    quotes.clear();
+    updateWatchMetrics();
+    watchConnection = false;
+    updateCollabUI(false);
+    renderSharedWatches();
+  });
+  window.addEventListener('online', () => {
+    fetchCloudNotes(true);
+    refreshBrowserCryptoLive();
+    refreshWatchPrices();
+  });
+
   // Boot
+  renderSharedWatches();
   updateCollabUI();
   renderHalvingClock();
   renderWatchlist();
