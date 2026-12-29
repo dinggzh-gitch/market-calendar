@@ -61,6 +61,15 @@
       "price": 5.04,
       "changePct": 0.16,
       "source": "Yahoo"
+    },
+    "cnTurnover": {
+      "name": "两市成交额",
+      "price": 11646,
+      "unit": "亿",
+      "changePct": 0,
+      "label": "1.16万亿",
+      "intraday": false,
+      "source": "Tencent"
     }
   },
   "crypto": {
@@ -228,7 +237,7 @@
           "医保谈判",
           "CXO订单"
         ],
-        "direction": "中性观察",
+        "direction": "利好催化",
         "targets": {
           "aShare": [
             "恒瑞医药",
@@ -244,7 +253,7 @@
           ],
           "crypto": []
         },
-        "analysis": "医药行业常规进展，持续跟踪 JPM 大会合作签约与医保支付政策动向。",
+        "analysis": "创新药重磅 BD 出海授权或 FDA 获批打开估值天花板，叠加 JPM 医药大会催化与港股流动性修复，创新药与 CXO 具备较强补涨弹性。",
         "relatedEventIds": [
           "2026-12-ambush-window",
           "2027-01-jpm"
@@ -1061,18 +1070,49 @@
       "source": "Decrypt",
       "feedGroup": "crypto",
       "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
         "direction": "中性观察",
         "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
         },
-        "analysis": "",
-        "relatedEventIds": []
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2026-12-ambush-window"
+        ]
       }
     },
     {
@@ -1731,5 +1771,45 @@
         ]
       }
     }
-  ]
+  ],
+  "dailyBrief": {
+    "date": "2026-12-29",
+    "regime": "高利率压制 · 极度恐慌磨底",
+    "waterline": "A股两市成交 1.16万亿（常规水位）；10Y美债 5.04%（高压区）；美元指数 106.37；加密情绪 12（极度恐慌）。",
+    "hotThemes": [
+      {
+        "name": "加密监管法案、SEC 执法与银行牌照",
+        "count": 4,
+        "bias": "偏空承压"
+      },
+      {
+        "name": "BTC 现货 ETF、机构增持与储备叙事",
+        "count": 3,
+        "bias": "中性观察"
+      },
+      {
+        "name": "券商、互金、并购重组与资本市场改革",
+        "count": 2,
+        "bias": "中性观察"
+      }
+    ],
+    "next7dEvents": [
+      {
+        "id": "2026-12-ambush-window",
+        "date": "2026-12-23",
+        "title": "年末最后一周跨年布局窗（CES 倒计时 14 天 + 羊年跨年 + ETH 升级）"
+      },
+      {
+        "id": "2027-01-congress",
+        "date": "2027-01-03",
+        "title": "美国第 120 届国会正式宣誓就职（民主党执掌两院）"
+      },
+      {
+        "id": "2027-01-ces",
+        "date": "2027-01-06",
+        "title": "CES 2027 国际消费电子展（60 周年，拉斯维加斯）"
+      }
+    ],
+    "monthlyAlert": "12月提醒（中央经济工作会议 + 来年抢跑）：年末流动性结算 + 西方圣诞休市（加密防低流动性插针） 应对：一面总结当年复盘，一面提前 3–6 周布局次年 Q1 最具确定性的黄金催化！"
+  }
 }

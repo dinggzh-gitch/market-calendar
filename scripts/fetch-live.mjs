@@ -4,6 +4,10 @@ import { createNewsMapper } from './news-mapper.mjs';
 
 const ROOT = process.cwd();
 const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
+const EVENTS_PATH = path.join(ROOT, 'data', 'events.json');
+const ARCHIVE_PATH = path.join(ROOT, 'data', 'news_archive.json');
+const ARCHIVE_RETENTION_DAYS = 14;
+const ARCHIVE_MAX_ITEMS = 220;
 
 const ALLOWED_HOSTS = new Set([
   'wallstreetcn.com',
@@ -78,10 +82,11 @@ if (fs.existsSync(LIVE_PATH)) {
   try { prev = JSON.parse(fs.readFileSync(LIVE_PATH, 'utf8')); } catch {}
 }
 
-// 1. A-Share & Hong Kong via Tencent Quote
+// 1. A-Share & Hong Kong via Tencent Quote (+ SH/SZ total turnover)
 async function fetchChinaIndices() {
   const codes = [
     { key: 'sh', code: 'sh000001', name: '上证指数' },
+    { key: 'sz', code: 'sz399001', name: '深证成指' },
     { key: 'cyb', code: 'sz399006', name: '创业板指' },
     { key: 'kc50', code: 'sh000688', name: '科创50' },
     { key: 'hstech', code: 'hkHSTECH', name: '恒生科技' }
@@ -90,12 +95,26 @@ async function fetchChinaIndices() {
   const buf = await res.arrayBuffer();
   const text = new TextDecoder('gbk').decode(buf);
   const out = {};
+  let shTurnoverYi = 0;
+  let szTurnoverYi = 0;
+  let quoteTime = '';
   for (const item of codes) {
     const m = text.match(new RegExp(`v_${item.code}="([^"]+)"`));
     if (!m) continue;
     const f = m[1].split('~');
     const price = parseFloat(f[3]);
     const pct = parseFloat(f[32]);
+    // Verified: Tencent f[37] is turnover in 10,000 CNY (万元), so /10000 gives 亿元
+    const turnoverWan = parseFloat(f[37]);
+    if (item.key === 'sh' && Number.isFinite(turnoverWan) && turnoverWan > 0) {
+      shTurnoverYi = turnoverWan / 10000;
+      quoteTime = String(f[30] || '');
+    }
+    if (item.key === 'sz' && Number.isFinite(turnoverWan) && turnoverWan > 0) {
+      szTurnoverYi = turnoverWan / 10000;
+      if (!quoteTime) quoteTime = String(f[30] || '');
+    }
+    if (item.key === 'sz') continue; // sz399001 used only to compute SH+SZ total turnover
     if (Number.isFinite(price) && price > 0) {
       out[item.key] = {
         name: item.name,
@@ -104,6 +123,22 @@ async function fetchChinaIndices() {
         source: 'Tencent'
       };
     }
+  }
+  const totalYi = shTurnoverYi + szTurnoverYi;
+  if (Number.isFinite(totalYi) && totalYi > 100) {
+    const roundedYi = Math.round(totalYi);
+    const label = roundedYi >= 10000 ? `${(roundedYi / 10000).toFixed(2)}万亿` : `${roundedYi}亿`;
+    const hhmm = quoteTime.length >= 12 ? `${quoteTime.slice(8, 10)}:${quoteTime.slice(10, 12)}` : '';
+    const isIntraday = hhmm >= '09:30' && hhmm < '14:57';
+    out.cnTurnover = {
+      name: '两市成交额',
+      price: roundedYi,
+      unit: '亿',
+      changePct: 0,
+      label,
+      intraday: isIntraday,
+      source: 'Tencent'
+    };
   }
   return out;
 }
@@ -381,6 +416,240 @@ async function fetchOfficialHeadlines() {
   return merged.sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 14);
 }
 
+function inferBjtDate(timeOrDate, fallbackDate) {
+  const s = String(timeOrDate || '').trim();
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+  const m = s.match(/^(\d{2})-(\d{2})/);
+  if (m) {
+    const fbYear = Number(fallbackDate.slice(0, 4));
+    const fbMonth = Number(fallbackDate.slice(5, 7));
+    const mm = Number(m[1]);
+    // Handle Dec -> Jan year rollover cleanly
+    const yr = (fbMonth === 1 && mm === 12) ? fbYear - 1 : (fbMonth === 12 && mm === 1) ? fbYear + 1 : fbYear;
+    return `${yr}-${m[1]}-${m[2]}`;
+  }
+  return fallbackDate;
+}
+
+function daysBetweenIso(a, b) {
+  const ta = Date.parse(`${a}T00:00:00+08:00`);
+  const tb = Date.parse(`${b}T00:00:00+08:00`);
+  if (!Number.isFinite(ta) || !Number.isFinite(tb)) return 999;
+  return Math.round((tb - ta) / 86400000);
+}
+
+function updateNewsArchive(cnFlash, headlines, nowIso) {
+  const todayBj = nowIso.slice(0, 10);
+  let prevArchive = { items: [] };
+  if (fs.existsSync(ARCHIVE_PATH)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(ARCHIVE_PATH, 'utf8'));
+      if (Array.isArray(parsed?.items)) prevArchive = parsed;
+    } catch {}
+  }
+
+  const incoming = [];
+  for (const f of cnFlash) {
+    if (!f?.impact?.matched) continue;
+    const text = String(f.text || '').trim();
+    const id = `fl-${normKey(text)}`;
+    incoming.push({
+      id,
+      date: inferBjtDate(f.time, todayBj),
+      time: f.time || todayBj.slice(5),
+      source: f.source || '快讯',
+      text,
+      link: f.link || '',
+      impact: f.impact
+    });
+  }
+  for (const h of headlines) {
+    if (!h?.impact?.matched) continue;
+    const text = String(h.title || '').trim();
+    const id = `hd-${normKey(text)}`;
+    incoming.push({
+      id,
+      date: inferBjtDate(h.date, todayBj),
+      time: h.date || todayBj,
+      source: h.source || '官方公告',
+      text,
+      link: h.link || '',
+      impact: h.impact
+    });
+  }
+
+  // Merge: incoming overwrites old by id or link
+  const byId = new Map();
+  const seenLinks = new Set();
+  for (const it of [...incoming, ...(prevArchive.items || [])]) {
+    if (!it || !it.id || !it.text || !it.impact?.matched) continue;
+    const age = daysBetweenIso(it.date || todayBj, todayBj);
+    if (age >= ARCHIVE_RETENTION_DAYS || age < -1) continue;
+    if (byId.has(it.id)) continue;
+    if (it.link && seenLinks.has(it.link)) continue;
+    byId.set(it.id, it);
+    if (it.link) seenLinks.add(it.link);
+  }
+
+  const items = Array.from(byId.values())
+    .sort((a, b) => {
+      const dc = (b.date || '').localeCompare(a.date || '');
+      if (dc !== 0) return dc;
+      return (b.time || '').localeCompare(a.time || '');
+    })
+    .slice(0, ARCHIVE_MAX_ITEMS);
+
+  // Compute 7-day rolling theme persistence leaderboard
+  const themeMap = new Map();
+  for (const it of items) {
+    const age = daysBetweenIso(it.date || todayBj, todayBj);
+    if (age < 0 || age >= 7) continue;
+    for (const themeName of (it.impact?.themes || [])) {
+      if (!themeMap.has(themeName)) {
+        themeMap.set(themeName, {
+          name: themeName,
+          count: 0,
+          days: new Set(),
+          bullCount: 0,
+          bearCount: 0,
+          mixedCount: 0,
+          latestTitle: it.text.slice(0, 80),
+          latestDate: it.date
+        });
+      }
+      const stat = themeMap.get(themeName);
+      stat.count += 1;
+      if (it.date) stat.days.add(it.date);
+      if (it.impact.direction === '利好催化') stat.bullCount += 1;
+      else if (it.impact.direction === '利空承压') stat.bearCount += 1;
+      else if (it.impact.direction === '分化博弈') stat.mixedCount += 1;
+    }
+  }
+
+  const themeTrends7d = Array.from(themeMap.values())
+    .map(s => {
+      let bias = '中性观察';
+      if (s.bullCount > s.bearCount && s.bullCount > 0) bias = '偏多催化';
+      else if (s.bearCount > s.bullCount && s.bearCount > 0) bias = '偏空承压';
+      else if (s.bullCount > 0 || s.bearCount > 0 || s.mixedCount > 0) bias = '分化博弈';
+      return {
+        name: s.name,
+        count: s.count,
+        activeDays: s.days.size,
+        bullCount: s.bullCount,
+        bearCount: s.bearCount,
+        bias,
+        latestTitle: s.latestTitle,
+        latestDate: s.latestDate
+      };
+    })
+    .sort((a, b) => b.activeDays - a.activeDays || b.count - a.count)
+    .slice(0, 10);
+
+  const archivePayload = {
+    schemaVersion: 1,
+    updatedAt: nowIso,
+    retentionDays: ARCHIVE_RETENTION_DAYS,
+    items,
+    themeTrends7d
+  };
+  fs.writeFileSync(ARCHIVE_PATH, JSON.stringify(archivePayload, null, 2) + '\n', 'utf8');
+  return archivePayload;
+}
+
+function buildDailyBrief(markets, sentiment, cnFlash, nowIso) {
+  const todayBj = nowIso.slice(0, 10);
+  const monthNum = Number(todayBj.slice(5, 7));
+
+  const us10y = Number(markets?.us10y?.price || 0);
+  const dxy = Number(markets?.dxy?.price || 0);
+  const sentVal = sentiment ? Number(sentiment.value) : null;
+  const tv = markets?.cnTurnover;
+
+  // Deterministic macro regime diagnosis
+  let regime = '中性震荡 · 结构轮动';
+  if (us10y >= 4.8 && sentVal !== null && sentVal <= 25) {
+    regime = '高利率压制 · 极度恐慌磨底';
+  } else if (us10y >= 4.8) {
+    regime = '高利率压制 · 跨市场结构分化';
+  } else if (tv && !tv.intraday && tv.price >= 15000 && sentVal !== null && sentVal >= 55) {
+    regime = '放量活跃 · 跨市场共振偏暖';
+  } else if (tv && !tv.intraday && tv.price < 10000) {
+    regime = '缩量偏冷 · 防守控仓为主';
+  } else if (sentVal !== null && sentVal <= 25) {
+    regime = '情绪冰点 · 关注错杀低吸窗';
+  }
+
+  const parts = [];
+  if (tv?.label) {
+    const tag = tv.intraday ? '盘中累加' : (tv.price >= 15000 ? '放量活跃' : tv.price >= 10000 ? '常规水位' : '缩量偏冷');
+    parts.push(`A股两市成交 ${tv.label}（${tag}）`);
+  }
+  if (us10y > 0) parts.push(`10Y美债 ${us10y.toFixed(2)}%${us10y >= 4.8 ? '（高压区）' : ''}`);
+  if (dxy > 0) parts.push(`美元指数 ${dxy.toFixed(2)}`);
+  if (sentVal !== null) parts.push(`加密情绪 ${sentVal}（${sentiment.label}）`);
+  const waterline = parts.length ? parts.join('；') + '。' : '等待最新行情水位更新。';
+
+  // Hot themes from current live flash
+  const tMap = new Map();
+  for (const f of cnFlash) {
+    if (!f?.impact?.matched) continue;
+    for (const name of (f.impact.themes || [])) {
+      if (!tMap.has(name)) tMap.set(name, { name, count: 0, bull: 0, bear: 0, mixed: 0 });
+      const s = tMap.get(name);
+      s.count += 1;
+      if (f.impact.direction === '利好催化') s.bull += 1;
+      else if (f.impact.direction === '利空承压') s.bear += 1;
+      else if (f.impact.direction === '分化博弈') s.mixed += 1;
+    }
+  }
+  const hotThemes = Array.from(tMap.values())
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 3)
+    .map(s => ({
+      name: s.name,
+      count: s.count,
+      bias: s.bull > s.bear ? '偏多催化' : s.bear > s.bull ? '偏空承压' : (s.mixed > 0 || (s.bull > 0 && s.bear > 0)) ? '分化博弈' : '中性观察'
+    }));
+
+  // Upcoming events within next 7~10 days (plus currently active spans)
+  let next7dEvents = [];
+  let monthlyAlert = `${monthNum} 月重点关注宏观流动性窗口与行业业绩节奏变化。`;
+  if (fs.existsSync(EVENTS_PATH)) {
+    try {
+      const evJson = JSON.parse(fs.readFileSync(EVENTS_PATH, 'utf8'));
+      const evs = Array.isArray(evJson?.events) ? evJson.events : [];
+      next7dEvents = evs
+        .filter(e => {
+          if (e.status === 'done') return false;
+          const startDiff = daysBetweenIso(todayBj, e.date);
+          const endStr = e.endDate || e.date;
+          const endDiff = daysBetweenIso(todayBj, endStr);
+          return (endDiff >= 0 && startDiff <= 10);
+        })
+        .sort((a, b) => (a.date || '').localeCompare(b.date || ''))
+        .slice(0, 3)
+        .map(e => ({ id: e.id, date: e.date, title: e.title }));
+
+      const mm = Array.isArray(evJson?.monthlyMatrix)
+        ? evJson.monthlyMatrix.find(m => m.m === `${monthNum}月`)
+        : null;
+      if (mm) {
+        monthlyAlert = `${monthNum}月提醒（${mm.tag}）：${mm.risk} 应对：${mm.tip}`;
+      }
+    } catch {}
+  }
+
+  return {
+    date: todayBj,
+    regime,
+    waterline,
+    hotThemes,
+    next7dEvents,
+    monthlyAlert
+  };
+}
+
 async function main() {
   const [cnRes, glRes, crRes, fgRes, flRes, hdRes] = await Promise.allSettled([
     fetchChinaIndices(),
@@ -415,23 +684,29 @@ async function main() {
     impact: mapper.analyzeItem(item)
   }));
 
+  const nowIso = getBeijingIso();
+  const archive = updateNewsArchive(cnFlash, headlines, nowIso);
+  const dailyBrief = buildDailyBrief(markets, sentiment, cnFlash, nowIso);
+
   const payload = {
     schemaVersion: 2,
-    updatedAt: getBeijingIso(),
+    updatedAt: nowIso,
     markets,
     crypto,
     sentiment,
     cnFlash,
-    headlines
+    headlines,
+    dailyBrief
   };
 
   fs.writeFileSync(LIVE_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
   const flashMatched = cnFlash.filter(x => x.impact?.matched).length;
   const headMatched = headlines.filter(x => x.impact?.matched).length;
   console.log(
-    `📡 实时水位抓取完成：A股/宏观 ${Object.keys(markets).length} 项 · 加密 ${Object.keys(crypto).length} 项 · ` +
-    `情绪 ${sentiment?.value ?? '--'} · 跨市场快讯 ${cnFlash.length} 条（命中传导 ${flashMatched}） · ` +
-    `官方公告 ${headlines.length} 条（命中传导 ${headMatched}）`
+    `📡 实时水位抓取完成：A股/宏观 ${Object.keys(markets).length} 项（成交额 ${markets.cnTurnover?.label || '--'}） · ` +
+    `加密 ${Object.keys(crypto).length} 项 · 情绪 ${sentiment?.value ?? '--'} · ` +
+    `跨市场快讯 ${cnFlash.length} 条（命中 ${flashMatched}） · 官方公告 ${headlines.length} 条（命中 ${headMatched}） · ` +
+    `14日归档 ${archive.items.length} 条（7日热题 ${archive.themeTrends7d.length}）`
   );
 }
 

@@ -6,6 +6,7 @@ const EVENTS_PATH = path.join(ROOT, 'data', 'events.json');
 const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
 const NOTES_PATH = path.join(ROOT, 'data', 'shared_notes.json');
 const TAXONOMY_PATH = path.join(ROOT, 'data', 'news_taxonomy.json');
+const ARCHIVE_PATH = path.join(ROOT, 'data', 'news_archive.json');
 
 const VALID_STATUS = new Set(['done', 'confirmed', 'habit', 'statutory']);
 const VALID_CATEGORY = new Set(['macro', 'policy', 'tech', 'crypto', 'cycle']);
@@ -213,6 +214,24 @@ for (const [label, filePath] of [['live_pulse.json', LIVE_PATH], ['shared_notes.
       if (!obj || typeof obj !== 'object') fail(`${label} 必须是 JSON 对象`);
       if (label === 'live_pulse.json') {
         if (obj.schemaVersion !== 2) fail(`live_pulse.json schemaVersion 必须保持为 2`);
+        if (obj.markets?.cnTurnover !== undefined) {
+          const tv = obj.markets.cnTurnover;
+          if (!tv || typeof tv !== 'object' || !Number.isFinite(tv.price) || tv.price <= 0 || typeof tv.label !== 'string' || !tv.label.trim()) {
+            fail('live_pulse.markets.cnTurnover 结构非法');
+          }
+        }
+        if (obj.dailyBrief !== undefined) {
+          const db = obj.dailyBrief;
+          if (!db || typeof db !== 'object') {
+            fail('live_pulse.dailyBrief 必须是对象');
+          } else {
+            for (const k of ['date', 'regime', 'waterline', 'monthlyAlert']) {
+              checkNonEmptyStr(db[k], `live_pulse.dailyBrief.${k}`);
+            }
+            if (!Array.isArray(db.hotThemes)) fail('live_pulse.dailyBrief.hotThemes 必须是数组');
+            if (!Array.isArray(db.next7dEvents)) fail('live_pulse.dailyBrief.next7dEvents 必须是数组');
+          }
+        }
         if (Array.isArray(obj.cnFlash)) {
           obj.cnFlash.forEach((it, idx) => validateImpact(it?.impact, `live_pulse.cnFlash[${idx}]`));
         }
@@ -226,12 +245,34 @@ for (const [label, filePath] of [['live_pulse.json', LIVE_PATH], ['shared_notes.
   }
 }
 
+let archiveCount = 0;
+if (fs.existsSync(ARCHIVE_PATH)) {
+  try {
+    const ar = JSON.parse(fs.readFileSync(ARCHIVE_PATH, 'utf8'));
+    if (ar?.schemaVersion !== 1) fail('news_archive.json schemaVersion 必须为 1');
+    if (!Array.isArray(ar?.items)) fail('news_archive.json items 必须是数组');
+    else {
+      archiveCount = ar.items.length;
+      if (ar.items.length > 220) fail(`news_archive.json items (${ar.items.length}) 超过上限 220`);
+      ar.items.forEach((it, idx) => {
+        checkNonEmptyStr(it?.id, `news_archive.items[${idx}].id`);
+        if (!isValidDateStr(it?.date)) fail(`news_archive.items[${idx}].date "${it?.date}" 非法`);
+        checkNonEmptyStr(it?.text, `news_archive.items[${idx}].text`);
+        validateImpact(it?.impact, `news_archive.items[${idx}]`);
+      });
+    }
+    if (!Array.isArray(ar?.themeTrends7d)) fail('news_archive.json themeTrends7d 必须是数组');
+  } catch (err) {
+    fail(`news_archive.json 解析失败: ${err.message}`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`❌ 数据校验失败（共 ${errors.length} 处错误）：`);
   errors.slice(0, 25).forEach(e => console.error('  -', e));
   process.exit(1);
 }
 
-const reviewed = data.events.filter(ev => ev.status === 'done');
-console.log(`事后复盘覆盖 ${reviewed.filter(ev => ev.postmortem).length}/${reviewed.length}`);
-console.log(`✅ 校验通过：${data.events.length} 条深度事件 + 12 个月度规律 + ${taxonomyCount} 条新闻主题图谱 + 实时数据全部合法。`);
+const pmCount = (data.events || []).filter(e => e.status === 'done' && e.postmortem).length;
+const doneTotal = (data.events || []).filter(e => e.status === 'done').length;
+console.log(`✅ 校验通过：${data.events.length} 条深度事件（已复盘 ${pmCount}/${doneTotal}） + 12 个月度规律 + ${taxonomyCount} 条新闻主题图谱 + ${archiveCount} 条归档快讯 + 实时数据全部合法。`);

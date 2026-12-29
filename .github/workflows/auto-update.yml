@@ -50,14 +50,14 @@ jobs:
       - name: Commit and push if data changed
         id: commit
         run: |
-          if git diff --quiet data/; then
+          if [ -z "$(git status --porcelain data/)" ]; then
             echo "No data changes detected."
             echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json data/live_pulse.json data/shared_notes.json
+          git add data/events.json data/live_pulse.json data/shared_notes.json data/news_archive.json
           BJ_TIME=$(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M')
           git commit -m "chore(data): auto update market pulse, flash & notes (${BJ_TIME} CST)"
           git push

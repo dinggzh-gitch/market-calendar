@@ -1121,7 +1121,106 @@
       line-height: 1.5;
     }
 
+    /* Daily 3-Min Brief Strip */
+    .brief-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 9px 12px;
+      margin-bottom: 12px;
+    }
+    .brief-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brief-summary-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      overflow: hidden;
+    }
+    .brief-regime-text {
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .brief-hot-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--ink-muted);
+    }
+    .brief-body {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .brief-body.open { display: grid; }
+    .brief-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+    .brief-card-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .brief-ev-link {
+      display: block;
+      width: 100%;
+      text-align: left;
+      border: none;
+      background: transparent;
+      padding: 3px 0;
+      color: var(--ink);
+      font-size: 12.2px;
+      cursor: pointer;
+    }
+    .brief-ev-link:hover { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; }
+
+    /* 7-Day Theme Persistence Bar */
+    .trends-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 9px 12px;
+      margin-bottom: 12px;
+    }
+    .trends-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+    }
+    .trends-list {
+      display: none;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .trends-list.open { display: flex; }
+
     @media (max-width: 1040px) {
+      .brief-body.open { grid-template-columns: 1fr; }
       .workspace { grid-template-columns: 1fr; }
       .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .grid-2 { grid-template-columns: 1fr; }
@@ -1143,6 +1242,8 @@
     }
 
     @media (max-width: 640px) {
+      .brief-summary-line { flex: 1 0 100%; }
+      .brief-regime-text { white-space: normal; }
       .container { padding: 12px; }
       .topbar-inner { padding: 10px 12px 0; }
       .brand-title { font-size: 13.8px; gap: 6px; }
@@ -1273,6 +1374,22 @@
       <div class="flash-top-bar" id="flashTopBar" style="display:none;"></div>
       <div class="feed-drawer" id="flashDrawer"></div>
       <div class="feed-drawer" id="headlinesDrawer"></div>
+    </div>
+
+    <!-- Collapsible Daily 3-Min Brief -->
+    <div class="brief-bar" id="dailyBriefBar" style="display:none;">
+      <div class="brief-head">
+        <div class="brief-summary-line">
+          <span class="badge badge-cycle" style="flex-shrink:0;">今日简报</span>
+          <span class="brief-regime-text" id="briefRegimeText">--</span>
+          <span class="brief-hot-text mobile-hide" id="briefHotLine"></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+          <button class="btn btn-sm" id="toggleBriefBtn" aria-expanded="false" style="min-height:26px;padding:2px 9px;font-size:11.5px;">展开详情</button>
+          <button class="btn btn-sm btn-primary" id="copyBriefBtn" style="min-height:26px;padding:2px 9px;font-size:11.5px;">复制简报发微信</button>
+        </div>
+      </div>
+      <div class="brief-body" id="briefBodyGrid"></div>
     </div>
 
     <div class="radar-strip" id="radarStrip" aria-label="近期临近催化倒计时"></div>
@@ -1572,13 +1689,25 @@
         </div>
         <div class="chip-group" id="newsSourceChips">
           <span class="chip-label">来源</span>
-          <button class="chip active" data-ns="all">全部来源</button>
+          <button class="chip active" data-ns="all">实时 48h</button>
           <button class="chip" data-ns="cn">中文财经快讯</button>
           <button class="chip" data-ns="crypto">加密行业资讯</button>
           <button class="chip" data-ns="official">央行与交易所公告</button>
+          <button class="chip" data-ns="archive7d">近 7 日高信号归档</button>
         </div>
         <div class="chip-group" id="newsThemeChips"></div>
       </div>
+    </div>
+
+    <div class="trends-bar" id="newsTrendsBar" style="display:none;">
+      <div class="trends-head">
+        <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+          <span class="badge badge-policy" style="flex-shrink:0;">7 日主线热度</span>
+          <span style="font-size:12px;color:var(--ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" id="newsTrendsPreview">按连续发酵天数与命中频次排序</span>
+        </div>
+        <button class="btn btn-sm" id="toggleTrendsBtn" aria-expanded="false" style="min-height:24px;padding:2px 9px;font-size:11.5px;flex-shrink:0;">展开排行</button>
+      </div>
+      <div class="trends-list" id="newsTrendsList"></div>
     </div>
 
     <div class="workspace">
@@ -2202,6 +2331,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
 
   let flashFilter = 'all';
   let NEWS_TAXONOMY = null;
+  let NEWS_ARCHIVE = null;
   const newsState = {
     search: '',
     market: 'all',
@@ -2278,6 +2408,27 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       seenIds.add(id);
       return id;
     };
+    if (newsState.source === 'archive7d' && Array.isArray(NEWS_ARCHIVE?.items)) {
+      const todayMs = Date.parse(`${TODAY_ISO}T00:00:00+08:00`);
+      NEWS_ARCHIVE.items.forEach((it, idx) => {
+        const itMs = Date.parse(`${it.date || TODAY_ISO}T00:00:00+08:00`);
+        const ageDays = Number.isFinite(itMs) ? Math.round((todayMs - itMs) / 86400000) : 0;
+        if (ageDays > 7 || ageDays < -1) return;
+        list.push({
+          id: it.id || stableId('ar', it.text, idx),
+          kind: 'archive7d',
+          time: it.time || it.date || '--',
+          sortKey: `${it.date || '0000-00-00'} ${it.time || ''}`,
+          text: it.text || '',
+          link: it.link || '',
+          source: it.source || '归档',
+          ashare: !!it.impact?.markets?.includes('A股'),
+          important: true,
+          impact: it.impact || { matched: false, markets: [], themes: [], concepts: [], direction: '中性观察', targets: { aShare: [], usStock: [], crypto: [] }, analysis: '', relatedEventIds: [] }
+        });
+      });
+      return list;
+    }
     (LIVE_PULSE?.cnFlash || []).forEach((f, idx) => {
       const fg = f.feedGroup || (/加密|Cointelegraph|Decrypt|CoinDesk/i.test(f.source || '') ? 'crypto' : 'cn');
       list.push({
@@ -2628,7 +2779,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     document.getElementById('newsTabCount').textContent = allItems.length;
     document.getElementById('newsMatchedBadge').textContent = `已出传导分析 ${matchedTotal} / ${allItems.length}`;
 
-    // Build dynamic hot theme chips (top 8 by frequency)
+    // Build dynamic hot theme chips (top 6 by frequency)
     const themeCounts = new Map();
     allItems.forEach(it => {
       if (it.impact?.matched) {
@@ -2645,6 +2796,39 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         topThemes.map(([t, c]) => `<button class="chip ${newsState.theme === t ? 'active' : ''}" data-nt="${esc(t)}">${esc(t)} (${c})</button>`).join('');
     } else {
       themeBar.style.display = 'none';
+    }
+
+    // 7-day rolling theme persistence bar (from asynchronously loaded news_archive.json)
+    const trendsBar = document.getElementById('newsTrendsBar');
+    const trends = NEWS_ARCHIVE?.themeTrends7d || [];
+    if (trends.length) {
+      trendsBar.style.display = '';
+      const top1 = trends[0];
+      document.getElementById('newsTrendsPreview').textContent =
+        `最热：${top1.name}（连续 ${top1.activeDays} 天 / ${top1.count} 次 · ${top1.bias}）`;
+      const biasCls = b => b.includes('多') ? 'dir-bull' : b.includes('空') ? 'dir-bear' : b.includes('分化') ? 'dir-mixed' : 'dir-neutral';
+      const tList = document.getElementById('newsTrendsList');
+      tList.innerHTML = trends.slice(0, 6).map(t => `
+        <button class="chip ${newsState.theme === t.name ? 'active' : ''}" data-trend-theme="${esc(t.name)}" style="min-height:28px;gap:6px;">
+          <span>${esc(t.name)}</span>
+          <span class="mono" style="opacity:0.75;">${t.activeDays}天/${t.count}次</span>
+          <span class="badge ${biasCls(t.bias)}" style="padding:0 5px;font-size:10.5px;">${esc(t.bias.slice(0, 2))}</span>
+        </button>
+      `).join('');
+      tList.querySelectorAll('[data-trend-theme]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const tName = btn.dataset.trendTheme;
+          newsState.theme = newsState.theme === tName ? 'all' : tName;
+          // Switch to 7-day archive so user immediately sees all cross-day hits
+          if (newsState.theme !== 'all' && Array.isArray(NEWS_ARCHIVE?.items) && NEWS_ARCHIVE.items.length) {
+            newsState.source = 'archive7d';
+            document.querySelectorAll('#newsSourceChips .chip').forEach(c => c.classList.toggle('active', c.dataset.ns === 'archive7d'));
+          }
+          renderNewsRadar();
+        });
+      });
+    } else {
+      trendsBar.style.display = 'none';
     }
 
     const filtered = getFilteredNews(allItems);
@@ -2709,7 +2893,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     }
 
     const orderList = [
-      ['markets', 'sh', ''], ['markets', 'kc50', ''], ['markets', 'cyb', ''], ['markets', 'hstech', ''],
+      ['markets', 'sh', ''], ['markets', 'cnTurnover', ''], ['markets', 'kc50', ''], ['markets', 'cyb', ''], ['markets', 'hstech', ''],
       ['markets', 'nasdaq', ''], ['markets', 'sp500', ''],
       ['crypto', 'btc', '$'], ['crypto', 'eth', '$'],
       ['markets', 'gold', ''], ['markets', 'us10y', ''], ['markets', 'usdjpy', ''], ['markets', 'dxy', ''],
@@ -2717,10 +2901,23 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
     ];
     const items = [];
     for (const [grp, k, prefix] of orderList) {
-      if (LIVE_PULSE[grp]?.[k]) items.push({ ...LIVE_PULSE[grp][k], prefix });
+      if (LIVE_PULSE[grp]?.[k]) items.push({ key: k, ...LIVE_PULSE[grp][k], prefix });
     }
 
     document.getElementById('pulseTickers').innerHTML = items.map(it => {
+      if (it.key === 'cnTurnover') {
+        const tag = it.intraday ? '盘中累加' : (it.price >= 15000 ? '放量活跃' : it.price >= 10000 ? '常规水位' : '缩量偏冷');
+        const cls = it.intraday ? 'chg-flat' : (it.price >= 15000 ? 'chg-up' : it.price < 10000 ? 'chg-down' : 'chg-flat');
+        return `
+          <div class="ticker-pill">
+            <span class="ticker-name">${esc(it.name)}</span>
+            <div class="ticker-val-row mono">
+              <span class="ticker-price">${esc(it.label || `${it.price}亿`)}</span>
+              <span class="ticker-chg ${cls}">${tag}</span>
+            </div>
+          </div>
+        `;
+      }
       const chg = Number(it.changePct || 0);
       const cls = chg > 0 ? 'chg-up' : chg < 0 ? 'chg-down' : 'chg-flat';
       const sign = chg > 0 ? '+' : '';
@@ -2736,6 +2933,7 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       `;
     }).join('');
 
+    renderDailyBrief();
     renderFlashDrawer();
 
     const heads = LIVE_PULSE.headlines || [];
@@ -2749,6 +2947,78 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
         `).join('')
       : '<div style="font-size:12px;color:var(--ink-muted);">暂无最新官方动态</div>';
   };
+
+  // Daily 3-min Brief Strip + WeChat plain-text copy
+  const renderDailyBrief = () => {
+    const bar = document.getElementById('dailyBriefBar');
+    const db = LIVE_PULSE?.dailyBrief;
+    if (!db) { bar.style.display = 'none'; return; }
+    bar.style.display = '';
+    document.getElementById('briefRegimeText').textContent = db.regime || '';
+    const topHot = (db.hotThemes || []).slice(0, 2).map(t => `${t.name}(${t.count})`).join(' · ');
+    document.getElementById('briefHotLine').textContent = topHot ? `· 热题：${topHot}` : '';
+
+    const hotHtml = (db.hotThemes || []).length
+      ? db.hotThemes.map(t => `<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;padding:2px 0;"><span>${esc(t.name)}</span><span class="badge ${t.bias.includes('多') ? 'dir-bull' : t.bias.includes('空') ? 'dir-bear' : t.bias.includes('分化') ? 'dir-mixed' : 'dir-neutral'}" style="flex-shrink:0;">${esc(t.bias.slice(0,2))} ${t.count}</span></div>`).join('')
+      : '<div style="color:var(--ink-muted);">暂无显著发酵主线</div>';
+    const evHtml = (db.next7dEvents || []).length
+      ? db.next7dEvents.map(ev => `<button class="brief-ev-link" data-brief-ev="${esc(ev.id)}"><span class="mono" style="color:var(--ink-muted);margin-right:6px;">${esc(ev.date.slice(5))}</span>${esc(ev.title)}</button>`).join('')
+      : '<div style="color:var(--ink-muted);">未来 7 天暂无重磅排期</div>';
+
+    const grid = document.getElementById('briefBodyGrid');
+    grid.innerHTML = `
+      <div class="brief-card">
+        <div class="brief-card-title">跨市场水温与风险锚</div>
+        <div>${esc(db.waterline || '')}</div>
+        <div style="margin-top:6px;font-size:11.8px;color:var(--ink-muted);">${esc(db.monthlyAlert || '')}</div>
+      </div>
+      <div class="brief-card">
+        <div class="brief-card-title">今日发酵主线（按快讯命中）</div>
+        ${hotHtml}
+      </div>
+      <div class="brief-card">
+        <div class="brief-card-title">近期必盯日程（点击直达）</div>
+        ${evHtml}
+      </div>
+    `;
+    grid.querySelectorAll('[data-brief-ev]').forEach(btn => {
+      btn.addEventListener('click', () => jumpToCalendarEvent(btn.dataset.briefEv));
+    });
+  };
+
+  document.getElementById('toggleBriefBtn').addEventListener('click', e => {
+    const body = document.getElementById('briefBodyGrid');
+    const open = body.classList.toggle('open');
+    e.currentTarget.setAttribute('aria-expanded', String(open));
+    e.currentTarget.textContent = open ? '收起简报' : '展开详情';
+  });
+
+  document.getElementById('copyBriefBtn').addEventListener('click', async () => {
+    const db = LIVE_PULSE?.dailyBrief;
+    if (!db) return;
+    const mk = LIVE_PULSE?.markets || {};
+    const cr = LIVE_PULSE?.crypto || {};
+    const fmt = (it, pre = '') => it ? `${it.name} ${pre}${it.price >= 1000 ? it.price.toLocaleString('en-US', { maximumFractionDigits: 2 }) : it.price} (${it.changePct > 0 ? '+' : ''}${Number(it.changePct || 0).toFixed(2)}%)` : '';
+    const lines = [
+      `【市场 3 分钟简报 · ${db.date}】`,
+      `定调：${db.regime}`,
+      `水位：${db.waterline}`,
+      `点位：${[fmt(mk.sh), fmt(mk.cyb), fmt(mk.nasdaq), fmt(cr.btc, '$'), fmt(cr.eth, '$')].filter(Boolean).join(' | ')}`,
+      (db.hotThemes || []).length ? `热题：${db.hotThemes.map(t => `${t.name}(${t.count}条·${t.bias})`).join('；')}` : '',
+      (db.next7dEvents || []).length ? `日程：${db.next7dEvents.map(e => `${e.date.slice(5)} ${e.title}`).join('；')}` : '',
+      `提醒：${db.monthlyAlert}`,
+      `详情：${location.origin}${location.pathname}`
+    ].filter(Boolean);
+    await copyText(lines.join('\n'));
+    showToast('今日 3 分钟简报已复制，可直接粘贴发微信！');
+  });
+
+  document.getElementById('toggleTrendsBtn').addEventListener('click', e => {
+    const list = document.getElementById('newsTrendsList');
+    const open = list.classList.toggle('open');
+    e.currentTarget.setAttribute('aria-expanded', String(open));
+    e.currentTarget.textContent = open ? '收起排行' : '展开排行';
+  });
 
   document.getElementById('toggleFlashBtn').addEventListener('click', e => {
     const f = document.getElementById('flashDrawer');
@@ -4236,7 +4506,15 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
       updateStorageStats();
       handleUrlHash();
 
-      // Background non-blocking sync: cloud friend notes + real-time crypto/WSCN flash
+      // Background non-blocking sync: 14d news archive + cloud friend notes + real-time crypto/WSCN flash
+      fetch(`./data/news_archive.json${bust}`, { cache: 'no-cache' })
+        .then(r => r.ok ? r.json() : null)
+        .then(ar => {
+          if (ar && Array.isArray(ar.items)) {
+            NEWS_ARCHIVE = ar;
+            renderNewsRadar();
+          }
+        }).catch(() => {});
       fetchCloudNotes(false).then(() => {
         renderSharedNotesForSelected();
         renderList();
