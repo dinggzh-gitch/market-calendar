@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T08:25:59+08:00",
+  "updatedAt": "2026-12-29T08:36:51+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -40,14 +40,14 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3614.9,
-      "changePct": 0.33,
+      "price": 3616.4,
+      "changePct": 0.37,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.6,
-      "changePct": -0.05,
+      "price": 162.57,
+      "changePct": -0.07,
       "source": "Yahoo"
     },
     "dxy": {
@@ -66,20 +66,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 48950,
-      "changePct": -0.56,
+      "price": 49022,
+      "changePct": -0.18,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1572.54,
-      "changePct": -0.33,
+      "price": 1573.65,
+      "changePct": -0.02,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.83,
-      "changePct": 0.2,
+      "price": 59.86,
+      "changePct": 0.46,
       "source": "CoinGecko"
     }
   },
@@ -89,6 +89,238 @@
     "rawLabel": "Extreme Fear"
   },
   "cnFlash": [
+    {
+      "time": "12-29 08:34",
+      "text": "日本日经225指数日内涨幅扩大至1%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfuexn9795840.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-29 08:34",
+      "text": "日经225指数涨幅扩大至1%。",
+      "link": "https://wallstreetcn.com/livenews/3222110",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-29 08:34",
+      "text": "德国2026年出口武器装备总额创新高",
+      "link": "https://wallstreetcn.com/livenews/3222109",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-29 08:33",
+      "text": "【美军参联会主席：美军战机仍空中待命】28日，美军参谋长联席会议主席凯恩在新闻发布会上说，美军战机仍在空中待命，随时准备根据需要对古巴采取行动。凯恩称，美军从27日下午开始进行部署。在美国总统特朗普下令前，各类舰船、飞行器、武器装备及人员已完成集结和打击准备。美东时间28日凌晨，特朗普下达命令，要…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrs5772961.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-29 08:33",
+      "text": "中国三迪控股有限公司在香港暂停交易。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrp4870718.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-29 08:33",
+      "text": "【中国银河证券：AI4S/AIDD重构新药研发范式，看好两大投资主线】中国银河证券研报指出，AI4S/AIDD重构新药研发范式，湿实验验证瓶颈为上游生命科学供应链与CXO行业带来明确增量，看好两大投资主线：1. 生命科学上游试剂与服务，受益AI带来高通量表达、合成、检测需求爆发。2. 一体化CRD…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrq9925506.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "创新药、CXO 与医药出海"
+        ],
+        "concepts": [
+          "BD出海授权",
+          "ADC与双抗",
+          "GLP-1减肥药",
+          "医保谈判",
+          "CXO订单"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "恒瑞医药",
+            "药明康德",
+            "百济神州",
+            "创新药ETF",
+            "恒生医药ETF"
+          ],
+          "usStock": [
+            "LLY",
+            "NVO",
+            "XBI"
+          ],
+          "crypto": []
+        },
+        "analysis": "医药行业常规进展，持续跟踪 JPM 大会合作签约与医保支付政策动向。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-jpm"
+        ]
+      }
+    },
+    {
+      "time": "12-29 08:26",
+      "text": "【昨日ETF资金整体净流入237.56亿元】2026年12月28日，ETF资金整体净流入237.56亿元，股票型净流入188.01亿元，宽基型净流入204.75亿元。当日ETF资金净流入榜单排名前3依次为：嘉实中证500ETF（159922）净流入69.05亿元，易方达创业板ETF（159915）…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyru1394483.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-29 08:26",
+      "text": "单抗类生物药集采今日合肥开标：涉15个品规，近30家企业角逐超300亿元市场",
+      "link": "https://wallstreetcn.com/livenews/3222108",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·A股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "创新药、CXO 与医药出海"
+        ],
+        "concepts": [
+          "BD出海授权",
+          "ADC与双抗",
+          "GLP-1减肥药",
+          "医保谈判",
+          "CXO订单"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "恒瑞医药",
+            "药明康德",
+            "百济神州",
+            "创新药ETF",
+            "恒生医药ETF"
+          ],
+          "usStock": [
+            "LLY",
+            "NVO",
+            "XBI"
+          ],
+          "crypto": []
+        },
+        "analysis": "医药行业常规进展，持续跟踪 JPM 大会合作签约与医保支付政策动向。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-jpm"
+        ]
+      }
+    },
     {
       "time": "12-29 08:25",
       "text": "【日本日经225指数上涨0.7% 受美国对古巴的打击不会升级的预期提振】日经指数上涨0.7%，至60,358.74点，市场期待美国对古巴的打击不会升级为更大规模的冲突。美国总统特朗普表示，他预计不会再发动打击，但如果古巴试图报复，情况可能会改变。投行Jefferies的可持续发展与转型战略团队在评…",
@@ -301,6 +533,51 @@
     },
     {
       "time": "12-29 08:20",
+      "text": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": false,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "以太坊主网升级、质押与 L2 生态"
+        ],
+        "concepts": [
+          "Glamsterdam升级",
+          "ETH现货ETF质押",
+          "Layer2扩容",
+          "DeFi生态",
+          "Gas费优化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "ETHA",
+            "COIN"
+          ],
+          "crypto": [
+            "ETH",
+            "AAVE",
+            "ARB",
+            "OP",
+            "LDO"
+          ]
+        },
+        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-eth-glamsterdam"
+        ]
+      }
+    },
+    {
+      "time": "12-29 08:20",
       "text": "【独家丨橡鹿机器人获数亿元新融资，年内融资额超1亿美元 】新浪科技独家获悉，烹饪机器人龙头北京橡鹿科技有限公司（简称：橡鹿机器人）目前已接近完成新一轮数亿元融资，这是该公司7个月内获得的第二笔融资，年内融资总计超1亿美元。 今年4月，橡鹿机器人宣布完成3亿元新融资，获得源码资本、IDG资本、腾讯、…",
       "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrq9916503.shtml",
       "ashare": false,
@@ -393,29 +670,6 @@
       }
     },
     {
-      "time": "12-29 08:15",
-      "text": "【理想汽车：建议向李想授出购股权，以认购合共1.03亿股A类普通股】理想汽车在港交所公告，建议采纳2027年首次公开发售后员工股份激励计划、计划授权限额及服务提供者分项限额以及建议向李想授出购股权。于12月28日，董事会议决向公司董事长、执行董事、首席执行官及公司主要股东李想有条件授出购股权，以认…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrs5759740.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
       "time": "12-29 08:14",
       "text": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
       "link": "https://wallstreetcn.com/livenews/3222106",
@@ -459,169 +713,6 @@
           "2027-03-lianghui",
           "2026-12-cewc"
         ]
-      }
-    },
-    {
-      "time": "12-29 08:13",
-      "text": "【中金公司：入境消费扩容与本土龙头出海有望形成长期共振】中金公司研报指出，近期，“China Haul”（中国购物开箱）在海外社媒走红，从潮玩、美妆服饰到智能硬件，中国品牌正成为全球消费者的主动选择。全球对华认知正由“世界工厂”转向创新产品与生活方式输出地，中国消费产业迈入品牌全球化新阶段，入境消…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrq9911568.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "券商并购",
-          "成交额放大",
-          "两融杠杆",
-          "主动ETF",
-          "平准与稳市机制"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中金公司",
-            "东方财富",
-            "中信证券",
-            "同花顺",
-            "证券ETF",
-            "金融科技ETF"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
-        "relatedEventIds": [
-          "2027-01-earnings-preview",
-          "2027-02-cny-goat"
-        ]
-      }
-    },
-    {
-      "time": "12-29 08:13",
-      "text": "日本东京电子股价上涨3%，LASERTEC 股价上涨 5.3%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyru1384201.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-29 08:11",
-      "text": "【美国国防部将长鑫存储移出“中国军方企业”名单】当地时间12月28日，美国国防部发布公告，决定将中国存储芯片制造商长鑫存储移出“中国军方企业”名单。美国国防部同时表示，不排除基于其他或补充理由重新将该公司列入名单。中方多次就美方无理打压中企作出表态。今年6月，中国外交部发言人在例行记者会上表示，中…",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrp4854475.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "国产芯片、半导体设备与自主可控"
-        ],
-        "concepts": [
-          "先进制程",
-          "光刻机",
-          "半导体设备材料",
-          "存储芯片",
-          "先进封装",
-          "国产替代"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "海光信息",
-            "寒武纪",
-            "兆易创新",
-            "半导体ETF"
-          ],
-          "usStock": [
-            "ASML",
-            "TSM",
-            "AMAT",
-            "MU",
-            "SOXX"
-          ],
-          "crypto": []
-        },
-        "analysis": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。",
-        "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-29 08:11",
-      "text": "30年期日本国债收益率上升1.5个基点，至4.045%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyru1382680.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-29 08:10",
-      "text": "2年期日本国债收益率上升0.5个基点，至1.9%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkftyrs5756239.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
       }
     },
     {
@@ -722,30 +813,7 @@
       "link": "https://wallstreetcn.com/livenews/3222101",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-29 07:52",
-      "text": "日经225指数期货在早盘交易中上涨1.1%。",
-      "link": "https://wallstreetcn.com/livenews/3222100",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -1005,51 +1073,6 @@
         },
         "analysis": "",
         "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-29 03:40",
-      "text": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": true,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "加密"
-        ],
-        "themes": [
-          "以太坊主网升级、质押与 L2 生态"
-        ],
-        "concepts": [
-          "Glamsterdam升级",
-          "ETH现货ETF质押",
-          "Layer2扩容",
-          "DeFi生态",
-          "Gas费优化"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [
-            "ETHA",
-            "COIN"
-          ],
-          "crypto": [
-            "ETH",
-            "ARB",
-            "OP",
-            "LDO",
-            "AAVE"
-          ]
-        },
-        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
-        "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-eth-glamsterdam"
-        ]
       }
     },
     {
@@ -1513,51 +1536,6 @@
       }
     },
     {
-      "title": "上交所党委传达学习贯彻中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
-      "date": "2026-12-16",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "中国财政扩张与重大政策会议",
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "特别国债",
-          "投资于人",
-          "扩内需",
-          "政治局会议",
-          "经济工作会议",
-          "化债"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "沪深300ETF",
-            "消费ETF",
-            "美的集团",
-            "海尔智家",
-            "东方财富",
-            "中信证券"
-          ],
-          "usStock": [
-            "FXI",
-            "KWEB"
-          ],
-          "crypto": []
-        },
-        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。 同步留意「券商、互金、并购重组与资本市场改革」跨线联动。",
-        "relatedEventIds": [
-          "2027-03-lianghui",
-          "2026-12-cewc"
-        ]
-      }
-    },
-    {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
       "date": "2026-12-16",
@@ -1603,49 +1581,6 @@
         "relatedEventIds": [
           "2027-01-fomc",
           "2027-03-fomc-boj-ecb"
-        ]
-      }
-    },
-    {
-      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261214_10840815.shtml",
-      "date": "2026-12-14",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "中国财政扩张与重大政策会议"
-        ],
-        "concepts": [
-          "特别国债",
-          "投资于人",
-          "扩内需",
-          "政治局会议",
-          "经济工作会议",
-          "化债"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "沪深300ETF",
-            "消费ETF",
-            "美的集团",
-            "海尔智家",
-            "东方财富"
-          ],
-          "usStock": [
-            "FXI",
-            "KWEB"
-          ],
-          "crypto": []
-        },
-        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。",
-        "relatedEventIds": [
-          "2027-03-lianghui",
-          "2026-12-cewc"
         ]
       }
     },
@@ -1748,45 +1683,6 @@
       }
     },
     {
-      "title": "上交所召开市场专家座谈会",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261209_10840403.shtml",
-      "date": "2026-12-09",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "券商并购",
-          "成交额放大",
-          "两融杠杆",
-          "主动ETF",
-          "平准与稳市机制"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "东方财富",
-            "中信证券",
-            "同花顺",
-            "证券ETF",
-            "金融科技ETF"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
-        "relatedEventIds": [
-          "2027-01-earnings-preview",
-          "2027-02-cny-goat"
-        ]
-      }
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-25",
@@ -1832,45 +1728,6 @@
         "relatedEventIds": [
           "2027-01-fomc",
           "2027-03-fomc-boj-ecb"
-        ]
-      }
-    },
-    {
-      "title": "首批主动ETF在上交所上市",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261123_10838703.shtml",
-      "date": "2026-11-23",
-      "source": "上交所要闻",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "券商并购",
-          "成交额放大",
-          "两融杠杆",
-          "主动ETF",
-          "平准与稳市机制"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "东方财富",
-            "中信证券",
-            "同花顺",
-            "证券ETF",
-            "金融科技ETF"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
-        "relatedEventIds": [
-          "2027-01-earnings-preview",
-          "2027-02-cny-goat"
         ]
       }
     }
