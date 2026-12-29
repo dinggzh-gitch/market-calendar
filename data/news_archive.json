@@ -1,8 +1,220 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:11:45+08:00",
+  "updatedAt": "2026-12-30T07:03:53+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-港股跨年行情关注度升温机构建议均衡配",
+      "date": "2026-12-30",
+      "time": "12-30 07:02",
+      "source": "新浪7×24",
+      "text": "【港股跨年行情关注度升温 机构建议均衡配置】近期，港股主要股指震荡反弹，市场风险偏好有所修复。适逢年底，投资者对于港股能否迎来跨年行情的关注度也在升温。业内人士认为，港股凭借较低的估值与外资仓位、整体盈利状况边际企稳以及特色资产优势，有望成为中国资产修复的先行者。但就短期而言，跨年行情更可能呈现区…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9475716.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "基本面消费动销与短线情绪暗线交织，优先选择有产业主线做底、生肖/节日做加分项的双逻辑标的。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-2026年券业监管“双罚制”持续加码",
+      "date": "2026-12-30",
+      "time": "12-30 06:33",
+      "source": "新浪7×24",
+      "text": "【2026年券业监管：“双罚制”持续加码，从严叩问合规成色】2026年，证券行业延续严监管基调。易董数据显示，截至12月29日，今年以来监管部门向券商下发监管函和行政处罚决定书368份，涉及62家券商，监管频次保持高位运行。发现，全年监管穿透经纪、投行、两融等核心业务条线，处罚事由更细化、整治靶向…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqs5306240.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "监管严查违规杠杆或市场持续缩量会压制券商经纪与自营弹性，板块易回归箱体震荡。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-机构扎堆布局港股产品红利与科技方向受",
+      "date": "2026-12-30",
+      "time": "12-30 06:23",
+      "source": "见闻·全球",
+      "text": "机构扎堆布局港股产品，红利与科技方向受青睐",
+      "link": "https://wallstreetcn.com/livenews/3222854",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "红利高股息、银行与保险防守链"
+        ],
+        "concepts": [
+          "高股息红利",
+          "国有大行",
+          "险资举牌",
+          "市值管理",
+          "长债收益率下行"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "长江电力",
+            "中国神华",
+            "工商银行",
+            "中国平安",
+            "红利低波ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "高股息板块稳健运行，关注年报分红预案与 10Y 国债收益率走势。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "id": "fl-两家比利时财富管理银行在遭遇网络安全",
+      "date": "2026-12-30",
+      "time": "12-30 06:18",
+      "source": "见闻·全球",
+      "text": "两家比利时财富管理银行在遭遇网络安全威胁后，已暂时关闭其官方网站和手机应用程序，客户无法通过线上渠道访问账户。相关安全检查仍在进行中。（布鲁塞尔时报）",
+      "link": "https://wallstreetcn.com/livenews/3222851",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-strategyadds2500bt",
+      "date": "2026-12-30",
+      "time": "12-30 06:12",
+      "source": "Cointelegraph",
+      "text": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
     {
       "id": "fl-纽约与新泽西港务局通报12月29日1",
       "date": "2026-12-30",
@@ -40,6 +252,53 @@
         "relatedEventIds": [
           "2027-02-cny-goat",
           "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-polygon’s$1tstable",
+      "date": "2026-12-30",
+      "time": "12-30 06:09",
+      "source": "Cointelegraph",
+      "text": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "稳定币、RWA 资产上链与合规支付"
+        ],
+        "concepts": [
+          "美元稳定币",
+          "美债RWA代币化",
+          "链上支付清算",
+          "Circle与Tether"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "四方精创",
+            "拉卡拉"
+          ],
+          "usStock": [
+            "COIN",
+            "BLK",
+            "PYPL"
+          ],
+          "crypto": [
+            "ETH",
+            "LINK",
+            "ONDO",
+            "ENA"
+          ]
+        },
+        "analysis": "稳定币与 RWA 常规进展，关注 USDT/USDC 总市值环比扩张速度。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
         ]
       }
     },
@@ -3646,12 +3905,22 @@
     },
     {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 7,
+      "count": 8,
       "activeDays": 4,
       "bullCount": 1,
       "bearCount": 0,
       "bias": "偏多催化",
-      "latestTitle": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "latestTitle": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "量子科技、密码迁移与网络安全",
+      "count": 7,
+      "activeDays": 3,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "两家比利时财富管理银行在遭遇网络安全威胁后，已暂时关闭其官方网站和手机应用程序，客户无法通过线上渠道访问账户。相关安全检查仍在进行中。（布鲁塞尔时报）",
       "latestDate": "2026-12-30"
     },
     {
@@ -3693,16 +3962,6 @@
       "bias": "分化博弈",
       "latestTitle": "报道：黄仁勋麻烦不断，英伟达对AI市场的掌控开始松动",
       "latestDate": "2026-12-30"
-    },
-    {
-      "name": "量子科技、密码迁移与网络安全",
-      "count": 6,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "印度央行计划收紧网络安全监管",
-      "latestDate": "2026-12-29"
     },
     {
       "name": "关税摩擦、出口管制与地缘冲突",
