@@ -1,8 +1,620 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:04:12+08:00",
+  "updatedAt": "2026-12-29T23:32:34+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-spacex提交lunarlink月",
+      "date": "2026-12-29",
+      "time": "12-29 23:30",
+      "source": "新浪7×24",
+      "text": "【SpaceX提交Lunarlink月球通信网络申请，拟发射605颗卫星搭建月球通信网络】一份新提交的文件显示，SpaceX已向美国联邦通信委员会（FCC）申请许可，发射并运营一套名为Lunarlink的全新月球通信网络，共计605颗卫星。其中288颗卫星将环绕月球运行，为月球表面提供通信服务。其…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfvnte1737058.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-阿根廷将“黄金护照”价格上调至50万",
+      "date": "2026-12-29",
+      "time": "12-29 23:29",
+      "source": "见闻·全球",
+      "text": "阿根廷将“黄金护照”价格上调至50万美元",
+      "link": "https://wallstreetcn.com/livenews/3222728",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-哥伦比亚总统指示相关部门简化获取现有",
+      "date": "2026-12-29",
+      "time": "12-29 23:26",
+      "source": "新浪7×24",
+      "text": "哥伦比亚总统：指示相关部门简化获取现有税收和关税优惠的程序。能源与矿业部必须在最多15天内提交决议草案及实施路线图。国家应致力于让公民生活更便利，而非更复杂。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfvnsy5529030.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "地缘与关税博弈反复拉锯，市场呈典型的「风险资产承压 + 黄金/国产替代对冲走强」双轨格局，避免情绪高点追涨避险品。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-哥伦比亚总统已下令消除阻碍太阳能板、",
+      "date": "2026-12-29",
+      "time": "12-29 23:26",
+      "source": "新浪7×24",
+      "text": "哥伦比亚总统：已下令消除阻碍太阳能板、逆变器、电池及其他光伏发电设备进口的官僚壁垒，这些壁垒使家庭、农场、微型企业和小型企业进口此类设备更加困难且昂贵。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfvnsw9681759.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-印度央行计划收紧网络安全监管",
+      "date": "2026-12-29",
+      "time": "12-29 23:22",
+      "source": "见闻·全球",
+      "text": "印度央行计划收紧网络安全监管",
+      "link": "https://wallstreetcn.com/livenews/3222727",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-现货黄金失守3570美元/盎司日内跌",
+      "date": "2026-12-29",
+      "time": "12-29 23:21",
+      "source": "新浪7×24",
+      "text": "现货黄金失守3570美元/盎司，日内跌0.77%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfvnsw9680442.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-马斯克旗下太空探索公spacex涨幅",
+      "date": "2026-12-29",
+      "time": "12-29 23:20",
+      "source": "见闻·全球",
+      "text": "马斯克旗下太空探索公SpaceX涨幅扩大至2%，刷新日高。",
+      "link": "https://wallstreetcn.com/livenews/3222726",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-spacex股价涨幅扩大至2%创盘中",
+      "date": "2026-12-29",
+      "time": "12-29 23:19",
+      "source": "新浪7×24",
+      "text": "SpaceX股价涨幅扩大至2%，创盘中新高。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfvnte1733630.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-spacex涨幅扩大至1.1%纳斯达",
+      "date": "2026-12-29",
+      "time": "12-29 23:15",
+      "source": "见闻·全球",
+      "text": "Spacex涨幅扩大至1.1%，纳斯达克100指数跌超0.1%，标普跌超0.2%。",
+      "link": "https://wallstreetcn.com/livenews/3222722",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-棕榈油、菜粕、对二甲苯、瓦楞原纸、粳",
+      "date": "2026-12-29",
+      "time": "12-29 23:06",
+      "source": "见闻·全球",
+      "text": "棕榈油、菜粕、对二甲苯、瓦楞原纸、粳米、焦炭夜盘至多收跌0.23%，纯碱、玻璃、热卷、烧碱、乙二醇、螺纹钢、沥青、纸浆至多跌0.62%，甲醇、铁矿石至多跌1.22%，聚丙烯、丙烯、聚乙烯至多跌1.63%，LPG跌2.83%。",
+      "link": "https://wallstreetcn.com/livenews/3222719",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "煤炭、焦煤与钢铁黑色周期",
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "动力煤高股息",
+          "双焦周期",
+          "粗钢压减",
+          "旺季复工",
+          "国际油价",
+          "欧洲天然气"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国神华",
+            "陕西煤业",
+            "盘江股份",
+            "宝钢股份",
+            "煤炭ETF",
+            "中国海油"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM"
+          ],
+          "crypto": []
+        },
+        "analysis": "煤炭与钢铁行业常规库存、产量及煤价动态。 同步留意「原油、天然气与能源化工周期」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-04-politburo-centralbanks"
+        ]
+      }
+    },
+    {
+      "id": "fl-stablecoinsarechan",
+      "date": "2026-12-29",
+      "time": "12-29 23:00",
+      "source": "Cointelegraph",
+      "text": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "稳定币、RWA 资产上链与合规支付"
+        ],
+        "concepts": [
+          "美元稳定币",
+          "美债RWA代币化",
+          "链上支付清算",
+          "Circle与Tether"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "四方精创",
+            "拉卡拉"
+          ],
+          "usStock": [
+            "COIN",
+            "BLK",
+            "PYPL"
+          ],
+          "crypto": [
+            "ETH",
+            "LINK",
+            "ONDO",
+            "ENA"
+          ]
+        },
+        "analysis": "稳定币与 RWA 常规进展，关注 USDT/USDC 总市值环比扩张速度。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
+    {
+      "id": "fl-metaplanetinvestsi",
+      "date": "2026-12-29",
+      "time": "12-29 21:46",
+      "source": "Cointelegraph",
+      "text": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-kazakhstanaddsmine",
+      "date": "2026-12-29",
+      "time": "12-29 20:11",
+      "source": "Cointelegraph",
+      "text": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "现货 ETF 净流入或机构/主权增持强化比特币「机构资产」定价，资金率先推动 BTC 领涨并带动美股加密概念股（MSTR/COIN），随后向 ETH 与主流山寨溢出。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-fomc"
+        ]
+      }
+    },
     {
       "id": "fl-伦敦金属交易所lme铝库存减少500",
       "date": "2026-12-29",
@@ -1962,12 +2574,12 @@
     },
     {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 4,
+      "count": 6,
       "activeDays": 3,
-      "bullCount": 0,
+      "bullCount": 1,
       "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "bias": "偏多催化",
+      "latestTitle": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
       "latestDate": "2026-12-29"
     },
     {
@@ -1982,12 +2594,32 @@
     },
     {
       "name": "量子科技、密码迁移与网络安全",
-      "count": 5,
+      "count": 6,
       "activeDays": 2,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "12月29日，三未信安与腾讯云在深圳签署战略合作协议，共同推进抗量子密码服务。",
+      "latestTitle": "印度央行计划收紧网络安全监管",
+      "latestDate": "2026-12-29"
+    },
+    {
+      "name": "黄金与贵金属避险周期",
+      "count": 3,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "阿根廷将“黄金护照”价格上调至50万美元",
+      "latestDate": "2026-12-29"
+    },
+    {
+      "name": "商业航天、卫星互联网与低空经济",
+      "count": 5,
+      "activeDays": 1,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "【SpaceX提交Lunarlink月球通信网络申请，拟发射605颗卫星搭建月球通信网络】一份新提交的文件显示，SpaceX已向美国联邦通信委员会（FCC）申请",
       "latestDate": "2026-12-29"
     },
     {
@@ -2011,6 +2643,16 @@
       "latestDate": "2026-12-29"
     },
     {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 2,
+      "activeDays": 1,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "哥伦比亚总统：指示相关部门简化获取现有税收和关税优惠的程序。能源与矿业部必须在最多15天内提交决议草案及实施路线图。国家应致力于让公民生活更便利，而非更复杂。",
+      "latestDate": "2026-12-29"
+    },
+    {
       "name": "券商、互金、并购重组与资本市场改革",
       "count": 2,
       "activeDays": 1,
@@ -2018,36 +2660,6 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "近期证监会正在研究推出一批主动ETF联接基金，并在此基础上研究推出第二批主动ETF。（上证报）",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "AI 大模型、Agent 与软件商业化",
-      "count": 2,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "铜铝、稀土与战略有色金属",
-      "count": 1,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "伦敦金属交易所（LME）：铝库存减少500吨，铜库存减少450吨，锌库存减少1450吨，锡库存减少70吨，铅库存减少1525吨，镍库存减少1782吨。",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "商业航天、卫星互联网与低空经济",
-      "count": 1,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "【美股太空概念股盘前普涨】SpaceX涨0.57%，Rocket Lab涨0.91%，Planet Labs涨1.30%，AST SpaceMobile涨1.6",
       "latestDate": "2026-12-29"
     }
   ]

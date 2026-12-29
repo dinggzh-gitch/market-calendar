@@ -8,6 +8,7 @@
     "validate": "node scripts/validate.mjs",
     "maintain": "node scripts/maintain.mjs",
     "fetch-live": "node scripts/fetch-live.mjs",
+    "fetch-cycles": "node scripts/fetch-cycles.mjs",
     "sync-notes": "node scripts/sync-notes.mjs",
     "icons": "node scripts/generate-icons.mjs",
     "update-all": "node scripts/fetch-live.mjs && node scripts/sync-notes.mjs && node scripts/maintain.mjs && node scripts/validate.mjs"

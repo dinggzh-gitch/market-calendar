@@ -57,7 +57,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/events.json data/live_pulse.json data/shared_notes.json data/news_archive.json
+          git add data/events.json data/live_pulse.json data/shared_notes.json data/news_archive.json data/cycles_radar.json data/a_share_desk.json
           BJ_TIME=$(TZ='Asia/Shanghai' date +'%Y-%m-%d %H:%M')
           git commit -m "chore(data): auto update market pulse, flash & notes (${BJ_TIME} CST)"
           git push

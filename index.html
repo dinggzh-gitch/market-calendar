@@ -10,6 +10,7 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./scripts/ui-enhancements.css" />
   <title>2026–2027 全球市场事件与策略研判台</title>
   <style>
     :root {
@@ -1323,7 +1324,7 @@
         新闻传导雷达 <span class="tab-count" id="newsTabCount">--</span>
       </button>
       <button class="nav-tab" data-view="cycles" role="tab" aria-selected="false">
-        月度规律与暗雷时钟
+        周期钟摆与暗雷时钟
       </button>
       <button class="nav-tab" data-view="lab" role="tab" aria-selected="false">
         潜伏观察池 &amp; 算仓 <span class="tab-count" id="watchlistCount">0</span>
@@ -1750,6 +1751,9 @@
 
   <!-- VIEW 2: MONTHLY CYCLES & CALENDAR -->
   <section id="view-cycles" class="view-section">
+    <div id="cyclesRadarMount"></div>
+    <div id="aShareDeskMount"></div>
+
     <h2 class="section-heading">每月固定高频“暗雷”与宏观数据时钟</h2>
     <p class="section-desc">不管做 A 股、美股还是加密，每个月都有固定刷新的流动性与数据节点。开仓前先扫一眼，避开无谓插针与业绩雷。</p>
 
@@ -1868,7 +1872,7 @@
             <div class="field"><label for="wfTargetPrice">目标止盈价</label>
               <input id="wfTargetPrice" type="number" step="any" min="0" inputmode="decimal" placeholder="120" /></div>
           </div>
-          <div class="watch-hint" style="margin-top:-4px;">以上选填，按做多计划计算。常用币种取 OKX 现货价（USDT），页面打开时刷新，仅提醒，不下单。</div>
+          <div class="watch-hint" style="margin-top:-4px;">以上选填，按做多计划计算。常用币种取 OKX 现货价（USDT），A 股 6 位代码取腾讯实时价（CNY），页面打开时刷新，仅提醒，不下单。</div>
 
           <div class="field">
             <label for="wfLogic">核心逻辑（产业明线 + 情绪/预期差暗线）</label>
@@ -4605,5 +4609,6 @@ grant usage, select on all sequences in schema public to anon, authenticated;</p
   loadData(false);
 })();
 </script>
+<script src="./scripts/ui-enhancements.js" defer></script>
 </body>
 </html>

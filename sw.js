@@ -1,9 +1,14 @@
-const CACHE_VERSION = 'market-calendar-v8';
+const CACHE_VERSION = 'market-calendar-v9';
 const STATIC_ASSETS = [
   './',
   './index.html',
+  './scripts/ui-enhancements.css',
+  './scripts/ui-enhancements.js',
   './data/events.json',
   './data/live_pulse.json',
+  './data/news_archive.json',
+  './data/cycles_radar.json',
+  './data/a_share_desk.json',
   './data/shared_notes.json',
   './data/news_taxonomy.json',
   './manifest.webmanifest',
@@ -40,6 +45,7 @@ self.addEventListener('fetch', (event) => {
 
   // Ignore cache-busting query strings when saving and recovering offline copies.
   if ((url.pathname.includes('/data/') && url.pathname.endsWith('.json')) ||
+      url.pathname.includes('/scripts/') ||
       url.pathname.endsWith('/') || url.pathname.endsWith('/index.html')) {
     const key = url.origin + url.pathname;
     const network = fetch(event.request);

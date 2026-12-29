@@ -1,11 +1,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createNewsMapper } from './news-mapper.mjs';
+import { updateCyclesRadar } from './fetch-cycles.mjs';
 
 const ROOT = process.cwd();
 const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
 const EVENTS_PATH = path.join(ROOT, 'data', 'events.json');
 const ARCHIVE_PATH = path.join(ROOT, 'data', 'news_archive.json');
+const DESK_PATH = path.join(ROOT, 'data', 'a_share_desk.json');
 const ARCHIVE_RETENTION_DAYS = 14;
 const ARCHIVE_MAX_ITEMS = 220;
 
@@ -650,6 +652,49 @@ function buildDailyBrief(markets, sentiment, cnFlash, nowIso) {
   };
 }
 
+async function refreshAShareDeskQuotes(nowIso) {
+  if (!fs.existsSync(DESK_PATH)) return;
+  try {
+    const desk = JSON.parse(fs.readFileSync(DESK_PATH, 'utf8'));
+    const top = Array.isArray(desk?.phaseCTop) ? desk.phaseCTop : [];
+    const idxSyms = ['sh000001', 'sh000300', 'sz399001', 'sh000852'];
+    const allSyms = [...new Set([...idxSyms, ...top.map(x => x.symbol).filter(Boolean)])];
+    if (!allSyms.length) return;
+    const res = await fetchWithTimeout(`https://qt.gtimg.cn/q=${allSyms.join(',')}`);
+    const text = new TextDecoder('gbk').decode(await res.arrayBuffer());
+    const qmap = {};
+    for (const sym of allSyms) {
+      const m = text.match(new RegExp(`v_${sym}="([^"]+)"`));
+      if (!m) continue;
+      const f = m[1].split('~');
+      const price = parseFloat(f[3]);
+      const pct = parseFloat(f[32]);
+      if (Number.isFinite(price) && price > 0) {
+        qmap[sym] = { price: Number(price.toFixed(2)), pct: Number.isFinite(pct) ? Number(pct.toFixed(2)) : 0 };
+      }
+    }
+    if (!Object.keys(qmap).length) return;
+    for (const r of top) {
+      if (qmap[r.symbol]) {
+        r.livePrice = qmap[r.symbol].price;
+        r.liveChgPct = qmap[r.symbol].pct;
+      }
+    }
+    if (Array.isArray(desk?.marketGate?.indexes)) {
+      for (const ix of desk.marketGate.indexes) {
+        if (qmap[ix.symbol]) {
+          ix.livePrice = qmap[ix.symbol].price;
+          ix.liveChgPct = qmap[ix.symbol].pct;
+        }
+      }
+    }
+    desk.quotesRefreshedAt = nowIso;
+    fs.writeFileSync(DESK_PATH, JSON.stringify(desk, null, 2) + '\n', 'utf8');
+  } catch {
+    // Non-fatal: preserve existing a_share_desk.json
+  }
+}
+
 async function main() {
   const [cnRes, glRes, crRes, fgRes, flRes, hdRes] = await Promise.allSettled([
     fetchChinaIndices(),
@@ -700,6 +745,8 @@ async function main() {
   };
 
   fs.writeFileSync(LIVE_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
+  await updateCyclesRadar().catch(() => {});
+  await refreshAShareDeskQuotes(nowIso).catch(() => {});
   const flashMatched = cnFlash.filter(x => x.impact?.matched).length;
   const headMatched = headlines.filter(x => x.impact?.matched).length;
   console.log(

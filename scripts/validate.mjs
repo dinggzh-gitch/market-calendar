@@ -7,6 +7,8 @@ const LIVE_PATH = path.join(ROOT, 'data', 'live_pulse.json');
 const NOTES_PATH = path.join(ROOT, 'data', 'shared_notes.json');
 const TAXONOMY_PATH = path.join(ROOT, 'data', 'news_taxonomy.json');
 const ARCHIVE_PATH = path.join(ROOT, 'data', 'news_archive.json');
+const CYCLES_PATH = path.join(ROOT, 'data', 'cycles_radar.json');
+const DESK_PATH = path.join(ROOT, 'data', 'a_share_desk.json');
 
 const VALID_STATUS = new Set(['done', 'confirmed', 'habit', 'statutory']);
 const VALID_CATEGORY = new Set(['macro', 'policy', 'tech', 'crypto', 'cycle']);
@@ -267,6 +269,49 @@ if (fs.existsSync(ARCHIVE_PATH)) {
   }
 }
 
+let cyclesCount = 0;
+if (fs.existsSync(CYCLES_PATH)) {
+  try {
+    const cy = JSON.parse(fs.readFileSync(CYCLES_PATH, 'utf8'));
+    if (cy?.schemaVersion !== 1) fail('cycles_radar.json schemaVersion 必须为 1');
+    if (!Array.isArray(cy?.sectors) || cy.sectors.length === 0) {
+      fail('cycles_radar.json sectors 必须是非空数组');
+    } else {
+      cyclesCount = cy.sectors.length;
+      cy.sectors.forEach((s, idx) => {
+        checkNonEmptyStr(s?.id, `cycles_radar.sectors[${idx}].id`);
+        checkNonEmptyStr(s?.name, `cycles_radar.sectors[${idx}].name`);
+        checkNonEmptyStr(s?.stage, `cycles_radar.sectors[${idx}].stage`);
+        if (!Number.isFinite(s?.pos250)) fail(`cycles_radar.sectors[${idx}].pos250 非法`);
+      });
+    }
+  } catch (err) {
+    fail(`cycles_radar.json 解析失败: ${err.message}`);
+  }
+}
+
+let deskTopCount = 0;
+if (fs.existsSync(DESK_PATH)) {
+  try {
+    const dk = JSON.parse(fs.readFileSync(DESK_PATH, 'utf8'));
+    if (dk?.schemaVersion !== 1) fail('a_share_desk.json schemaVersion 必须为 1');
+    if (!Array.isArray(dk?.phaseCTop)) {
+      fail('a_share_desk.json phaseCTop 必须是数组');
+    } else {
+      deskTopCount = dk.phaseCTop.length;
+      dk.phaseCTop.forEach((r, idx) => {
+        checkNonEmptyStr(r?.code, `a_share_desk.phaseCTop[${idx}].code`);
+        checkNonEmptyStr(r?.name, `a_share_desk.phaseCTop[${idx}].name`);
+        if (!/^(600|601|603|605|000|001|002|003)\d{3}$/.test(String(r?.code || ''))) {
+          fail(`a_share_desk.phaseCTop[${idx}].code "${r?.code}" 非沪深主板代码`);
+        }
+      });
+    }
+  } catch (err) {
+    fail(`a_share_desk.json 解析失败: ${err.message}`);
+  }
+}
+
 if (errors.length > 0) {
   console.error(`❌ 数据校验失败（共 ${errors.length} 处错误）：`);
   errors.slice(0, 25).forEach(e => console.error('  -', e));
@@ -275,4 +320,4 @@ if (errors.length > 0) {
 
 const pmCount = (data.events || []).filter(e => e.status === 'done' && e.postmortem).length;
 const doneTotal = (data.events || []).filter(e => e.status === 'done').length;
-console.log(`✅ 校验通过：${data.events.length} 条深度事件（已复盘 ${pmCount}/${doneTotal}） + 12 个月度规律 + ${taxonomyCount} 条新闻主题图谱 + ${archiveCount} 条归档快讯 + 实时数据全部合法。`);
+console.log(`✅ 校验通过：${data.events.length} 条深度事件（已复盘 ${pmCount}/${doneTotal}） + 12 个月度规律 + ${taxonomyCount} 条新闻主题图谱 + ${archiveCount} 条归档快讯 + ${cyclesCount} 大周期雷达 + ${deskTopCount} 只主板威科夫看板全部合法。`);
