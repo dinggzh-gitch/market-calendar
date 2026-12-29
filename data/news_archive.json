@@ -1,8 +1,631 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:42:03+08:00",
+  "updatedAt": "2026-12-30T06:11:45+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-纽约与新泽西港务局通报12月29日1",
+      "date": "2026-12-30",
+      "time": "12-30 06:10",
+      "source": "新浪7×24",
+      "text": "纽约与新泽西港务局通报，12 月 29 日 16 时，边疆航空一架飞往拉瓜迪亚机场（LGA）的航班报告机上可能存在炸弹。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9447235.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-周二12月29日纽约尾盘周三北京时间",
+      "date": "2026-12-30",
+      "time": "12-30 06:07",
+      "source": "新浪7×24",
+      "text": "周二（12月29日）纽约尾盘（周三北京时间05:59），离岸人民币（CNH）兑美元报6.6719元，较周一纽约尾盘涨105点，日内整体交投于6.6849-6.6682元区间。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9445304.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "加密"
+        ],
+        "themes": [
+          "中国央行货币政策与流动性"
+        ],
+        "concepts": [
+          "降准降息",
+          "LPR报价",
+          "社融信贷",
+          "逆回购与MLF",
+          "人民币汇率"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "证券ETF",
+            "东方财富",
+            "科创50ETF",
+            "招商银行",
+            "恒生科技ETF"
+          ],
+          "usStock": [
+            "KWEB",
+            "FXI",
+            "BABA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-也门胡塞武装控制的人道主义行动协调中",
+      "date": "2026-12-30",
+      "time": "12-30 06:04",
+      "source": "新浪7×24",
+      "text": "也门胡塞武装控制的人道主义行动协调中心表示，这些港口将成为胡塞武装的“军事行动区”。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9443958.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-美联储明年1月加息25个基点的概率为",
+      "date": "2026-12-30",
+      "time": "12-30 06:01",
+      "source": "新浪7×24",
+      "text": "【美联储明年1月加息25个基点的概率为85%】据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.4%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1496238.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "美联储利率与美元流动性"
+        ],
+        "concepts": [
+          "联邦基金利率",
+          "点阵图",
+          "美债收益率",
+          "美元流动性",
+          "缩表与降息预期"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "科创50ETF",
+            "恒生科技ETF",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "QQQ",
+            "TLT",
+            "NVDA",
+            "GLD"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "美联储偏鹰推升美债收益率与美元指数，全球高估值资产折现率上行，短线压制纳指、港股科技、A 股高估值成长及加密市场，资金偏向美元现金、短债与黄金避险。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-solanalendersaveto",
+      "date": "2026-12-30",
+      "time": "12-30 05:59",
+      "source": "Cointelegraph",
+      "text": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "Solana 生态、链上活跃与 Meme 情绪"
+        ],
+        "concepts": [
+          "Solana公链",
+          "DEX交易量",
+          "Meme币周期",
+          "SOL ETF",
+          "链上风偏"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN"
+          ],
+          "crypto": [
+            "SOL",
+            "JUP",
+            "RAY",
+            "WIF"
+          ]
+        },
+        "analysis": "Solana 生态常规动态，跟踪 DEX 成交额与新资金净流入变化。",
+        "relatedEventIds": [
+          "2027-02-consensus-hk",
+          "2027-03-ethdenver-huawei"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空局解除对古巴部分空域的禁",
+      "date": "2026-12-30",
+      "time": "12-30 05:59",
+      "source": "见闻·全球",
+      "text": "美国联邦航空局解除对古巴部分空域的禁飞令",
+      "link": "https://wallstreetcn.com/livenews/3222845",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局faa12月29日",
+      "date": "2026-12-30",
+      "time": "12-30 05:53",
+      "source": "见闻·全球",
+      "text": "美国联邦航空管理局（FAA）：12月29日星期二当地时间约12时55分，两架F-16战斗机在图森国际机场滑行时发生碰撞。 一名空中交通管制员指示领飞的F-16战机为另一架飞机让行并停止，随后尾随的F-16撞上了其尾部。 将展开调查，并在图森国际机场事件初步报告发布后予以公布。",
+      "link": "https://wallstreetcn.com/livenews/3222843",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局faa将展开调查并",
+      "date": "2026-12-30",
+      "time": "12-30 05:51",
+      "source": "新浪7×24",
+      "text": "美国联邦航空管理局（FAA）：将展开调查，并在图森国际机场事件初步报告发布后予以公布。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1491757.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-周二12月29日纽约尾盘现货黄金跌1",
+      "date": "2026-12-30",
+      "time": "12-30 05:51",
+      "source": "见闻·全球",
+      "text": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以来显著下跌。 现货白银跌1.73%，报41.1735美元/盎司，全天冲高回落、16:42刷新日高至42.9568美元。 COMEX铜期货跌…",
+      "link": "https://wallstreetcn.com/livenews/3222842",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局faa一名空中交通",
+      "date": "2026-12-30",
+      "time": "12-30 05:51",
+      "source": "新浪7×24",
+      "text": "美国联邦航空管理局（FAA）：一名空中交通管制员指示领飞的F-16战机为另一架飞机让行并停止，随后尾随的F-16撞上了其尾部。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqu0911011.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-行业周报美国上周api原油库存增超8",
+      "date": "2026-12-30",
+      "time": "12-30 05:39",
+      "source": "新浪7×24",
+      "text": "【行业周报：美国上周API原油库存增超800万桶】美国石油协会（API）数据显示，上周，美国API原油库存 +850万桶，之前一周 +248.4万桶。上周API库欣原油库存 -40万桶，前值 +173.4万桶。上周API成品油汽油库存 -210万桶（前值 +405.6万桶）、馏分油库存 +110万…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1483863.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "行业周报",
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-coinbasehackerprep",
+      "date": "2026-12-30",
+      "time": "12-30 05:36",
+      "source": "Decrypt",
+      "text": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
+    {
+      "id": "fl-ethereumtopauseatt",
+      "date": "2026-12-30",
+      "time": "12-30 04:35",
+      "source": "Cointelegraph",
+      "text": "Ethereum to pause attester slashing amid AI security concerns",
+      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "以太坊主网升级、质押与 L2 生态"
+        ],
+        "concepts": [
+          "Glamsterdam升级",
+          "ETH现货ETF质押",
+          "Layer2扩容",
+          "DeFi生态",
+          "Gas费优化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "ETHA",
+            "COIN"
+          ],
+          "crypto": [
+            "ETH",
+            "ARB",
+            "OP",
+            "LDO",
+            "AAVE"
+          ]
+        },
+        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
+        "relatedEventIds": [
+          "2027-01-eth-glamsterdam",
+          "2027-03-ethdenver-huawei"
+        ]
+      }
+    },
+    {
+      "id": "fl-cftcoversteppedina",
+      "date": "2026-12-30",
+      "time": "12-30 04:08",
+      "source": "Decrypt",
+      "text": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
     {
       "id": "fl-现货黄金失守3550美元/盎司日内跌",
       "date": "2026-12-30",
@@ -3012,6 +3635,16 @@
   ],
   "themeTrends7d": [
     {
+      "name": "加密监管法案、SEC 执法与银行牌照",
+      "count": 7,
+      "activeDays": 5,
+      "bullCount": 0,
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "latestDate": "2026-12-30"
+    },
+    {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
       "count": 7,
       "activeDays": 4,
@@ -3022,23 +3655,13 @@
       "latestDate": "2026-12-30"
     },
     {
-      "name": "加密监管法案、SEC 执法与银行牌照",
-      "count": 5,
-      "activeDays": 4,
-      "bullCount": 0,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "latestDate": "2026-12-29"
-    },
-    {
       "name": "黄金与贵金属避险周期",
-      "count": 4,
+      "count": 5,
       "activeDays": 3,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "现货黄金失守3550美元/盎司，日内跌1.25%。",
+      "latestTitle": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以",
       "latestDate": "2026-12-30"
     },
     {
@@ -3082,6 +3705,26 @@
       "latestDate": "2026-12-29"
     },
     {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 5,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "也门胡塞武装控制的人道主义行动协调中心表示，这些港口将成为胡塞武装的“军事行动区”。",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "原油、天然气与能源化工周期",
+      "count": 4,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "【行业周报：美国上周API原油库存增超800万桶】美国石油协会（API）数据显示，上周，美国API原油库存 +850万桶，之前一周 +248.4万桶。上周API",
+      "latestDate": "2026-12-30"
+    },
+    {
       "name": "AI 大模型、Agent 与软件商业化",
       "count": 4,
       "activeDays": 2,
@@ -3089,26 +3732,6 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 4,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 1,
-      "bias": "偏空承压",
-      "latestTitle": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "原油、天然气与能源化工周期",
-      "count": 3,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "WTI原油日内跌幅达1.0%，报79.09美元/桶。 纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
       "latestDate": "2026-12-30"
     }
   ]

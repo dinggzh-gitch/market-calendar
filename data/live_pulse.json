@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T01:42:03+08:00",
+  "updatedAt": "2026-12-30T06:11:45+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,38 +28,38 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24969.26,
-      "changePct": -0.48,
+      "price": 24936.33,
+      "changePct": -0.61,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7389.42,
-      "changePct": -0.4,
+      "price": 7393.4,
+      "changePct": -0.34,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3567.9,
-      "changePct": -0.98,
+      "price": 3556.2,
+      "changePct": -1.3,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.72,
-      "changePct": 0.03,
+      "price": 162.65,
+      "changePct": -0.01,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 106.7,
-      "changePct": 0.28,
+      "price": 106.79,
+      "changePct": 0.37,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
       "price": 5.06,
-      "changePct": 0.48,
+      "changePct": 0.56,
       "source": "Yahoo"
     },
     "cnTurnover": {
@@ -75,20 +75,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 48174,
-      "changePct": -0.82,
+      "price": 48073,
+      "changePct": -1.3,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1540.12,
-      "changePct": -0.22,
+      "price": 1538.03,
+      "changePct": -1.34,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.51,
-      "changePct": 0.84,
+      "price": 59.32,
+      "changePct": -0.02,
       "source": "CoinGecko"
     }
   },
@@ -99,32 +99,9 @@
   },
   "cnFlash": [
     {
-      "time": "12-30 01:40",
-      "text": "新罕布什尔州获美国环保局批准退出汽车尾气排放计划。",
-      "link": "https://wallstreetcn.com/livenews/3222773",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:40",
-      "text": "现货黄金失守3550美元/盎司，日内跌1.25%。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyu9603990.shtml",
+      "time": "12-30 06:10",
+      "text": "纽约与新泽西港务局通报，12 月 29 日 16 时，边疆航空一架飞往拉瓜迪亚机场（LGA）的航班报告机上可能存在炸弹。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9447235.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -132,49 +109,40 @@
       "impact": {
         "matched": true,
         "markets": [
-          "A股",
-          "美股",
-          "加密"
+          "A股"
         ],
         "themes": [
-          "黄金与贵金属避险周期"
+          "跨年消费、文旅免税与生肖暗线"
         ],
         "concepts": [
-          "央行购金",
-          "实际利率",
-          "地缘避险",
-          "去美元化",
-          "白银弹性"
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
-            "山东黄金",
-            "中金黄金",
-            "紫金矿业",
-            "黄金ETF"
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
           ],
-          "usStock": [
-            "GLD",
-            "GDX",
-            "SLV"
-          ],
-          "crypto": [
-            "BTC",
-            "PAXG"
-          ]
+          "usStock": [],
+          "crypto": []
         },
-        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
         "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-03-fomc-boj-ecb"
+          "2027-02-cny-goat",
+          "2027-01-fomc"
         ]
       }
     },
     {
-      "time": "12-30 01:40",
-      "text": "NASA：宇航员成功更换国际空间站冷却泵。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1077216.shtml",
+      "time": "12-30 06:09",
+      "text": "广州豪特节能环保科技股份有限公司港交所发售1235万股股份，最高发售价每股25.46港元，预计1月12日联交所上市交易。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9446711.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -195,116 +163,95 @@
       }
     },
     {
-      "time": "12-30 01:39",
-      "text": "美国纽约州总检察长詹姆斯指控现代和起亚明知风险仍宣传其汽车为“顶级安全之选”，违反消费者保护法。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsza1656968.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:33",
-      "text": "纽约期银日内跌1%，现报41.48美元/盎司。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyw5447663.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:30",
-      "text": "美国疾控中心报告：截至12月28日今年已有9,934例麻疹确诊病例。",
-      "link": "https://wallstreetcn.com/livenews/3222771",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:30",
-      "text": "SpaceX申请部署月球通信卫星网络，计划发射605颗卫星",
-      "link": "https://wallstreetcn.com/livenews/3222770",
+      "time": "12-30 06:08",
+      "text": "周二（12月29日）纽约尾盘，标普500股指期货最终跌0.39%，道指期货跌0.06%，纳斯达克100股指期货跌0.64%。 罗素2000股指期货跌0.26%。",
+      "link": "https://wallstreetcn.com/livenews/3222850",
       "ashare": true,
       "important": false,
       "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 06:08",
+      "text": "安理会讨论古巴局势，古代表呼吁阻止美进一步侵犯",
+      "link": "https://wallstreetcn.com/livenews/3222849",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 06:07",
+      "text": "周二（12月29日）纽约尾盘（周三北京时间05:59），离岸人民币（CNH）兑美元报6.6719元，较周一纽约尾盘涨105点，日内整体交投于6.6849-6.6682元区间。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9445304.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
         "matched": true,
         "markets": [
           "A股",
-          "美股"
+          "加密"
         ],
         "themes": [
-          "商业航天、卫星互联网与低空经济"
+          "中国央行货币政策与流动性"
         ],
         "concepts": [
-          "低轨星座",
-          "可回收火箭",
-          "卫星通信",
-          "eVTOL飞行汽车",
-          "低空空管"
+          "降准降息",
+          "LPR报价",
+          "社融信贷",
+          "逆回购与MLF",
+          "人民币汇率"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
-            "中国卫星",
-            "中科星图",
-            "万丰奥威",
-            "宗申动力",
-            "航天电子",
-            "军工ETF"
+            "证券ETF",
+            "东方财富",
+            "科创50ETF",
+            "招商银行",
+            "恒生科技ETF"
           ],
           "usStock": [
-            "RKLB",
-            "ASTS",
-            "JOBY"
+            "KWEB",
+            "FXI",
+            "BABA"
           ],
-          "crypto": []
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
         },
-        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
         "relatedEventIds": [
           "2027-02-cny-goat",
           "2027-03-lianghui"
@@ -312,371 +259,9 @@
       }
     },
     {
-      "time": "12-30 01:30",
-      "text": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-      "ashare": false,
-      "important": false,
-      "source": "Decrypt",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "AI 大模型、Agent 与软件商业化"
-        ],
-        "concepts": [
-          "AI Agent",
-          "多模态大模型",
-          "AI SaaS",
-          "AI编程",
-          "AI营销与办公"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "金山办公",
-            "科大讯飞",
-            "昆仑万维",
-            "软件ETF",
-            "传媒ETF"
-          ],
-          "usStock": [
-            "MSFT",
-            "GOOG",
-            "META",
-            "PLTR",
-            "APP"
-          ],
-          "crypto": [
-            "FET",
-            "TAO",
-            "VIRTUAL"
-          ]
-        },
-        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
-        "relatedEventIds": [
-          "2027-12-cewc-monkey",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-30 01:27",
-      "text": "德国10年期国债收益率涨3个基点，法国债券价格呈现出V形走势",
-      "link": "https://wallstreetcn.com/livenews/3222769",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:24",
-      "text": "联合国秘书长古特雷斯：必须继续将古巴人民置于关注中心。他们正遭受严重的经济和人道主义困难。不应让他们现在承受军事对抗升级的后果。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsza1651827.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:24",
-      "text": "莫德纳股价上涨7%，此前该公司在与Arbutus的专利和解中避免了13亿美元的赔偿。",
-      "link": "https://wallstreetcn.com/livenews/3222768",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:23",
-      "text": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达10,072次；自2015年侵略开始以来，这一总数为284,374次。",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "利空承压",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "12-30 01:21",
-      "text": "美国驻联合国代表：我们不会容忍在我们海岸附近存在进攻性军事能力。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyw5444180.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:21",
-      "text": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyu9596930.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:20",
-      "text": "美国驻联合国代表：古巴数十年来一直在美国街头、学校和大学校园中制造分裂。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyu9596579.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:19",
-      "text": "WTI原油日内跌幅达1.0%，报79.09美元/桶。 纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
-      "link": "https://wallstreetcn.com/livenews/3222765",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "12-30 01:18",
-      "text": "美国中央司令部：美军水兵在罗斯福号航母起飞一架E/A-18G咆哮者电子战机。",
-      "link": "https://wallstreetcn.com/livenews/3222764",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 01:18",
-      "text": "WTI原油日内跌1%，现报79.09美元/桶。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1069314.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "12-30 01:17",
-      "text": "美国驻联合国代表：我们一再看到无人机技术在全球范围内扩散。该技术只有一个目的，且已被安理会谴责。凭借正确的技术与错误的意图，胡塞武装在一个关键咽喉要道挟持了商业贸易。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1069244.shtml",
+      "time": "12-30 06:04",
+      "text": "也门胡塞武装控制的人道主义行动协调中心表示，这些港口将成为胡塞武装的“军事行动区”。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9443958.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -725,9 +310,9 @@
       }
     },
     {
-      "time": "12-30 01:15",
-      "text": "美国驻联合国代表：古巴方面一边宣称物资紧缺，一边却可获取军工组件。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyw5442293.shtml",
+      "time": "12-30 06:03",
+      "text": "英国海事贸易行动办公室（UKMTO）：经核实消息源报告，一艘油轮在进港航行途中遭不明弹体击中；船员据报安全。",
+      "link": "",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -748,66 +333,12 @@
       }
     },
     {
-      "time": "12-30 01:02",
-      "text": "报道：黄仁勋麻烦不断，英伟达对AI市场的掌控开始松动",
-      "link": "https://wallstreetcn.com/livenews/3222763",
-      "ashare": true,
-      "important": true,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "AI 算力、光模块与液冷基建"
-        ],
-        "concepts": [
-          "算力GPU",
-          "800G/1.6T光模块",
-          "CPO",
-          "液冷散热",
-          "服务器PCB",
-          "智算中心"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中际旭创",
-            "新易盛",
-            "工业富联",
-            "寒武纪",
-            "浪潮信息",
-            "沪电股份"
-          ],
-          "usStock": [
-            "NVDA",
-            "AVGO",
-            "AMD",
-            "SMCI",
-            "VRT"
-          ],
-          "crypto": [
-            "RNDR",
-            "TAO"
-          ]
-        },
-        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
-        "relatedEventIds": [
-          "2027-02-nvda-q4",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-30 01:01",
-      "text": "氧化铝夜盘收涨超1.7%",
-      "link": "https://wallstreetcn.com/livenews/3222762",
-      "ashare": true,
+      "time": "12-30 06:03",
+      "text": "英国海事贸易行动办公室（UKMTO）：收到霍尔木兹海峡内发生事件的报告。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1497344.shtml",
+      "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "新浪7×24",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -825,9 +356,9 @@
       }
     },
     {
-      "time": "12-30 01:00",
-      "text": "英债收益率普遍上涨",
-      "link": "https://wallstreetcn.com/livenews/3222761",
+      "time": "12-30 06:03",
+      "text": "美国参议院Sanders周一写信给马斯克、扎克伯格、Altman、Amodei、Pichai、Nadella。（华盛顿邮报）",
+      "link": "https://wallstreetcn.com/livenews/3222847",
       "ashare": false,
       "important": false,
       "source": "见闻·全球",
@@ -848,35 +379,12 @@
       }
     },
     {
-      "time": "12-30 00:59",
-      "text": "巴拉圭大豆协会预计创纪录年份后2027年产量将下降。",
-      "link": "https://wallstreetcn.com/livenews/3222760",
+      "time": "12-30 06:01",
+      "text": "【美联储明年1月加息25个基点的概率为85%】据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.4%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1496238.shtml",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-30 00:54",
-      "text": "美国AI公司Anthropic遭全球开发者社区抵制",
-      "link": "https://wallstreetcn.com/livenews/3222759",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股",
+      "source": "新浪7×24",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -886,72 +394,16 @@
           "加密"
         ],
         "themes": [
-          "AI 大模型、Agent 与软件商业化"
-        ],
-        "concepts": [
-          "AI Agent",
-          "多模态大模型",
-          "AI SaaS",
-          "AI编程",
-          "AI营销与办公"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "金山办公",
-            "科大讯飞",
-            "昆仑万维",
-            "软件ETF",
-            "传媒ETF"
-          ],
-          "usStock": [
-            "MSFT",
-            "GOOG",
-            "META",
-            "PLTR",
-            "APP"
-          ],
-          "crypto": [
-            "FET",
-            "TAO",
-            "VIRTUAL"
-          ]
-        },
-        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
-        "relatedEventIds": [
-          "2027-12-cewc-monkey",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-30 00:52",
-      "text": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": true,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "美联储利率与美元流动性",
-          "BTC 现货 ETF、机构增持与储备叙事"
+          "美联储利率与美元流动性"
         ],
         "concepts": [
           "联邦基金利率",
           "点阵图",
           "美债收益率",
           "美元流动性",
-          "缩表与降息预期",
-          "现货ETF净流入"
+          "缩表与降息预期"
         ],
-        "direction": "中性观察",
+        "direction": "利空承压",
         "targets": {
           "aShare": [
             "科创50ETF",
@@ -963,8 +415,7 @@
             "QQQ",
             "TLT",
             "NVDA",
-            "GLD",
-            "IBIT"
+            "GLD"
           ],
           "crypto": [
             "BTC",
@@ -972,7 +423,7 @@
             "SOL"
           ]
         },
-        "analysis": "美联储常规沟通或政策纪要披露，市场对照既有加息/降息路径核对预期差，短线以美元指数与 10Y 美债反应作为风向标。 同步留意「BTC 现货 ETF、机构增持与储备叙事」跨线联动。",
+        "analysis": "美联储偏鹰推升美债收益率与美元指数，全球高估值资产折现率上行，短线压制纳指、港股科技、A 股高估值成长及加密市场，资金偏向美元现金、短债与黄金避险。",
         "relatedEventIds": [
           "2027-01-fomc",
           "2027-03-fomc-boj-ecb"
@@ -980,12 +431,525 @@
       }
     },
     {
-      "time": "12-30 00:34",
-      "text": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "time": "12-30 06:01",
+      "text": "土耳其Karpowership在委内瑞拉部署首艘发电船",
+      "link": "https://wallstreetcn.com/livenews/3222846",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 05:59",
+      "text": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": true,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "Solana 生态、链上活跃与 Meme 情绪"
+        ],
+        "concepts": [
+          "Solana公链",
+          "DEX交易量",
+          "Meme币周期",
+          "SOL ETF",
+          "链上风偏"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN"
+          ],
+          "crypto": [
+            "SOL",
+            "JUP",
+            "RAY",
+            "WIF"
+          ]
+        },
+        "analysis": "Solana 生态常规动态，跟踪 DEX 成交额与新资金净流入变化。",
+        "relatedEventIds": [
+          "2027-02-consensus-hk",
+          "2027-03-ethdenver-huawei"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:59",
+      "text": "美国联邦航空局解除对古巴部分空域的禁飞令",
+      "link": "https://wallstreetcn.com/livenews/3222845",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:58",
+      "text": "朱昌日被补选为朝鲜最高人民会议常任委员会委员长",
+      "link": "https://wallstreetcn.com/livenews/3222844",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 05:53",
+      "text": "美国联邦航空管理局（FAA）：12月29日星期二当地时间约12时55分，两架F-16战斗机在图森国际机场滑行时发生碰撞。 一名空中交通管制员指示领飞的F-16战机为另一架飞机让行并停止，随后尾随的F-16撞上了其尾部。 将展开调查，并在图森国际机场事件初步报告发布后予以公布。",
+      "link": "https://wallstreetcn.com/livenews/3222843",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:51",
+      "text": "美国联邦航空管理局（FAA）：将展开调查，并在图森国际机场事件初步报告发布后予以公布。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1491757.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:51",
+      "text": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以来显著下跌。 现货白银跌1.73%，报41.1735美元/盎司，全天冲高回落、16:42刷新日高至42.9568美元。 COMEX铜期货跌…",
+      "link": "https://wallstreetcn.com/livenews/3222842",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:51",
+      "text": "美国联邦航空管理局（FAA）：一名空中交通管制员指示领飞的F-16战机为另一架飞机让行并停止，随后尾随的F-16撞上了其尾部。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqu0911011.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:46",
+      "text": "【两架F-16战机在美国亚利桑那州一机场发生碰撞并起火】两架美国空军F-16战斗机29日当天在亚利桑那州图森国际机场发生碰撞，随后起火，两名飞行员均安全。目前尚无人员伤亡报告，事故造成的飞机损毁程度仍不明确。图森国际机场与亚利桑那州国民警卫队第162联队共用机场跑道及相关设施。该部队驻扎于机场旁的…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqq9435365.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 05:43",
+      "text": "明晟公司MSCI新兴市场股票指数涨1.1%，发展中国家外汇指数涨0.1%。",
+      "link": "https://wallstreetcn.com/livenews/3222841",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 05:42",
+      "text": "摩根大通分析师：现在已经可以确定，巴西经济正在放缓，下半年出现技术性衰退的可能性很大，这与我们的观点一致。 尽管如此，GDP增长动能减弱尚未转化为明显的劳动力市场松弛。",
+      "link": "https://wallstreetcn.com/livenews/3222840",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 05:42",
+      "text": "法国兴业银行新兴市场策略师Brendan McKenna：我们将美国的“精确打击”更多地视为一次地缘政治事件……同时也是拉美各地政治裂痕的加深。",
+      "link": "https://wallstreetcn.com/livenews/3222839",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 05:39",
+      "text": "【行业周报：美国上周API原油库存增超800万桶】美国石油协会（API）数据显示，上周，美国API原油库存 +850万桶，之前一周 +248.4万桶。上周API库欣原油库存 -40万桶，前值 +173.4万桶。上周API成品油汽油库存 -210万桶（前值 +405.6万桶）、馏分油库存 +110万…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwcqw1483863.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "行业周报",
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:36",
+      "text": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
       "ashare": false,
       "important": true,
       "source": "Decrypt",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
+    {
+      "time": "12-30 05:25",
+      "text": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": false,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 04:35",
+      "text": "Ethereum to pause attester slashing amid AI security concerns",
+      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": true,
+      "source": "Cointelegraph",
       "feedGroup": "crypto",
       "impact": {
         "matched": true,
@@ -1025,106 +989,12 @@
       }
     },
     {
-      "time": "12-29 23:00",
-      "text": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "稳定币、RWA 资产上链与合规支付"
-        ],
-        "concepts": [
-          "美元稳定币",
-          "美债RWA代币化",
-          "链上支付清算",
-          "Circle与Tether"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "四方精创",
-            "拉卡拉"
-          ],
-          "usStock": [
-            "COIN",
-            "BLK",
-            "PYPL"
-          ],
-          "crypto": [
-            "ETH",
-            "LINK",
-            "ONDO",
-            "ENA"
-          ]
-        },
-        "analysis": "稳定币与 RWA 常规进展，关注 USDT/USDC 总市值环比扩张速度。",
-        "relatedEventIds": [
-          "2027-05-consensus-us",
-          "2027-01-congress"
-        ]
-      }
-    },
-    {
-      "time": "12-29 21:46",
-      "text": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "12-30 04:34",
+      "text": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
       "ashare": false,
       "important": true,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "BTC 现货 ETF、机构增持与储备叙事"
-        ],
-        "concepts": [
-          "现货ETF净流入",
-          "企业BTC财库",
-          "主权储备",
-          "减半周期",
-          "数字黄金"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [
-            "IBIT",
-            "MSTR",
-            "COIN",
-            "MARA"
-          ],
-          "crypto": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ]
-        },
-        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-02-consensus-hk"
-        ]
-      }
-    },
-    {
-      "time": "12-29 21:28",
-      "text": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
-      "source": "Cointelegraph",
+      "source": "Decrypt",
       "feedGroup": "crypto",
       "impact": {
         "matched": false,
@@ -1139,6 +1009,52 @@
         },
         "analysis": "",
         "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-30 04:08",
+      "text": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+      "ashare": false,
+      "important": false,
+      "source": "Decrypt",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
       }
     },
     {
@@ -1948,20 +1864,20 @@
   "dailyBrief": {
     "date": "2026-12-30",
     "regime": "高利率压制 · 极度恐慌磨底",
-    "waterline": "A股两市成交 1.16万亿（常规水位）；10Y美债 5.06%（高压区）；美元指数 106.70；加密情绪 12（极度恐慌）。",
+    "waterline": "A股两市成交 1.16万亿（常规水位）；10Y美债 5.06%（高压区）；美元指数 106.79；加密情绪 12（极度恐慌）。",
     "hotThemes": [
       {
-        "name": "BTC 现货 ETF、机构增持与储备叙事",
-        "count": 4,
+        "name": "跨年消费、文旅免税与生肖暗线",
+        "count": 5,
         "bias": "中性观察"
       },
       {
         "name": "加密监管法案、SEC 执法与银行牌照",
-        "count": 3,
+        "count": 5,
         "bias": "偏空承压"
       },
       {
-        "name": "AI 大模型、Agent 与软件商业化",
+        "name": "BTC 现货 ETF、机构增持与储备叙事",
         "count": 2,
         "bias": "中性观察"
       }
