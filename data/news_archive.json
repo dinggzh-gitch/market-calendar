@@ -1,8 +1,555 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T23:32:34+08:00",
+  "updatedAt": "2026-12-30T01:42:03+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-现货黄金失守3550美元/盎司日内跌",
+      "date": "2026-12-30",
+      "time": "12-30 01:40",
+      "source": "新浪7×24",
+      "text": "现货黄金失守3550美元/盎司，日内跌1.25%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyu9603990.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-spacex申请部署月球通信卫星网络",
+      "date": "2026-12-30",
+      "time": "12-30 01:30",
+      "source": "见闻·全球",
+      "text": "SpaceX申请部署月球通信卫星网络，计划发射605颗卫星",
+      "link": "https://wallstreetcn.com/livenews/3222770",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-anthropicadmitsspy",
+      "date": "2026-12-30",
+      "time": "12-30 01:30",
+      "source": "Decrypt",
+      "text": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-胡塞武装称过去24小时内沙特对民用设",
+      "date": "2026-12-30",
+      "time": "12-30 01:23",
+      "source": "新浪7×24",
+      "text": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达10,072次；自2015年侵略开始以来，这一总数为284,374次。",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-wti原油日内跌幅达1.0%报79.",
+      "date": "2026-12-30",
+      "time": "12-30 01:19",
+      "source": "见闻·全球",
+      "text": "WTI原油日内跌幅达1.0%，报79.09美元/桶。 纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
+      "link": "https://wallstreetcn.com/livenews/3222765",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-wti原油日内跌1%现报79.09美",
+      "date": "2026-12-30",
+      "time": "12-30 01:18",
+      "source": "新浪7×24",
+      "text": "WTI原油日内跌1%，现报79.09美元/桶。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1069314.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国驻联合国代表我们一再看到无人机技",
+      "date": "2026-12-30",
+      "time": "12-30 01:17",
+      "source": "新浪7×24",
+      "text": "美国驻联合国代表：我们一再看到无人机技术在全球范围内扩散。该技术只有一个目的，且已被安理会谴责。凭借正确的技术与错误的意图，胡塞武装在一个关键咽喉要道挟持了商业贸易。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfvsyy1069244.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-报道黄仁勋麻烦不断英伟达对ai市场的",
+      "date": "2026-12-30",
+      "time": "12-30 01:02",
+      "source": "见闻·全球",
+      "text": "报道：黄仁勋麻烦不断，英伟达对AI市场的掌控开始松动",
+      "link": "https://wallstreetcn.com/livenews/3222763",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国ai公司anthropic遭全球",
+      "date": "2026-12-30",
+      "time": "12-30 00:54",
+      "source": "见闻·A股",
+      "text": "美国AI公司Anthropic遭全球开发者社区抵制",
+      "link": "https://wallstreetcn.com/livenews/3222759",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoinfaces$45kdo",
+      "date": "2026-12-30",
+      "time": "12-30 00:52",
+      "source": "Cointelegraph",
+      "text": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "美联储利率与美元流动性",
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "联邦基金利率",
+          "点阵图",
+          "美债收益率",
+          "美元流动性",
+          "缩表与降息预期",
+          "现货ETF净流入"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "科创50ETF",
+            "恒生科技ETF",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "QQQ",
+            "TLT",
+            "NVDA",
+            "GLD",
+            "IBIT"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "美联储常规沟通或政策纪要披露，市场对照既有加息/降息路径核对预期差，短线以美元指数与 10Y 美债反应作为风向标。 同步留意「BTC 现货 ETF、机构增持与储备叙事」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitmineleansonbuyb",
+      "date": "2026-12-30",
+      "time": "12-30 00:34",
+      "source": "Decrypt",
+      "text": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "以太坊主网升级、质押与 L2 生态"
+        ],
+        "concepts": [
+          "Glamsterdam升级",
+          "ETH现货ETF质押",
+          "Layer2扩容",
+          "DeFi生态",
+          "Gas费优化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "ETHA",
+            "COIN"
+          ],
+          "crypto": [
+            "ETH",
+            "ARB",
+            "OP",
+            "LDO",
+            "AAVE"
+          ]
+        },
+        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
+        "relatedEventIds": [
+          "2027-01-eth-glamsterdam",
+          "2027-03-ethdenver-huawei"
+        ]
+      }
+    },
     {
       "id": "fl-spacex提交lunarlink月",
       "date": "2026-12-29",
@@ -565,8 +1112,8 @@
         },
         "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
         "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-fomc"
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
         ]
       }
     },
@@ -2131,8 +2678,8 @@
         },
         "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。 同步留意「加密安全漏洞、交易所风险与合约爆仓」跨线联动。",
         "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-fomc"
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
         ]
       }
     },
@@ -2221,8 +2768,8 @@
         },
         "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
         "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-fomc"
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
         ]
       }
     },
@@ -2271,8 +2818,8 @@
         },
         "analysis": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。",
         "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-ces"
+          "2027-01-ces",
+          "2027-02-cny-goat"
         ]
       }
     },
@@ -2461,107 +3008,19 @@
           "2027-03-fomc-boj-ecb"
         ]
       }
-    },
-    {
-      "id": "hd-上交所党委传达学习贯彻中央经济工作会",
-      "date": "2026-12-16",
-      "time": "2026-12-16",
-      "source": "上交所要闻",
-      "text": "上交所党委传达学习贯彻中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "中国财政扩张与重大政策会议",
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "特别国债",
-          "投资于人",
-          "扩内需",
-          "政治局会议",
-          "经济工作会议",
-          "化债"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "沪深300ETF",
-            "消费ETF",
-            "美的集团",
-            "海尔智家",
-            "东方财富",
-            "中信证券"
-          ],
-          "usStock": [
-            "FXI",
-            "KWEB"
-          ],
-          "crypto": []
-        },
-        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。 同步留意「券商、互金、并购重组与资本市场改革」跨线联动。",
-        "relatedEventIds": [
-          "2027-03-lianghui",
-          "2026-12-cewc"
-        ]
-      }
-    },
-    {
-      "id": "hd-bowmancrosscurrent",
-      "date": "2026-12-16",
-      "time": "2026-12-16",
-      "source": "美联储讲话",
-      "text": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "美联储利率与美元流动性"
-        ],
-        "concepts": [
-          "联邦基金利率",
-          "点阵图",
-          "美债收益率",
-          "美元流动性",
-          "缩表与降息预期"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "科创50ETF",
-            "恒生科技ETF",
-            "紫金矿业",
-            "黄金ETF"
-          ],
-          "usStock": [
-            "QQQ",
-            "TLT",
-            "NVDA",
-            "GLD"
-          ],
-          "crypto": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ]
-        },
-        "analysis": "美联储常规沟通或政策纪要披露，市场对照既有加息/降息路径核对预期差，短线以美元指数与 10Y 美债反应作为风向标。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-03-fomc-boj-ecb"
-        ]
-      }
     }
   ],
   "themeTrends7d": [
+    {
+      "name": "BTC 现货 ETF、机构增持与储备叙事",
+      "count": 7,
+      "activeDays": 4,
+      "bullCount": 1,
+      "bearCount": 0,
+      "bias": "偏多催化",
+      "latestTitle": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "latestDate": "2026-12-30"
+    },
     {
       "name": "加密监管法案、SEC 执法与银行牌照",
       "count": 5,
@@ -2573,14 +3032,14 @@
       "latestDate": "2026-12-29"
     },
     {
-      "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 6,
+      "name": "黄金与贵金属避险周期",
+      "count": 4,
       "activeDays": 3,
-      "bullCount": 1,
+      "bullCount": 0,
       "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "latestDate": "2026-12-29"
+      "bias": "中性观察",
+      "latestTitle": "现货黄金失守3550美元/盎司，日内跌1.25%。",
+      "latestDate": "2026-12-30"
     },
     {
       "name": "国产芯片、半导体设备与自主可控",
@@ -2593,6 +3052,26 @@
       "latestDate": "2026-12-29"
     },
     {
+      "name": "商业航天、卫星互联网与低空经济",
+      "count": 6,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "SpaceX申请部署月球通信卫星网络，计划发射605颗卫星",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "AI 算力、光模块与液冷基建",
+      "count": 6,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "报道：黄仁勋麻烦不断，英伟达对AI市场的掌控开始松动",
+      "latestDate": "2026-12-30"
+    },
+    {
       "name": "量子科技、密码迁移与网络安全",
       "count": 6,
       "activeDays": 2,
@@ -2603,64 +3082,34 @@
       "latestDate": "2026-12-29"
     },
     {
-      "name": "黄金与贵金属避险周期",
+      "name": "AI 大模型、Agent 与软件商业化",
+      "count": 4,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 4,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击。上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "原油、天然气与能源化工周期",
       "count": 3,
       "activeDays": 2,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "阿根廷将“黄金护照”价格上调至50万美元",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "商业航天、卫星互联网与低空经济",
-      "count": 5,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "【SpaceX提交Lunarlink月球通信网络申请，拟发射605颗卫星搭建月球通信网络】一份新提交的文件显示，SpaceX已向美国联邦通信委员会（FCC）申请",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "AI 算力、光模块与液冷基建",
-      "count": 5,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "【美股盘前：“七姐妹”涨跌不一】英伟达涨0.53%，苹果跌0.05%，微软涨0.04%，谷歌涨0.15%，亚马逊跌0.07%，Meta跌0.14%，特斯拉跌0.",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "创新药、CXO 与医药出海",
-      "count": 3,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "兴齐眼药：SQ-25042眼内注射溶液完成I期临床试验首例试验参与者入组，正式进入I期临床试验，适应症为新生血管性（湿性）年龄相关性黄斑变性。（nAMD）",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 2,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "哥伦比亚总统：指示相关部门简化获取现有税收和关税优惠的程序。能源与矿业部必须在最多15天内提交决议草案及实施路线图。国家应致力于让公民生活更便利，而非更复杂。",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "券商、互金、并购重组与资本市场改革",
-      "count": 2,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "近期证监会正在研究推出一批主动ETF联接基金，并在此基础上研究推出第二批主动ETF。（上证报）",
-      "latestDate": "2026-12-29"
+      "latestTitle": "WTI原油日内跌幅达1.0%，报79.09美元/桶。 纽约金日内跌幅达1.0%，报3567.05美元/盎司。",
+      "latestDate": "2026-12-30"
     }
   ]
 }
