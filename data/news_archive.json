@@ -1,8 +1,388 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T16:43:09+08:00",
+  "updatedAt": "2026-12-29T17:04:12+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-伦敦金属交易所lme铝库存减少500",
+      "date": "2026-12-29",
+      "time": "12-29 17:03",
+      "source": "见闻·全球",
+      "text": "伦敦金属交易所（LME）：铝库存减少500吨，铜库存减少450吨，锌库存减少1450吨，锡库存减少70吨，铅库存减少1525吨，镍库存减少1782吨。",
+      "link": "https://wallstreetcn.com/livenews/3222391",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "铜铝、稀土与战略有色金属"
+        ],
+        "concepts": [
+          "工业铜",
+          "稀土永磁",
+          "电解铝",
+          "资源供给收缩",
+          "工业有色ETF"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "紫金矿业",
+            "洛阳钼业",
+            "北方稀土",
+            "中国铝业",
+            "有色ETF"
+          ],
+          "usStock": [
+            "FCX",
+            "SCCO",
+            "COPX"
+          ],
+          "crypto": []
+        },
+        "analysis": "有色金属平稳运行，观察中美 PMI 与交易所库存周度变化。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-兴齐眼药sq25042眼内注射溶液完",
+      "date": "2026-12-29",
+      "time": "12-29 17:02",
+      "source": "见闻·A股",
+      "text": "兴齐眼药：SQ-25042眼内注射溶液完成I期临床试验首例试验参与者入组，正式进入I期临床试验，适应症为新生血管性（湿性）年龄相关性黄斑变性。（nAMD）",
+      "link": "https://wallstreetcn.com/livenews/3222389",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "创新药、CXO 与医药出海"
+        ],
+        "concepts": [
+          "BD出海授权",
+          "ADC与双抗",
+          "GLP-1减肥药",
+          "医保谈判",
+          "CXO订单"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "恒瑞医药",
+            "药明康德",
+            "百济神州",
+            "创新药ETF",
+            "恒生医药ETF"
+          ],
+          "usStock": [
+            "LLY",
+            "NVO",
+            "XBI"
+          ],
+          "crypto": []
+        },
+        "analysis": "医药行业常规进展，持续跟踪 JPM 大会合作签约与医保支付政策动向。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-jpm"
+        ]
+      }
+    },
+    {
+      "id": "fl-12月29日三未信安与腾讯云在深圳签",
+      "date": "2026-12-29",
+      "time": "12-29 17:01",
+      "source": "见闻·A股",
+      "text": "12月29日，三未信安与腾讯云在深圳签署战略合作协议，共同推进抗量子密码服务。",
+      "link": "https://wallstreetcn.com/livenews/3222387",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-美股太空概念股盘前普涨spacex涨",
+      "date": "2026-12-29",
+      "time": "12-29 17:00",
+      "source": "新浪7×24",
+      "text": "【美股太空概念股盘前普涨】SpaceX涨0.57%，Rocket Lab涨0.91%，Planet Labs涨1.30%，AST SpaceMobile涨1.68%，Intuitive Machines涨0.72%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfuvve9809178.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-美股盘前“七姐妹”涨跌不一英伟达涨0",
+      "date": "2026-12-29",
+      "time": "12-29 17:00",
+      "source": "新浪7×24",
+      "text": "【美股盘前：“七姐妹”涨跌不一】英伟达涨0.53%，苹果跌0.05%，微软涨0.04%，谷歌涨0.15%，亚马逊跌0.07%，Meta跌0.14%，特斯拉跌0.04%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfuvve9809163.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "美股盘前",
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息"
+          ],
+          "usStock": [
+            "META",
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2026-12-ambush-window"
+        ]
+      }
+    },
+    {
+      "id": "fl-美股光通信股盘前普涨lumentum",
+      "date": "2026-12-29",
+      "time": "12-29 17:00",
+      "source": "新浪7×24",
+      "text": "【美股光通信股盘前普涨】Lumentum涨1.29%，康宁涨0.61%，Coherent涨2.19%，应用光电涨1.95%，Ciena涨0.16%，博通涨0.34%，迈威尔科技涨0.58%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-29/doc-inkfuvve9809152.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2026-12-ambush-window"
+        ]
+      }
+    },
+    {
+      "id": "fl-10天6板天融信公司暂未形成后量子密",
+      "date": "2026-12-29",
+      "time": "12-29 16:53",
+      "source": "见闻·全球",
+      "text": "10天6板天融信：公司暂未形成后量子密码相关产品收入",
+      "link": "https://wallstreetcn.com/livenews/3222385",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-腾讯云与三未信安签署战略合作协议共同",
+      "date": "2026-12-29",
+      "time": "12-29 16:52",
+      "source": "见闻·全球",
+      "text": "腾讯云与三未信安签署战略合作协议，共同推进抗量子密码服务",
+      "link": "https://wallstreetcn.com/livenews/3222384",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
     {
       "id": "fl-诺和诺德回应玛仕度肽临床试验优于司美",
       "date": "2026-12-29",
@@ -283,7 +663,7 @@
       "id": "fl-美国国债价格延续跌势10年期美债收益",
       "date": "2026-12-29",
       "time": "12-29 16:18",
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "text": "美国国债价格延续跌势，10年期美债收益率上升6个基点至5.08%。",
       "link": "https://wallstreetcn.com/livenews/3222348",
       "impact": {
@@ -1471,6 +1851,53 @@
       }
     },
     {
+      "id": "hd-上交所党委传达学习贯彻中央经济工作会",
+      "date": "2026-12-16",
+      "time": "2026-12-16",
+      "source": "上交所要闻",
+      "text": "上交所党委传达学习贯彻中央经济工作会议精神",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议",
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富",
+            "中信证券"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。 同步留意「券商、互金、并购重组与资本市场改革」跨线联动。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
       "id": "hd-bowmancrosscurrent",
       "date": "2026-12-16",
       "time": "2026-12-16",
@@ -1520,53 +1947,6 @@
           "2027-03-fomc-boj-ecb"
         ]
       }
-    },
-    {
-      "id": "hd-上交所党委传达学习贯彻中央经济工作会",
-      "date": "2026-12-16",
-      "time": "2026-12-16",
-      "source": "上交所要闻",
-      "text": "上交所党委传达学习贯彻中央经济工作会议精神",
-      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "中国财政扩张与重大政策会议",
-          "券商、互金、并购重组与资本市场改革"
-        ],
-        "concepts": [
-          "特别国债",
-          "投资于人",
-          "扩内需",
-          "政治局会议",
-          "经济工作会议",
-          "化债"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "沪深300ETF",
-            "消费ETF",
-            "美的集团",
-            "海尔智家",
-            "东方财富",
-            "中信证券"
-          ],
-          "usStock": [
-            "FXI",
-            "KWEB"
-          ],
-          "crypto": []
-        },
-        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。 同步留意「券商、互金、并购重组与资本市场改革」跨线联动。",
-        "relatedEventIds": [
-          "2027-03-lianghui",
-          "2026-12-cewc"
-        ]
-      }
     }
   ],
   "themeTrends7d": [
@@ -1601,23 +1981,33 @@
       "latestDate": "2026-12-29"
     },
     {
+      "name": "量子科技、密码迁移与网络安全",
+      "count": 5,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "12月29日，三未信安与腾讯云在深圳签署战略合作协议，共同推进抗量子密码服务。",
+      "latestDate": "2026-12-29"
+    },
+    {
       "name": "AI 算力、光模块与液冷基建",
+      "count": 5,
+      "activeDays": 1,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "【美股盘前：“七姐妹”涨跌不一】英伟达涨0.53%，苹果跌0.05%，微软涨0.04%，谷歌涨0.15%，亚马逊跌0.07%，Meta跌0.14%，特斯拉跌0.",
+      "latestDate": "2026-12-29"
+    },
+    {
+      "name": "创新药、CXO 与医药出海",
       "count": 3,
       "activeDays": 1,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "分化博弈",
-      "latestTitle": "超颖电子：全资子公司泰国超颖拟投资约70.4亿元建设AI算力高阶印制电路板项目第二期",
-      "latestDate": "2026-12-29"
-    },
-    {
-      "name": "创新药、CXO 与医药出海",
-      "count": 2,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "诺和诺德回应玛仕度肽临床试验优于司美格鲁肽：研究指标与证据不全",
+      "latestTitle": "兴齐眼药：SQ-25042眼内注射溶液完成I期临床试验首例试验参与者入组，正式进入I期临床试验，适应症为新生血管性（湿性）年龄相关性黄斑变性。（nAMD）",
       "latestDate": "2026-12-29"
     },
     {
@@ -1641,33 +2031,23 @@
       "latestDate": "2026-12-29"
     },
     {
-      "name": "量子科技、密码迁移与网络安全",
-      "count": 2,
-      "activeDays": 1,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "网络安全板块高开，天融信竞价涨停，飞天诚信、永信至诚、启明星辰、数字认证、安恒信息等跟涨。",
-      "latestDate": "2026-12-28"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
+      "name": "铜铝、稀土与战略有色金属",
       "count": 1,
       "activeDays": 1,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "乌克兰能源部称，在俄罗斯夜间袭击后，乌克兰九个地区部分断电。",
+      "latestTitle": "伦敦金属交易所（LME）：铝库存减少500吨，铜库存减少450吨，锌库存减少1450吨，锡库存减少70吨，铅库存减少1525吨，镍库存减少1782吨。",
       "latestDate": "2026-12-29"
     },
     {
-      "name": "美联储利率与美元流动性",
+      "name": "商业航天、卫星互联网与低空经济",
       "count": 1,
       "activeDays": 1,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "美国国债价格延续跌势，10年期美债收益率上升6个基点至5.08%。",
+      "latestTitle": "【美股太空概念股盘前普涨】SpaceX涨0.57%，Rocket Lab涨0.91%，Planet Labs涨1.30%，AST SpaceMobile涨1.6",
       "latestDate": "2026-12-29"
     }
   ]
