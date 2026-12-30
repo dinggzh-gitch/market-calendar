@@ -1,8 +1,565 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:38:12+08:00",
+  "updatedAt": "2026-12-30T12:52:08+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-法国数千万房产所有者税务数据因网络攻",
+      "date": "2026-12-30",
+      "time": "12-30 12:52",
+      "source": "新浪7×24",
+      "text": "【法国数千万房产所有者税务数据因网络攻击失窃】法国一家专门监测网络攻击的网站29日说，法国税务部门涉及数千万房产所有者的数据在一次网络攻击中失窃。FrenchBreaches网站表示，其获取的一份技术文件显示，黑客声称盗走8100万条房产登记记录，包含3500万名个人和近350万家企业以及其他法人…",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "多家上市公司互动澄清“无相关业务”往往是纯题材炒作退潮信号，切忌高位盲目接力蹭概念标的。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-通则康威公司客户主要为全球范围内电信",
+      "date": "2026-12-30",
+      "time": "12-30 12:50",
+      "source": "新浪7×24",
+      "text": "【通则康威：公司客户主要为全球范围内电信运营商，主要采用国产化芯片方案】通则康威在互动平台表示，公司客户主要为全球范围内电信运营商，主要采用国产化芯片方案，同时根据客户需求，部分芯片的原产地为境外国家和地区;2023年度、2024年度、2025年度，公司基于境内国产芯片的产品收入占主营业务收入比重…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunk5216147.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "国产芯片、半导体设备与自主可控"
+        ],
+        "concepts": [
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "通则康威",
+            "中芯国际",
+            "北方华创",
+            "海光信息",
+            "寒武纪",
+            "兆易创新"
+          ],
+          "usStock": [
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
+            "SOXX"
+          ],
+          "crypto": []
+        },
+        "analysis": "国产先进制程突破、存储涨价或大基金加码直接提振 A 股半导体自主可控主线，设备、材料与国产算力芯片弹性居前。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-美元/日元下跌0.27%至162.3",
+      "date": "2026-12-30",
+      "time": "12-30 12:49",
+      "source": "新浪7×24",
+      "text": "美元/日元下跌0.27%，至162.3250。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunk5215598.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "日央行政策与日元套息交易"
+        ],
+        "concepts": [
+          "日元套息平仓",
+          "日本国债收益率",
+          "日央行加息",
+          "亚洲汇率联动"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "纳指ETF",
+            "日经ETF",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "QQQ",
+            "NVDA",
+            "EWJ"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "日央行例行数据或表态发布，持续跟踪日本薪资与核心 CPI 对后续加息节奏的指引。",
+        "relatedEventIds": [
+          "2027-01-boj",
+          "2026-01-boj"
+        ]
+      }
+    },
+    {
+      "id": "fl-猎奇智能截至目前公司出口到美国市场的",
+      "date": "2026-12-30",
+      "time": "12-30 12:48",
+      "source": "新浪7×24",
+      "text": "【猎奇智能：截至目前，公司出口到美国市场的产品占比很小】有投资者向猎奇智能（301661.SZ）提问，请问公司日常生产所需的设备设施是否受美国对华出口限制政策的影响？公司的产品是否出口到美国市场？12月30日，公司回答表示，公司专注于光模块封装设备的性能提升，并具备光互联产品封装全流程设备的开发能…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunh9367189.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "猎奇智能(301661.SZ)",
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-宁德时代工人或迎“不加班春节”？各基",
+      "date": "2026-12-30",
+      "time": "12-30 12:46",
+      "source": "新浪7×24",
+      "text": "【宁德时代工人或迎“不加班春节”？各基地政策不同，有的已发留守安排】12月30日消息，近日有报道称，目前宁德时代各个基地还没开始动员员工春节留守，工人们或将度过一个不用加班的春节。根据往年情况，12月下旬宁德时代会开出3倍工资，动员工人春节留厂加班。宁德时代各个生产基地的政策并不相同。据多位宁德时…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunh9365653.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-01-earnings-preview"
+        ]
+      }
+    },
+    {
+      "id": "fl-超强厄尔尼诺峰值持续至2027年1月",
+      "date": "2026-12-30",
+      "time": "12-30 12:45",
+      "source": "新浪7×24",
+      "text": "【超强厄尔尼诺峰值持续至2027年1月，2月起逐步衰减】国家气候中心最新监测显示，赤道中东太平洋2026年5月进入厄尔尼诺状态，9月形成超强厄尔尼诺事件；12月前5候赤道中东太平洋的关键监测区域平均海表温度比常年同期偏高3.6℃，预计峰值状态将持续至2027年1月，峰值强度在3.5℃左右，2月起逐…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunq1418764.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-巴拿马航空30日将恢复往返古巴航班巴",
+      "date": "2026-12-30",
+      "time": "12-30 12:41",
+      "source": "新浪7×24",
+      "text": "【巴拿马航空30日将恢复往返古巴航班】巴拿马航空公司29日晚发布公告说，将于30日恢复往返古巴的航班，航班时刻有所调整，仅在白天执飞。 公告说，将继续关注局势进展并评估航班运营条件。 巴拿马航空是连接古巴与地区其他国家的重要航空运输商，此前通常每天执飞3班往返巴拿马首都巴拿马城与古巴首都哈瓦那的客…",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "假期临近或数据兑现不及预期时，情绪题材往往退潮极快，严格遵循「节前兑现、破位止损」纪律。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-卧安机器人盘中暴跌超53%1.56亿",
+      "date": "2026-12-30",
+      "time": "12-30 12:38",
+      "source": "新浪7×24",
+      "text": "【卧安机器人盘中暴跌超53%，1.56亿股解禁冲击市场】上市一周年之际，卧安机器人（06600.HK）遭遇了一场资本市场的压力测试。12月30日，卧安机器人股价开盘后大幅跳水，盘中最高跌幅超过53%。记者就此事联系该公司，公司方面表示不予置评。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunn0833662.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "监管严查违规杠杆或市场持续缩量会压制券商经纪与自营弹性，板块易回归箱体震荡。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-印度塔塔电力预计数据中心业务潜在储备",
+      "date": "2026-12-30",
+      "time": "12-30 12:38",
+      "source": "新浪7×24",
+      "text": "【印度塔塔电力预计数据中心业务潜在储备规模超3.8吉瓦 正与20家运营商接洽】当地时间12月30日，印度塔塔电力（Tata Power）表示，公司数据中心电力与基础设施潜在项目储备规模已突破3.8吉瓦（GW），较此前披露的2.8吉瓦增加1吉瓦。目前，塔塔电力正与全球及印度本土共20家数据中心运营商…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwunq1413818.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-乖宝宠物向不特定对象发行可转换公司债",
+      "date": "2026-12-30",
+      "time": "12-30 12:15",
+      "source": "见闻·A股",
+      "text": "乖宝宠物：向不特定对象发行可转换公司债券申请获深交所受理，公司于2026年12月29日收到受理通知，深交所认为申请文件齐备，决定予以受理。",
+      "link": "https://wallstreetcn.com/livenews/3223010",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-2027元旦档新片预售票房破亿",
+      "date": "2026-12-30",
+      "time": "12-30 12:15",
+      "source": "见闻·A股",
+      "text": "2027元旦档新片预售票房破亿",
+      "link": "https://wallstreetcn.com/livenews/3223009",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "美的集团",
+            "贵州茅台",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-coinbaseconfirms$8",
+      "date": "2026-12-30",
+      "time": "12-30 11:58",
+      "source": "Cointelegraph",
+      "text": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
     {
       "id": "fl-珈伟新能深圳坪山区野宝1.3mw分布",
       "date": "2026-12-30",
@@ -4445,12 +5002,12 @@
   "themeTrends7d": [
     {
       "name": "加密监管法案、SEC 执法与银行牌照",
-      "count": 7,
+      "count": 8,
       "activeDays": 5,
       "bullCount": 0,
       "bearCount": 2,
       "bias": "偏空承压",
-      "latestTitle": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "latestTitle": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "latestDate": "2026-12-30"
     },
     {
@@ -4465,22 +5022,22 @@
     },
     {
       "name": "国产芯片、半导体设备与自主可控",
-      "count": 4,
+      "count": 5,
       "activeDays": 4,
-      "bullCount": 0,
+      "bullCount": 1,
       "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查",
+      "bias": "偏多催化",
+      "latestTitle": "【通则康威：公司客户主要为全球范围内电信运营商，主要采用国产化芯片方案】通则康威在互动平台表示，公司客户主要为全球范围内电信运营商，主要采用国产化芯片方案，同时",
       "latestDate": "2026-12-30"
     },
     {
       "name": "量子科技、密码迁移与网络安全",
-      "count": 7,
+      "count": 8,
       "activeDays": 3,
       "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "两家比利时财富管理银行在遭遇网络安全威胁后，已暂时关闭其官方网站和手机应用程序，客户无法通过线上渠道访问账户。相关安全检查仍在进行中。（布鲁塞尔时报）",
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "【法国数千万房产所有者税务数据因网络攻击失窃】法国一家专门监测网络攻击的网站29日说，法国税务部门涉及数千万房产所有者的数据在一次网络攻击中失窃。FrenchB",
       "latestDate": "2026-12-30"
     },
     {
@@ -4491,6 +5048,26 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "AI 算力、光模块与液冷基建",
+      "count": 8,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "【猎奇智能：截至目前，公司出口到美国市场的产品占比很小】有投资者向猎奇智能（301661.SZ）提问，请问公司日常生产所需的设备设施是否受美国对华出口限制政策的",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 6,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "【超强厄尔尼诺峰值持续至2027年1月，2月起逐步衰减】国家气候中心最新监测显示，赤道中东太平洋2026年5月进入厄尔尼诺状态，9月形成超强厄尔尼诺事件；12月",
       "latestDate": "2026-12-30"
     },
     {
@@ -4514,33 +5091,13 @@
       "latestDate": "2026-12-30"
     },
     {
-      "name": "AI 算力、光模块与液冷基建",
-      "count": 6,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "报道：黄仁勋麻烦不断，英伟达对AI市场的掌控开始松动",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
+      "name": "券商、互金、并购重组与资本市场改革",
       "count": 5,
       "activeDays": 2,
       "bullCount": 0,
-      "bearCount": 1,
+      "bearCount": 2,
       "bias": "偏空承压",
-      "latestTitle": "也门胡塞武装控制的人道主义行动协调中心表示，这些港口将成为胡塞武装的“军事行动区”。",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "原油、天然气与能源化工周期",
-      "count": 4,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "【行业周报：美国上周API原油库存增超800万桶】美国石油协会（API）数据显示，上周，美国API原油库存 +850万桶，之前一周 +248.4万桶。上周API",
+      "latestTitle": "【卧安机器人盘中暴跌超53%，1.56亿股解禁冲击市场】上市一周年之际，卧安机器人（06600.HK）遭遇了一场资本市场的压力测试。12月30日，卧安机器人股价",
       "latestDate": "2026-12-30"
     }
   ]
