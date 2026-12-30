@@ -1,8 +1,243 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T21:38:20+08:00",
+  "updatedAt": "2026-12-31T07:44:23+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-华泰证券白酒行业或已进入本轮调整的底",
+      "date": "2026-12-31",
+      "time": "12-31 07:41",
+      "source": "新浪7×24",
+      "text": "【华泰证券：白酒行业或已进入本轮调整的底部区间】华泰证券研报称，白酒行业或已进入本轮调整的底部区间，渠道改善正逐步向报表传导。当前筹码、需求与经营端出现更多相互印证的信号，本轮行业调整时间与幅度均较上轮更大，机构配置和估值已处低位，大众需求支撑基本盘，部分企业收入与利润同步转正。判断2027年行业…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfynvn8988659.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "华泰证券",
+            "美的集团",
+            "贵州茅台",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-华泰证券创业板做市落地夯实稳市基础券",
+      "date": "2026-12-31",
+      "time": "12-31 07:40",
+      "source": "新浪7×24",
+      "text": "【华泰证券：创业板做市落地夯实稳市基础 券商板块具备投资机会】华泰证券研报称，12月29日，创业板做市商制度正式落地，延续近期政策稳市基调。创业板引入做市商制度，进一步拓宽券商专业中介服务空间，推动券商发挥研究定价、资本配置及风险管理优势，在提升资本市场运行质效的过程中拓展盈利来源。华泰证券认为，…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfynvn8988053.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "华泰证券",
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "资本市场稳市机制、中长期资金入市或并购重组政策落地，直接提振大盘情绪风向标，券商与互金软件往往充当突破冲关旗手。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-anthropicceo阿莫迪必须在",
+      "date": "2026-12-31",
+      "time": "12-31 07:36",
+      "source": "新浪7×24",
+      "text": "Anthropic CEO 阿莫迪：必须在安全领域展开“向上竞争”（争先提升安全标准）。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfynvq4832552.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-anthropicceo阿莫迪ant",
+      "date": "2026-12-31",
+      "time": "12-31 07:35",
+      "source": "新浪7×24",
+      "text": "Anthropic CEO 阿莫迪：Anthropic 的安全防护必须大幅加强。Anthropic避免了在本周的攻击中受损。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfynvs0458047.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-年内公募基金分红超1900亿元",
+      "date": "2026-12-31",
+      "time": "12-31 06:50",
+      "source": "见闻·全球",
+      "text": "年内公募基金分红超1900亿元",
+      "link": "https://wallstreetcn.com/livenews/3223822",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "红利高股息、银行与保险防守链"
+        ],
+        "concepts": [
+          "高股息红利",
+          "国有大行",
+          "险资举牌",
+          "市值管理",
+          "长债收益率下行"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "长江电力",
+            "中国神华",
+            "工商银行",
+            "中国平安",
+            "红利低波ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "高股息板块稳健运行，关注年报分红预案与 10Y 国债收益率走势。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2026-12-cewc"
+        ]
+      }
+    },
     {
       "id": "fl-苏豪弘业控股股东披露解决同业竞争事项",
       "date": "2026-12-30",
@@ -5557,16 +5792,6 @@
   ],
   "themeTrends7d": [
     {
-      "name": "加密监管法案、SEC 执法与银行牌照",
-      "count": 10,
-      "activeDays": 5,
-      "bullCount": 0,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "latestDate": "2026-12-30"
-    },
-    {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
       "count": 10,
       "activeDays": 4,
@@ -5574,6 +5799,16 @@
       "bearCount": 0,
       "bias": "偏多催化",
       "latestTitle": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "加密监管法案、SEC 执法与银行牌照",
+      "count": 9,
+      "activeDays": 4,
+      "bullCount": 0,
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
       "latestDate": "2026-12-30"
     },
     {
@@ -5587,6 +5822,16 @@
       "latestDate": "2026-12-30"
     },
     {
+      "name": "AI 大模型、Agent 与软件商业化",
+      "count": 10,
+      "activeDays": 3,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "Anthropic CEO 阿莫迪：必须在安全领域展开“向上竞争”（争先提升安全标准）。",
+      "latestDate": "2026-12-31"
+    },
+    {
       "name": "量子科技、密码迁移与网络安全",
       "count": 9,
       "activeDays": 3,
@@ -5597,6 +5842,16 @@
       "latestDate": "2026-12-30"
     },
     {
+      "name": "券商、互金、并购重组与资本市场改革",
+      "count": 6,
+      "activeDays": 3,
+      "bullCount": 1,
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "【华泰证券：创业板做市落地夯实稳市基础 券商板块具备投资机会】华泰证券研报称，12月29日，创业板做市商制度正式落地，延续近期政策稳市基调。创业板引入做市商制度",
+      "latestDate": "2026-12-31"
+    },
+    {
       "name": "黄金与贵金属避险周期",
       "count": 5,
       "activeDays": 3,
@@ -5604,16 +5859,6 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "AI 大模型、Agent 与软件商业化",
-      "count": 8,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "【玉渊谭天：美国卡住算力，不代表就能锁定AI的胜负】玉渊谭天发文表示，AI竞争的胜负，远不只是算力之争。 第一，模型更强，不代表AI真正更强。 能不能做出一个模",
       "latestDate": "2026-12-30"
     },
     {
@@ -5644,16 +5889,6 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "SpaceX申请部署月球通信卫星网络，计划发射605颗卫星",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "原油、天然气与能源化工周期",
-      "count": 5,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "【苏豪弘业：控股股东披露解决同业竞争事项进展】苏豪弘业公告称，公司控股股东苏豪控股集团此前已将解决同业竞争承诺履行期限延长至2028年7月27日，近日披露相关进",
       "latestDate": "2026-12-30"
     }
   ]
