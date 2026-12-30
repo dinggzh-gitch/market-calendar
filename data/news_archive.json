@@ -1,8 +1,564 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:52:08+08:00",
+  "updatedAt": "2026-12-30T21:38:20+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-苏豪弘业控股股东披露解决同业竞争事项",
+      "date": "2026-12-30",
+      "time": "12-30 21:35",
+      "source": "新浪7×24",
+      "text": "【苏豪弘业：控股股东披露解决同业竞争事项进展】苏豪弘业公告称，公司控股股东苏豪控股集团此前已将解决同业竞争承诺履行期限延长至2028年7月27日，近日披露相关进展：拟将与公司构成同业竞争的机电设备业务主体股权置入公司；公司将逐步退出与苏豪控股集团存在同业竞争的煤炭、成品油大宗贸易业务，相关资源将向…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfxrse1291028.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "苏豪弘业",
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局纽瓦克机场地面停运",
+      "date": "2026-12-30",
+      "time": "12-30 21:34",
+      "source": "新浪7×24",
+      "text": "美国联邦航空管理局：纽瓦克机场地面停运预计将持续至美国东部时间上午9:30（北京时间22:30）。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfxrsa0710015.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-由于飞机故障美国联邦航空管理局下令纽",
+      "date": "2026-12-30",
+      "time": "12-30 21:33",
+      "source": "新浪7×24",
+      "text": "由于飞机故障，美国联邦航空管理局下令纽瓦克机场停飞。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfxrrw9235684.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-欧洲央行管委kocher称各国削减赤",
+      "date": "2026-12-30",
+      "time": "12-30 21:28",
+      "source": "见闻·全球",
+      "text": "欧洲央行管委Kocher称各国削减赤字是平息债市忧虑的关键",
+      "link": "https://wallstreetcn.com/livenews/3223644",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "欧央行利率与欧洲宏观"
+        ],
+        "concepts": [
+          "欧元区通胀",
+          "欧央行存款利率",
+          "欧元汇率",
+          "欧洲能源成本"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "黄金ETF",
+            "出口链家电"
+          ],
+          "usStock": [
+            "FXE",
+            "DXY",
+            "GLD"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "欧央行官员例行发声，关注其对欧洲能源价格与通胀路径的最新定调。",
+        "relatedEventIds": [
+          "2027-02-ecb",
+          "2026-12-ecb-boj"
+        ]
+      }
+    },
+    {
+      "id": "fl-欧洲央行的kocher称各国削减赤字",
+      "date": "2026-12-30",
+      "time": "12-30 21:25",
+      "source": "新浪7×24",
+      "text": "【欧洲央行的Kocher称各国削减赤字是平息债市忧虑的关键】欧洲央行管理委员会委员Martin Kocher表示，欧洲央行有办法应对债券市场的紧张情绪，但要平息担忧，关键在于各国政府，它们需要加大力度削减预算赤字。“金融市场近几个月已经平静了一些，债券收益率差也已收窄，”他在回应有关投资者对法国财…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfxrsa0704403.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "欧央行利率与欧洲宏观"
+        ],
+        "concepts": [
+          "欧元区通胀",
+          "欧央行存款利率",
+          "欧元汇率",
+          "欧洲能源成本"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "黄金ETF",
+            "出口链家电"
+          ],
+          "usStock": [
+            "FXE",
+            "DXY",
+            "GLD"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "欧央行内部对通胀与增长的权衡出现分歧，短线主要通过欧元兑美元汇率间接传导至大宗商品与全球资产。",
+        "relatedEventIds": [
+          "2027-02-ecb",
+          "2026-12-ecb-boj"
+        ]
+      }
+    },
+    {
+      "id": "fl-玉渊谭天美国卡住算力不代表就能锁定a",
+      "date": "2026-12-30",
+      "time": "12-30 21:24",
+      "source": "新浪7×24",
+      "text": "【玉渊谭天：美国卡住算力，不代表就能锁定AI的胜负】玉渊谭天发文表示，AI竞争的胜负，远不只是算力之争。 第一，模型更强，不代表AI真正更强。 能不能做出一个模型是一回事；交给它任务能不能做好、做完能创造多少价值，又是另一回事。 一项关于大模型信息压缩的研究发现：当负责压缩的模型从40亿参数换成3…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfxrse1284445.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "玉渊谭天",
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-玉渊谭天智谱等国产大模型企业正在推进",
+      "date": "2026-12-30",
+      "time": "12-30 21:13",
+      "source": "见闻·A股",
+      "text": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布",
+      "link": "https://wallstreetcn.com/livenews/3223627",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "国产芯片、半导体设备与自主可控",
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "海光信息",
+            "寒武纪",
+            "兆易创新",
+            "半导体ETF"
+          ],
+          "usStock": [
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
+            "SOXX"
+          ],
+          "crypto": [
+            "FET",
+            "TAO"
+          ]
+        },
+        "analysis": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。 同步留意「AI 大模型、Agent 与软件商业化」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-12-cewc-monkey"
+        ]
+      }
+    },
+    {
+      "id": "fl-usjudgefreezesappr",
+      "date": "2026-12-30",
+      "time": "12-30 21:07",
+      "source": "Cointelegraph",
+      "text": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
+    {
+      "id": "fl-wouldbitcoinsurviv",
+      "date": "2026-12-30",
+      "time": "12-30 21:03",
+      "source": "Cointelegraph",
+      "text": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-quantumxlabs美股盘前一度",
+      "date": "2026-12-30",
+      "time": "12-30 20:52",
+      "source": "见闻·美股",
+      "text": "Quantum X Labs美股盘前一度涨约7%，公司表示，Qatacomb通过Amazon Braket在Rigetti的108量子比特量子处理器上完成了加密实验，已为Qatacomb加密技术提交美国专利申请。",
+      "link": "https://wallstreetcn.com/livenews/3223610",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-特斯拉上海超级工厂年产量首次突破百万",
+      "date": "2026-12-30",
+      "time": "12-30 20:44",
+      "source": "见闻·美股",
+      "text": "特斯拉上海超级工厂年产量首次突破百万辆",
+      "link": "https://wallstreetcn.com/livenews/3223608",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "固态电池技术突破、储能出海放量或行业“反内卷”稳价改善新能源盈利预期，资金回流龙头电池、储能逆变器与高阶智驾主线。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-01-earnings-preview"
+        ]
+      }
+    },
+    {
+      "id": "fl-coinbaseexeclinksa",
+      "date": "2026-12-30",
+      "time": "12-30 19:44",
+      "source": "Cointelegraph",
+      "text": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事",
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金",
+          "SEC监管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA",
+            "HOOD"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。 同步留意「加密监管法案、SEC 执法与银行牌照」跨线联动。",
+        "relatedEventIds": [
+          "2027-02-consensus-hk",
+          "2027-05-consensus-us"
+        ]
+      }
+    },
     {
       "id": "fl-法国数千万房产所有者税务数据因网络攻",
       "date": "2026-12-30",
@@ -5002,42 +5558,42 @@
   "themeTrends7d": [
     {
       "name": "加密监管法案、SEC 执法与银行牌照",
-      "count": 8,
+      "count": 10,
       "activeDays": 5,
       "bullCount": 0,
       "bearCount": 2,
       "bias": "偏空承压",
-      "latestTitle": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "latestTitle": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
       "latestDate": "2026-12-30"
     },
     {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 8,
+      "count": 10,
       "activeDays": 4,
       "bullCount": 1,
       "bearCount": 0,
       "bias": "偏多催化",
-      "latestTitle": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "latestTitle": "Would Bitcoin survive a zombie apocalypse? Big Questions",
       "latestDate": "2026-12-30"
     },
     {
       "name": "国产芯片、半导体设备与自主可控",
-      "count": 5,
+      "count": 6,
       "activeDays": 4,
       "bullCount": 1,
       "bearCount": 0,
       "bias": "偏多催化",
-      "latestTitle": "【通则康威：公司客户主要为全球范围内电信运营商，主要采用国产化芯片方案】通则康威在互动平台表示，公司客户主要为全球范围内电信运营商，主要采用国产化芯片方案，同时",
+      "latestTitle": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布",
       "latestDate": "2026-12-30"
     },
     {
       "name": "量子科技、密码迁移与网络安全",
-      "count": 8,
+      "count": 9,
       "activeDays": 3,
       "bullCount": 0,
       "bearCount": 1,
       "bias": "偏空承压",
-      "latestTitle": "【法国数千万房产所有者税务数据因网络攻击失窃】法国一家专门监测网络攻击的网站29日说，法国税务部门涉及数千万房产所有者的数据在一次网络攻击中失窃。FrenchB",
+      "latestTitle": "Quantum X Labs美股盘前一度涨约7%，公司表示，Qatacomb通过Amazon Braket在Rigetti的108量子比特量子处理器上完成了加密",
       "latestDate": "2026-12-30"
     },
     {
@@ -5048,6 +5604,16 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以",
+      "latestDate": "2026-12-30"
+    },
+    {
+      "name": "AI 大模型、Agent 与软件商业化",
+      "count": 8,
+      "activeDays": 2,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "【玉渊谭天：美国卡住算力，不代表就能锁定AI的胜负】玉渊谭天发文表示，AI竞争的胜负，远不只是算力之争。 第一，模型更强，不代表AI真正更强。 能不能做出一个模",
       "latestDate": "2026-12-30"
     },
     {
@@ -5071,16 +5637,6 @@
       "latestDate": "2026-12-30"
     },
     {
-      "name": "AI 大模型、Agent 与软件商业化",
-      "count": 6,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "甲骨文借款最高157亿美元，购买OpenAI的Jalapeño芯片",
-      "latestDate": "2026-12-30"
-    },
-    {
       "name": "商业航天、卫星互联网与低空经济",
       "count": 6,
       "activeDays": 2,
@@ -5091,13 +5647,13 @@
       "latestDate": "2026-12-30"
     },
     {
-      "name": "券商、互金、并购重组与资本市场改革",
+      "name": "原油、天然气与能源化工周期",
       "count": 5,
       "activeDays": 2,
       "bullCount": 0,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "【卧安机器人盘中暴跌超53%，1.56亿股解禁冲击市场】上市一周年之际，卧安机器人（06600.HK）遭遇了一场资本市场的压力测试。12月30日，卧安机器人股价",
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "【苏豪弘业：控股股东披露解决同业竞争事项进展】苏豪弘业公告称，公司控股股东苏豪控股集团此前已将解决同业竞争承诺履行期限延长至2028年7月27日，近日披露相关进",
       "latestDate": "2026-12-30"
     }
   ]
