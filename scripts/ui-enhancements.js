@@ -338,9 +338,10 @@
       const wk = r.pos2yPct !== null && r.pos2yPct !== undefined
         ? `${esc(r.wkStage)}(2年${Math.round(r.pos2yPct)}%)`
         : esc(r.wkStage || '--');
+      const cycBadge = r.cycleTag ? ` <span class="badge badge-policy" style="font-size:10.5px;">${esc(r.cycleTag)}</span>` : '';
       return `
         <tr>
-          <td><strong>${esc(r.name)}</strong> <span class="mono" style="color:var(--ink-muted);font-size:11.5px;">${esc(r.code)}</span></td>
+          <td><strong>${esc(r.name)}</strong> <span class="mono" style="color:var(--ink-muted);font-size:11.5px;">${esc(r.code)}</span>${cycBadge}</td>
           <td class="mono">${Number(lp).toFixed(2)} <span class="${cls}" style="font-size:11.5px;">${pct > 0 ? '+' : ''}${Number(pct).toFixed(2)}%</span></td>
           <td><span class="badge badge-cycle">${wk}</span></td>
           <td class="mono">${r.windowDays}日 [${r.boxLow}–${r.boxHigh}] 位${Math.round(r.boxPosPct)}%</td>

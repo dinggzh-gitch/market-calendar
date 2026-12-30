@@ -1,8 +1,558 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:03:53+08:00",
+  "updatedAt": "2026-12-30T11:38:12+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-珈伟新能深圳坪山区野宝1.3mw分布",
+      "date": "2026-12-30",
+      "time": "12-30 11:37",
+      "source": "新浪7×24",
+      "text": "【珈伟新能：深圳坪山区野宝1.3MW分布式光伏项目开工】据珈伟新能消息，12月29日，由珈伟新能旗下子公司珈伟绿能承建的深圳坪山野宝1.3MW分布式光伏项目正式开工。经计算，电站建成后预计25年总发电量可达2992.36万kWh，25年运营期年均发电量约119.69万kWh。可有效降低园区企业用电…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwqen5292882.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "珈伟新能",
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-01-earnings-preview"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局faa因大风天气对",
+      "date": "2026-12-30",
+      "time": "12-30 11:32",
+      "source": "新浪7×24",
+      "text": "美国联邦航空管理局（FAA）因大风天气对旧金山机场实施地面停飞。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwqen5287275.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-etf午评锂电池etf领涨2.20%",
+      "date": "2026-12-30",
+      "time": "12-30 11:32",
+      "source": "新浪7×24",
+      "text": "【ETF午评：锂电池ETF领涨2.20%，机器人ETF领跌4.37%】ETF午间收盘涨跌不一，锂电池ETF（159840）领涨2.20%，电池ETF（159775）涨2.14%，电池ETF（159755）涨2.08%，机器人ETF（159039）领跌4.37%，机器人ETF（159530）跌4.2…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwqeq0913074.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "宁德时代",
+            "比亚迪",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-01-earnings-preview"
+        ]
+      }
+    },
+    {
+      "id": "fl-2027年汽车国补升级直接购买新能源",
+      "date": "2026-12-30",
+      "time": "12-30 11:32",
+      "source": "新浪7×24",
+      "text": "【2027年汽车国补升级：直接购买新能源车也可享受，最高补1.3万元】12月29日，国家发展改革委、财政部正式发布《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。与2026年相比，2027年汽车“以旧换新”政策的支持方向，进一步向新能源汽车集中。新能源汽车报废更新、置换更新的补贴比…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwqeq0912699.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "重磅财政与顶层扩内需定调提振中长期盈利预期，北向与内资机构偏好向内需消费、顺周期核心资产及政策点名的新质生产力方向切换。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "id": "fl-午评创业板指低开低走半日跌1.01%",
+      "date": "2026-12-30",
+      "time": "12-30 11:30",
+      "source": "新浪7×24",
+      "text": "【午评：创业板指低开低走半日跌1.01%，电机、元件、消费电子板块跌幅居前】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.13%，深证成指跌0.83%，创业板指跌1.01%，北证50跌1.61%，科创50指数跌0.86%。全市场成交额7702亿元，较上日放量42亿元，全市场超4600只个股下跌…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwqen5285210.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 端侧硬件、消费电子与智能家居"
+        ],
+        "concepts": [
+          "AI眼镜",
+          "AI手机",
+          "AIPC",
+          "端侧SoC",
+          "AI智能家居",
+          "声学光学"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "午评",
+            "立讯精密",
+            "歌尔股份",
+            "恒玄科技",
+            "瑞芯微",
+            "九阳股份"
+          ],
+          "usStock": [
+            "AAPL",
+            "META",
+            "QCOM"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费电子供应链常规动态，持续关注 AI 眼镜与端侧大模型出货数据。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-商品期货早盘收盘液化石油气连续跌4.",
+      "date": "2026-12-30",
+      "time": "12-30 11:30",
+      "source": "新浪7×24",
+      "text": "【商品期货早盘收盘】液化石油气连续跌4.11%，锡连续跌3.99%，钯连续跌3.40%，甲醇连续跌2.50%，塑料连续跌2.47%。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-30/doc-inkfwqeq0910978.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "铜铝、稀土与战略有色金属"
+        ],
+        "concepts": [
+          "工业铜",
+          "稀土永磁",
+          "电解铝",
+          "资源供给收缩",
+          "工业有色ETF"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "紫金矿业",
+            "洛阳钼业",
+            "北方稀土",
+            "中国铝业",
+            "有色ETF"
+          ],
+          "usStock": [
+            "FCX",
+            "SCCO",
+            "COPX"
+          ],
+          "crypto": []
+        },
+        "analysis": "有色金属平稳运行，观察中美 PMI 与交易所库存周度变化。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-天津港年货物吞吐量首次突破6亿吨",
+      "date": "2026-12-30",
+      "time": "12-30 11:26",
+      "source": "见闻·全球",
+      "text": "天津港年货物吞吐量首次突破6亿吨",
+      "link": "https://wallstreetcn.com/livenews/3222984",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-创历史新高天津港年货物吞吐量首次突破",
+      "date": "2026-12-30",
+      "time": "12-30 11:18",
+      "source": "见闻·A股",
+      "text": "创历史新高，天津港年货物吞吐量首次突破6亿吨",
+      "link": "https://wallstreetcn.com/livenews/3222980",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "节假日前夕出行与消费预期升温，叠加年末跨年生肖与文旅暗线发酵，具备高辨识度与活跃度的主板标的易走波段脉冲。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-coinbase圣诞节期间solan",
+      "date": "2026-12-30",
+      "time": "12-30 11:06",
+      "source": "见闻·美股",
+      "text": "COINBASE：圣诞节期间SOLANA网络充值功能遭恶意攻击者利用。 无客户资金受到影响。 已部署修复程序，解决SOLANA网络充值验证漏洞。 估计公司资金损失达8750万美元。",
+      "link": "https://wallstreetcn.com/livenews/3222973",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "Solana 生态、链上活跃与 Meme 情绪"
+        ],
+        "concepts": [
+          "Solana公链",
+          "DEX交易量",
+          "Meme币周期",
+          "SOL ETF",
+          "链上风偏"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN"
+          ],
+          "crypto": [
+            "SOL",
+            "JUP",
+            "RAY",
+            "WIF"
+          ]
+        },
+        "analysis": "网络拥堵宕机、大额解锁或 Meme 退潮会快速抽干链上流动性，高弹性山寨回撤剧烈，切忌高倍合约扛单。",
+        "relatedEventIds": [
+          "2027-02-consensus-hk",
+          "2027-03-ethdenver-huawei"
+        ]
+      }
+    },
+    {
+      "id": "fl-甲骨文借款最高157亿美元购买ope",
+      "date": "2026-12-30",
+      "time": "12-30 10:44",
+      "source": "见闻·美股",
+      "text": "甲骨文借款最高157亿美元，购买OpenAI的Jalapeño芯片",
+      "link": "https://wallstreetcn.com/livenews/3222956",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国itc正式对半导体器件及其下游计",
+      "date": "2026-12-30",
+      "time": "12-30 10:38",
+      "source": "见闻·美股",
+      "text": "美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查",
+      "link": "https://wallstreetcn.com/livenews/3222951",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "国产芯片、半导体设备与自主可控"
+        ],
+        "concepts": [
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "海光信息",
+            "寒武纪",
+            "兆易创新",
+            "半导体ETF"
+          ],
+          "usStock": [
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
+            "SOXX"
+          ],
+          "crypto": []
+        },
+        "analysis": "半导体产业链常规动态，跟踪晶圆厂产能利用率与存储现货报价变化。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-microsoftaiceocall",
+      "date": "2026-12-30",
+      "time": "12-30 09:54",
+      "source": "Cointelegraph",
+      "text": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
     {
       "id": "fl-港股跨年行情关注度升温机构建议均衡配",
       "date": "2026-12-30",
@@ -3914,6 +4464,16 @@
       "latestDate": "2026-12-30"
     },
     {
+      "name": "国产芯片、半导体设备与自主可控",
+      "count": 4,
+      "activeDays": 4,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查",
+      "latestDate": "2026-12-30"
+    },
+    {
       "name": "量子科技、密码迁移与网络安全",
       "count": 7,
       "activeDays": 3,
@@ -3934,14 +4494,14 @@
       "latestDate": "2026-12-30"
     },
     {
-      "name": "国产芯片、半导体设备与自主可控",
-      "count": 3,
-      "activeDays": 3,
+      "name": "AI 大模型、Agent 与软件商业化",
+      "count": 6,
+      "activeDays": 2,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "恒指收涨0.5%，恒生科技指数涨0.48%。光通信、半导体材料、PCB板块走强，东山精密、中际旭创领涨。航空、科网股走软，中国东航、中国国航带头调整。南向资金净",
-      "latestDate": "2026-12-29"
+      "latestTitle": "甲骨文借款最高157亿美元，购买OpenAI的Jalapeño芯片",
+      "latestDate": "2026-12-30"
     },
     {
       "name": "商业航天、卫星互联网与低空经济",
@@ -3981,16 +4541,6 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "【行业周报：美国上周API原油库存增超800万桶】美国石油协会（API）数据显示，上周，美国API原油库存 +850万桶，之前一周 +248.4万桶。上周API",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "AI 大模型、Agent 与软件商业化",
-      "count": 4,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
       "latestDate": "2026-12-30"
     }
   ]

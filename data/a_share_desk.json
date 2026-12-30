@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "day": "2026-12-29",
-  "updatedAt": "2026-12-29T23:30:18+08:00",
+  "updatedAt": "2026-12-30T11:37:50+08:00",
   "marketGate": {
     "day": "2026-12-29",
     "light": "绿灯",
@@ -17,8 +17,8 @@
         "pos60_pct": 26.3,
         "vr20": 0.94,
         "lower_wick_pct": 32,
-        "livePrice": 3562.5,
-        "liveChgPct": 0.25
+        "livePrice": 3557.79,
+        "liveChgPct": -0.13
       },
       {
         "symbol": "sh000300",
@@ -29,8 +29,8 @@
         "pos60_pct": 6.8,
         "vr20": 1.01,
         "lower_wick_pct": 18,
-        "livePrice": 3912.01,
-        "liveChgPct": 0.31
+        "livePrice": 3920.94,
+        "liveChgPct": 0.23
       },
       {
         "symbol": "sz399001",
@@ -41,8 +41,8 @@
         "pos60_pct": 11.3,
         "vr20": 0.9,
         "lower_wick_pct": 35,
-        "livePrice": 10317.81,
-        "liveChgPct": 0.42
+        "livePrice": 10232.34,
+        "liveChgPct": -0.83
       },
       {
         "symbol": "sh000852",
@@ -53,14 +53,14 @@
         "pos60_pct": 24.9,
         "vr20": 0.95,
         "lower_wick_pct": 38,
-        "livePrice": 5933.72,
-        "liveChgPct": 0.61
+        "livePrice": 5814.71,
+        "liveChgPct": -2.01
       }
     ]
   },
   "watchlistStats": {
-    "total": 38,
-    "yellowCount": 28
+    "total": 48,
+    "yellowCount": 35
   },
   "filters": {
     "filteredSevereRisk": 4,
@@ -85,10 +85,11 @@
       "stopRef": 3.74,
       "pos2yPct": 3,
       "wkStage": "周线大底",
+      "cycleTag": "光伏硅料·左侧筑底",
       "riskLabel": "",
-      "score": 135.8,
-      "livePrice": 3.99,
-      "liveChgPct": -1.48
+      "score": 141.8,
+      "livePrice": 4,
+      "liveChgPct": 0.25
     },
     {
       "symbol": "sh600050",
@@ -108,56 +109,11 @@
       "stopRef": 4.03,
       "pos2yPct": 12.6,
       "wkStage": "周线大底",
+      "cycleTag": "",
       "riskLabel": "",
       "score": 132.4,
-      "livePrice": 4.28,
-      "liveChgPct": -1.38
-    },
-    {
-      "symbol": "sh600760",
-      "code": "600760",
-      "name": "中航沈飞",
-      "close": 44.04,
-      "chg1Pct": 0.25,
-      "windowDays": 90,
-      "boxLow": 41.73,
-      "boxHigh": 49.36,
-      "boxPosPct": 30.3,
-      "poc": 44.01,
-      "conc90Pct": 17.6,
-      "overheadPct": 0,
-      "clvBs": 1.23,
-      "vr5Med": 0.78,
-      "stopRef": 40.71,
-      "pos2yPct": 17.1,
-      "wkStage": "周线大底",
-      "riskLabel": "",
-      "score": 119.1,
-      "livePrice": 44.04,
-      "liveChgPct": 0.25
-    },
-    {
-      "symbol": "sh600521",
-      "code": "600521",
-      "name": "华海药业",
-      "close": 15.98,
-      "chg1Pct": -0.44,
-      "windowDays": 120,
-      "boxLow": 15.45,
-      "boxHigh": 17.93,
-      "boxPosPct": 21.4,
-      "poc": 16.55,
-      "conc90Pct": 13,
-      "overheadPct": 1.1,
-      "clvBs": 0.95,
-      "vr5Med": 0.4,
-      "stopRef": 14.78,
-      "pos2yPct": 19.3,
-      "wkStage": "周线大底",
-      "riskLabel": "",
-      "score": 116.8,
-      "livePrice": 15.98,
-      "liveChgPct": -0.44
+      "livePrice": 4.33,
+      "liveChgPct": 1.17
     },
     {
       "symbol": "sz002714",
@@ -177,16 +133,65 @@
       "stopRef": 39.22,
       "pos2yPct": 35.7,
       "wkStage": "周线低中位",
+      "cycleTag": "生猪养殖·左侧筑底",
       "riskLabel": "",
-      "score": 116.7,
-      "livePrice": 41.28,
-      "liveChgPct": 0.9
+      "score": 122.7,
+      "livePrice": 41.32,
+      "liveChgPct": 0.1
+    },
+    {
+      "symbol": "sh600760",
+      "code": "600760",
+      "name": "中航沈飞",
+      "close": 44.04,
+      "chg1Pct": 0.25,
+      "windowDays": 90,
+      "boxLow": 41.73,
+      "boxHigh": 49.36,
+      "boxPosPct": 30.3,
+      "poc": 44.01,
+      "conc90Pct": 17.6,
+      "overheadPct": 0,
+      "clvBs": 1.23,
+      "vr5Med": 0.78,
+      "stopRef": 40.71,
+      "pos2yPct": 17.1,
+      "wkStage": "周线大底",
+      "cycleTag": "",
+      "riskLabel": "",
+      "score": 119.1,
+      "livePrice": 44.28,
+      "liveChgPct": 0.54
+    },
+    {
+      "symbol": "sh600863",
+      "code": "600863",
+      "name": "华能蒙电",
+      "close": 5.15,
+      "chg1Pct": -0.58,
+      "windowDays": 60,
+      "boxLow": 4.9,
+      "boxHigh": 5.62,
+      "boxPosPct": 34.9,
+      "poc": 5.28,
+      "conc90Pct": 18.7,
+      "overheadPct": 1.8,
+      "clvBs": 1.14,
+      "vr5Med": 0.64,
+      "stopRef": 4.59,
+      "pos2yPct": 41.5,
+      "wkStage": "周线低中位",
+      "cycleTag": "光伏硅料·左侧筑底",
+      "riskLabel": "",
+      "score": 118.6,
+      "livePrice": 5.2,
+      "liveChgPct": 0.97
     }
   ],
   "weeklyReview": {
     "day": "2026-12-29",
     "is_friday": false,
-    "recent_total": 10,
+    "recent_total": 11,
     "t1": {
       "n": 0,
       "wins": 0,
@@ -204,5 +209,5 @@
     "best_plan": null,
     "worst_plan": null
   },
-  "quotesRefreshedAt": "2026-12-30T07:03:53+08:00"
+  "quotesRefreshedAt": "2026-12-30T11:38:12+08:00"
 }
