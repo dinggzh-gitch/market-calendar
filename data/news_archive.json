@@ -1,8 +1,650 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:08:13+08:00",
+  "updatedAt": "2026-12-31T19:54:40+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-“羊茅”明日开启预售！“马茅”将售至",
+      "date": "2026-12-31",
+      "time": "12-31 19:52",
+      "source": "新浪7×24",
+      "text": "【“羊茅”明日开启预售！“马茅”将售至2027年2月5日，为生肖茅台近年首次“延期”销售】12月31日，“i茅台”官方公众号发布预告，53%vol 500ml贵州茅台酒（丁未羊年）生肖酒将于2027年1月5日正式亮相，并提前于2027年1月1日～5日在“i茅台”APP开启首发预售预约。根据“i茅台…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzura0267802.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "贵州茅台",
+            "美的集团",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-元旦假期交通出行以短途为主元旦三天假",
+      "date": "2026-12-31",
+      "time": "12-31 19:52",
+      "source": "新浪7×24",
+      "text": "【元旦假期交通出行以短途为主】元旦三天假期，跨年活动、探亲访友、短途旅游叠加一起，公路自驾比例高，从今天的16时至22时，晚高峰与提前出行车流叠加，车流呈现明显的潮汐式高峰。环京津冀、长三角、珠三角及各省会城市周边车流量较大。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0847957.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-银行年末揽储“静悄悄”！元旦专属产品",
+      "date": "2026-12-31",
+      "time": "12-31 19:51",
+      "source": "新浪7×24",
+      "text": "【银行年末揽储“静悄悄”！元旦专属产品难觅踪迹，揽储从“冲规模”向客户留存倾斜】2027年元旦将至，银行网点揽储明显“降温”。12月30日，记者走访上海多家银行网点发现，元旦专属产品难觅踪迹。业内人士认为，长远来看，银行“揽储大战”或难再现，主要原因是银行资金供给较为充足、净息差承压，同时负债考核…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzura0267021.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "红利高股息、银行与保险防守链"
+        ],
+        "concepts": [
+          "高股息红利",
+          "国有大行",
+          "险资举牌",
+          "市值管理",
+          "长债收益率下行"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "长江电力",
+            "中国神华",
+            "工商银行",
+            "中国平安",
+            "红利低波ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "高股息板块稳健运行，关注年报分红预案与 10Y 国债收益率走势。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国股指期货小幅走低明年美股恐面临更",
+      "date": "2026-12-31",
+      "time": "12-31 19:50",
+      "source": "新浪7×24",
+      "text": "【美国股指期货小幅走低 明年美股恐面临更复杂的投资环境】年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给2027年前景蒙上阴影，包括中东紧张局势可能升级、美国将征收新关税以及美联储加息的前景。纽约时间6:30，美国三大股指期货下跌约0.4%。标普500指数恐在2026年最后一天…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0846967.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突",
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工",
+          "国际油价"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF",
+            "中国海油"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX",
+            "XLE"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。 同步留意「原油、天然气与能源化工周期」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-美银spacex技术优势扩大政府采购",
+      "date": "2026-12-31",
+      "time": "12-31 19:46",
+      "source": "新浪7×24",
+      "text": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太空发射成本，推动商业航天市场扩容。不过，星链在乌克兰的服务限制争议也凸显了过度依赖单一商业供应商的风险，或促使各国政府加快推进航天领域的供…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzura0264260.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "美银",
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "火箭密集发射、星座组网提速或 eVTOL 适航/政策催化直接点燃 A 股高弹性主题资金，卫星载荷、遥感应用与低空整机链活跃度提升。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-中国人民银行行长潘功胜看望慰问外汇储",
+      "date": "2026-12-31",
+      "time": "12-31 19:45",
+      "source": "见闻·全球",
+      "text": "中国人民银行行长潘功胜看望慰问外汇储备经营管理人员",
+      "link": "https://wallstreetcn.com/livenews/3224356",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "加密"
+        ],
+        "themes": [
+          "中国央行货币政策与流动性"
+        ],
+        "concepts": [
+          "降准降息",
+          "LPR报价",
+          "社融信贷",
+          "逆回购与MLF",
+          "人民币汇率"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "证券ETF",
+            "东方财富",
+            "科创50ETF",
+            "招商银行",
+            "恒生科技ETF"
+          ],
+          "usStock": [
+            "KWEB",
+            "FXI",
+            "BABA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-国常会要准确把握供销合作社综合改革方",
+      "date": "2026-12-31",
+      "time": "12-31 19:43",
+      "source": "见闻·全球",
+      "text": "国常会：要准确把握供销合作社综合改革方向",
+      "link": "https://wallstreetcn.com/livenews/3224354",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "id": "fl-国常会持续抓好烟花爆竹、矿山、交通运",
+      "date": "2026-12-31",
+      "time": "12-31 19:39",
+      "source": "见闻·全球",
+      "text": "国常会：持续抓好烟花爆竹、矿山、交通运输、危化品等重点行业专项整治",
+      "link": "https://wallstreetcn.com/livenews/3224351",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoinactiveaddre",
+      "date": "2026-12-31",
+      "time": "12-31 18:25",
+      "source": "Cointelegraph",
+      "text": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-深交所2027年四大重点工作出炉全力",
+      "date": "2026-12-31",
+      "time": "12-31 17:50",
+      "source": "见闻·美股",
+      "text": "深交所2027年四大重点工作出炉：全力维护市场平稳运行 提升服务科技创新能级",
+      "link": "https://wallstreetcn.com/livenews/3224173",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoinetfsdraw$53",
+      "date": "2026-12-31",
+      "time": "12-31 16:38",
+      "source": "Cointelegraph",
+      "text": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-英伟达拟向三星电机投资67.45亿美",
+      "date": "2026-12-31",
+      "time": "12-31 15:39",
+      "source": "见闻·美股",
+      "text": "英伟达拟向三星电机投资67.45亿美元 扩大基板产能",
+      "link": "https://wallstreetcn.com/livenews/3224353",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoindevstandsby",
+      "date": "2026-12-31",
+      "time": "12-31 13:09",
+      "source": "Cointelegraph",
+      "text": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoinbrieflytops",
+      "date": "2026-12-31",
+      "time": "12-31 10:14",
+      "source": "Cointelegraph",
+      "text": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事",
+          "加密安全漏洞、交易所风险与合约爆仓"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金",
+          "协议被黑"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。 同步留意「加密安全漏洞、交易所风险与合约爆仓」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
     {
       "id": "fl-网络安全概念涨势扩大三六零等十余股涨",
       "date": "2026-12-31",
@@ -6337,6 +6979,16 @@
   ],
   "themeTrends7d": [
     {
+      "name": "BTC 现货 ETF、机构增持与储备叙事",
+      "count": 14,
+      "activeDays": 5,
+      "bullCount": 1,
+      "bearCount": 0,
+      "bias": "偏多催化",
+      "latestTitle": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "latestDate": "2026-12-31"
+    },
+    {
       "name": "国产芯片、半导体设备与自主可控",
       "count": 8,
       "activeDays": 5,
@@ -6355,16 +7007,6 @@
       "bias": "偏空承压",
       "latestTitle": "【网络安全概念涨势扩大 三六零等十余股涨停】网络安全概念涨势扩大，天融信走出12天7板，三六零、国芯科技、紫光股份、南天信息等多股涨停，众诚科技、盛邦安全、奇安",
       "latestDate": "2026-12-31"
-    },
-    {
-      "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 10,
-      "activeDays": 4,
-      "bullCount": 1,
-      "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "latestDate": "2026-12-30"
     },
     {
       "name": "加密监管法案、SEC 执法与银行牌照",
@@ -6398,42 +7040,42 @@
     },
     {
       "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 8,
+      "count": 9,
       "activeDays": 3,
       "bullCount": 0,
-      "bearCount": 1,
+      "bearCount": 2,
       "bias": "偏空承压",
-      "latestTitle": "【阿联酋检方将迪拜航空行凶副驾驶移交法院】当地时间12月30日，阿联酋联邦总检察院表示，总检察长哈马德·赛义夫·沙姆西已下令将此前在迪拜航空公司客机飞行途中袭击",
+      "latestTitle": "【美国股指期货小幅走低 明年美股恐面临更复杂的投资环境】年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给2027年前景蒙上阴影，包括中东紧张",
+      "latestDate": "2026-12-31"
+    },
+    {
+      "name": "AI 算力、光模块与液冷基建",
+      "count": 9,
+      "activeDays": 3,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "英伟达拟向三星电机投资67.45亿美元 扩大基板产能",
       "latestDate": "2026-12-31"
     },
     {
       "name": "商业航天、卫星互联网与低空经济",
-      "count": 7,
-      "activeDays": 3,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "商业航天概念早盘走高，航天发展、华菱线缆涨停，通宇通讯、电科蓝天、航天电子、中国卫通、航天科技纷纷上扬。",
-      "latestDate": "2026-12-31"
-    },
-    {
-      "name": "券商、互金、并购重组与资本市场改革",
-      "count": 6,
-      "activeDays": 3,
-      "bullCount": 1,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "【华泰证券：创业板做市落地夯实稳市基础 券商板块具备投资机会】华泰证券研报称，12月29日，创业板做市商制度正式落地，延续近期政策稳市基调。创业板引入做市商制度",
-      "latestDate": "2026-12-31"
-    },
-    {
-      "name": "中国央行货币政策与流动性",
-      "count": 3,
+      "count": 8,
       "activeDays": 3,
       "bullCount": 1,
       "bearCount": 0,
       "bias": "偏多催化",
-      "latestTitle": "新加坡11月M2货币供应量同比增长3.3%。",
+      "latestTitle": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太",
+      "latestDate": "2026-12-31"
+    },
+    {
+      "name": "券商、互金、并购重组与资本市场改革",
+      "count": 7,
+      "activeDays": 3,
+      "bullCount": 1,
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "深交所2027年四大重点工作出炉：全力维护市场平稳运行 提升服务科技创新能级",
       "latestDate": "2026-12-31"
     }
   ]

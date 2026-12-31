@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T10:08:13+08:00",
+  "updatedAt": "2026-12-31T19:54:40+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
-      "price": 3579.28,
-      "changePct": -0.12,
+      "price": 3610.97,
+      "changePct": 0.76,
       "source": "Tencent"
     },
     "cyb": {
       "name": "创业板指",
-      "price": 2197.26,
-      "changePct": 0.09,
+      "price": 2227.2,
+      "changePct": 1.45,
       "source": "Tencent"
     },
     "kc50": {
       "name": "科创50",
-      "price": 1215.72,
-      "changePct": -0.18,
+      "price": 1238.45,
+      "changePct": 1.69,
       "source": "Tencent"
     },
     "hstech": {
       "name": "恒生科技",
-      "price": 3515.18,
-      "changePct": -0.29,
+      "price": 3528.55,
+      "changePct": 0.09,
       "source": "Tencent"
     },
     "nasdaq": {
@@ -40,20 +40,20 @@
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3521.6,
-      "changePct": -1.2,
+      "price": 3563.6,
+      "changePct": -0.02,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.35,
-      "changePct": -0.02,
+      "price": 162.52,
+      "changePct": 0.08,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
       "price": 107.04,
-      "changePct": 0.03,
+      "changePct": 0.04,
       "source": "Yahoo"
     },
     "us10y": {
@@ -64,31 +64,31 @@
     },
     "cnTurnover": {
       "name": "两市成交额",
-      "price": 4025,
+      "price": 13094,
       "unit": "亿",
       "changePct": 0,
-      "label": "4025亿",
-      "intraday": true,
+      "label": "1.31万亿",
+      "intraday": false,
       "source": "Tencent"
     }
   },
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 50730,
-      "changePct": 5.31,
+      "price": 51028,
+      "changePct": 4.83,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1638.98,
-      "changePct": 6.48,
+      "price": 1640.1,
+      "changePct": 3.74,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.91,
-      "changePct": 2.63,
+      "price": 61.32,
+      "changePct": 1.44,
       "source": "CoinGecko"
     }
   },
@@ -99,10 +99,10 @@
   },
   "cnFlash": [
     {
-      "time": "12-31 10:08",
-      "text": "【北京今日晚高峰 社会车辆可借用公交专用车道】从北京市交通委、市公安局交管局获悉，12月31日是元旦前最后一个工作日，受通勤、通学、聚会购物、假期提前出行等因素影响，预计晚间出行高峰提前至16时左右开始，17时至19时路网压力较大。为有效提升道路通行效率，服务市民顺利出行，北京市交通部门将于今日1…",
-      "link": "",
-      "ashare": false,
+      "time": "12-31 19:54",
+      "text": "【奥园集团：尚未足额筹集“H21奥园”本息偿付所需资金，将在宽限期内积极协商偿付方案】12月30日，奥园集团有限公司(简称“奥园集团”)发布关于奥园集团有限公司2021年面向专业投资者公开发行公司债券(第一期)偿付安排的公告。根据奥园集团有限公司2025年11月披露的《奥园集团有限公司关于召开奥园…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0849180.shtml",
+      "ashare": true,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
@@ -122,56 +122,185 @@
       }
     },
     {
-      "time": "12-31 10:07",
-      "text": "【网络安全概念涨势扩大 三六零等十余股涨停】网络安全概念涨势扩大，天融信走出12天7板，三六零、国芯科技、紫光股份、南天信息等多股涨停，众诚科技、盛邦安全、奇安信均涨超14%。",
-      "link": "",
+      "time": "12-31 19:53",
+      "text": "【中国证券登记结算有限责任公司上海分公司发布关于终止为天弘上证180交易型开放式指数证券投资基金提供证券交易所市场登记服务的公告】天弘上证180交易型开放式指数证券投资基金（以下简称“180指基”）自2026年12月31日起在上海证券交易所终止上市，根据《中国证券登记结算有限责任公司证券登记规则》…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzuqw8794715.shtml",
       "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:52",
+      "text": "【“羊茅”明日开启预售！“马茅”将售至2027年2月5日，为生肖茅台近年首次“延期”销售】12月31日，“i茅台”官方公众号发布预告，53%vol 500ml贵州茅台酒（丁未羊年）生肖酒将于2027年1月5日正式亮相，并提前于2027年1月1日～5日在“i茅台”APP开启首发预售预约。根据“i茅台…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzura0267802.shtml",
+      "ashare": false,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
         "markets": [
-          "A股",
-          "美股"
+          "A股"
         ],
         "themes": [
-          "量子科技、密码迁移与网络安全"
+          "大消费、家电补贴与春节旺季"
         ],
         "concepts": [
-          "量子计算",
-          "抗量子密码PQC",
-          "量子通信",
-          "网络安全",
-          "信创国产化"
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
-            "国盾量子",
-            "启明星辰",
-            "奇安信",
-            "信创ETF"
+            "贵州茅台",
+            "美的集团",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
           ],
           "usStock": [
-            "IONQ",
-            "PANW",
-            "CRWD"
+            "BABA",
+            "PDD",
+            "JD"
           ],
           "crypto": []
         },
-        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
         "relatedEventIds": [
-          "2027-01-ces",
-          "2027-02-cny-goat"
+          "2027-02-cny-goat",
+          "2027-01-fomc"
         ]
       }
     },
     {
-      "time": "12-31 10:07",
-      "text": "【阿联酋检方将迪拜航空行凶副驾驶移交法院】当地时间12月30日，阿联酋联邦总检察院表示，总检察长哈马德·赛义夫·沙姆西已下令将此前在迪拜航空公司客机飞行途中袭击机长的阿曼籍副驾驶移交法院。",
-      "link": "",
+      "time": "12-31 19:52",
+      "text": "【利通电子：选举史旭平为公司董事长】利通电子公告称，公司2026年第六次临时股东会审议通过补选史旭平为第四届董事会非独立董事；同日召开的第四届董事会第十一次会议，审议通过选举史旭平为公司董事长，同时调整董事会专门委员会委员，补选史旭平担任战略委员会主任委员、提名委员会委员，上述职务任期均至第四届董…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzuqw8794199.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:52",
+      "text": "【元旦假期交通出行以短途为主】元旦三天假期，跨年活动、探亲访友、短途旅游叠加一起，公路自驾比例高，从今天的16时至22时，晚高峰与提前出行车流叠加，车流呈现明显的潮汐式高峰。环京津冀、长三角、珠三角及各省会城市周边车流量较大。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0847957.shtml",
       "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "time": "12-31 19:51",
+      "text": "【银行年末揽储“静悄悄”！元旦专属产品难觅踪迹，揽储从“冲规模”向客户留存倾斜】2027年元旦将至，银行网点揽储明显“降温”。12月30日，记者走访上海多家银行网点发现，元旦专属产品难觅踪迹。业内人士认为，长远来看，银行“揽储大战”或难再现，主要原因是银行资金供给较为充足、净息差承压，同时负债考核…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzura0267021.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "红利高股息、银行与保险防守链"
+        ],
+        "concepts": [
+          "高股息红利",
+          "国有大行",
+          "险资举牌",
+          "市值管理",
+          "长债收益率下行"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "长江电力",
+            "中国神华",
+            "工商银行",
+            "中国平安",
+            "红利低波ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "高股息板块稳健运行，关注年报分红预案与 10Y 国债收益率走势。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "time": "12-31 19:50",
+      "text": "【美国股指期货小幅走低 明年美股恐面临更复杂的投资环境】年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给2027年前景蒙上阴影，包括中东紧张局势可能升级、美国将征收新关税以及美联储加息的前景。纽约时间6:30，美国三大股指期货下跌约0.4%。标普500指数恐在2026年最后一天…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0846967.shtml",
+      "ashare": true,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
@@ -183,35 +312,39 @@
           "加密"
         ],
         "themes": [
-          "关税摩擦、出口管制与地缘冲突"
+          "关税摩擦、出口管制与地缘冲突",
+          "原油、天然气与能源化工周期"
         ],
         "concepts": [
           "中美关税",
           "芯片出口管制",
           "国产替代",
           "避险资产",
-          "航运与军工"
+          "航运与军工",
+          "国际油价"
         ],
-        "direction": "中性观察",
+        "direction": "利空承压",
         "targets": {
           "aShare": [
             "中芯国际",
             "北方华创",
             "山东黄金",
             "中远海控",
-            "军工ETF"
+            "军工ETF",
+            "中国海油"
           ],
           "usStock": [
             "GLD",
             "USO",
             "LMT",
-            "SOXX"
+            "SOXX",
+            "XLE"
           ],
           "crypto": [
             "BTC"
           ]
         },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "analysis": "关税/出口管制升级或地缘突发冲突推升避险情绪，短线资金流出外贸依赖度高的板块，转而流向黄金、油运、军工，以及 A 股自主可控/国产替代方向。 同步留意「原油、天然气与能源化工周期」跨线联动。",
         "relatedEventIds": [
           "2027-01-congress",
           "2026-11-midterms"
@@ -219,10 +352,102 @@
       }
     },
     {
-      "time": "12-31 10:05",
-      "text": "集运指数欧线期货连续主力合约日内涨4%，现报2338.00点。",
-      "link": "",
-      "ashare": true,
+      "time": "12-31 19:48",
+      "text": "礼来：Foundayo 2.5毫克和5.5毫克剂量在2027年3月31日前分别以每月149美元和199美元的价格提供。面向自费患者，Foundayo前两剂每月收费149美元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0846113.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:48",
+      "text": "礼来：Zepbound常规价格为2.5毫克299美元，5毫克399美元。",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0846044.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:48",
+      "text": "【受权发布｜中华人民共和国主席令（第九十六号）】根据中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日的决定：任命巴特尔为自然资源部部长。（新华社）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzuqw8791876.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:47",
+      "text": "【北汽制造被曝正进行人员及组织架构调整 知情人士：212品牌或是未来发展重点】近日，北汽制造被曝正在进行人员及组织架构调整，涉及人员、业务和管理层等多个方面。“最近北汽制造内部或正在进行人员及组织架构调整。”12月31日，一名接近北汽制造的知情人士向记者透露，从上周五开始，已有员工陆续收到相关通知…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzuqw8791540.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:46",
+      "text": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太空发射成本，推动商业航天市场扩容。不过，星链在乌克兰的服务限制争议也凸显了过度依赖单一商业供应商的风险，或促使各国政府加快推进航天领域的供…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzura0264260.shtml",
+      "ashare": false,
       "important": false,
       "source": "新浪7×24",
       "feedGroup": "cn",
@@ -233,131 +458,43 @@
           "美股"
         ],
         "themes": [
-          "航运、集运欧线与油运港口"
+          "商业航天、卫星互联网与低空经济"
         ],
         "concepts": [
-          "集运欧线期货",
-          "SCFI运价",
-          "油运VLCC",
-          "红海绕行"
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
         ],
-        "direction": "中性观察",
+        "direction": "利好催化",
         "targets": {
           "aShare": [
-            "中远海控",
-            "招商轮船",
-            "中远海能",
-            "招商南油"
+            "美银",
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子"
           ],
           "usStock": [
-            "ZIM",
-            "MATX"
+            "RKLB",
+            "ASTS",
+            "JOBY"
           ],
           "crypto": []
         },
-        "analysis": "航运港口与国际运价常规跟踪。",
+        "analysis": "火箭密集发射、星座组网提速或 eVTOL 适航/政策催化直接点燃 A 股高弹性主题资金，卫星载荷、遥感应用与低空整机链活跃度提升。",
         "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
         ]
       }
     },
     {
-      "time": "12-31 10:05",
-      "text": "【物理AI概念走强 长盈精密涨超10%】物理AI概念走强，长盈精密涨超10%，安培龙、杰克科技、亿嘉和等上涨。",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:04",
-      "text": "南向资金净买入额达30亿港元。",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:03",
-      "text": "中俄两国元首互致新年贺电。（新华社）",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfytcq0450946.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:03",
-      "text": "【理想汽车入股通用物理基础模型公司无限镜元】企查查APP显示，近日，北京无限镜元科技有限公司发生工商变更，新增上海理想汽车科技有限公司等为股东，同时注册资本增至140.26万元。公开信息显示，无限镜元是一家通用物理基础模型公司。",
-      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfytcs1030748.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:02",
-      "text": "钯金期货日内涨1%，现报901.50美元/盎司。",
-      "link": "",
+      "time": "12-31 19:46",
+      "text": "【拉卡拉：未被列入2026年高新技术企业认定报备名单，预计2026年度不能享受15%优惠税率】拉卡拉公告，公司2023年10月26日复审后取得《高新技术企业证书》，有效期三年，有效期内按15%的税率缴纳企业所得税。公司于2026年进行了高新技术企业认定的资格申报工作，截至目前，公司未被列入已公示的…",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0844447.shtml",
       "ashare": true,
       "important": false,
       "source": "新浪7×24",
@@ -378,65 +515,9 @@
       }
     },
     {
-      "time": "12-31 10:01",
-      "text": "整点回顾：市场早间横盘震荡，黄白二线走势分化，网络安全、华为算力、AI漫剧、机器人等方向领涨，造纸、贵金属、房地产、银行等板块下挫，个股涨多跌少，沪深京三市约3500股飘红，开盘半小时成交3561亿，较上日此时缩量超300亿。",
-      "link": "https://wallstreetcn.com/livenews/3223875",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "量子科技、密码迁移与网络安全",
-          "黄金与贵金属避险周期"
-        ],
-        "concepts": [
-          "量子计算",
-          "抗量子密码PQC",
-          "量子通信",
-          "网络安全",
-          "信创国产化",
-          "央行购金"
-        ],
-        "direction": "分化博弈",
-        "targets": {
-          "aShare": [
-            "国盾量子",
-            "启明星辰",
-            "奇安信",
-            "信创ETF",
-            "山东黄金",
-            "中金黄金"
-          ],
-          "usStock": [
-            "IONQ",
-            "PANW",
-            "CRWD",
-            "GLD",
-            "GDX"
-          ],
-          "crypto": [
-            "BTC",
-            "PAXG"
-          ]
-        },
-        "analysis": "量子与网安兼具前沿催化与业绩兑现慢的特征，更适合事件催化初期轻仓试探，见滞涨即兑现。 同步留意「黄金与贵金属避险周期」跨线联动。",
-        "relatedEventIds": [
-          "2027-01-ces",
-          "2027-02-cny-goat"
-        ]
-      }
-    },
-    {
-      "time": "12-31 10:01",
-      "text": "【网易严选、海尔商城、转转等11款应用程序违反订单和收银页面管理相关规定遭通报】12月31日， 中国互联网金融协会发布金融产品网络营销违规活动自律通报（第3期），对网易严选、东方购物、海尔商城、转转、荣耀商城、易捷加油等11款应用程序违反订单和收银页面管理相关规定情况予以通报。",
-      "link": "",
+      "time": "12-31 19:45",
+      "text": "【中华人民共和国主席令（第九十五号）】《中华人民共和国国家消防救援人员法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年1月1日起施行。（新华社）",
+      "link": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfzure0844366.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -457,81 +538,12 @@
       }
     },
     {
-      "time": "12-31 10:00",
-      "text": "【高速电子收费车道配套新标准来了！2027年6月1日起实施】记者今天了解到，市场监管总局近日批准发布《电子收费车道配套设施技术要求》国家标准，将自2027年6月1日起实施。近年来，我国高速公路建设运营快速发展，各地持续推进收费站数字化、智慧化、集约化改造，高速公路联网收费已形成“一张网运行、一体化…",
-      "link": "",
+      "time": "12-31 19:45",
+      "text": "中国人民银行行长潘功胜看望慰问外汇储备经营管理人员",
+      "link": "https://wallstreetcn.com/livenews/3224356",
       "ashare": false,
       "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:00",
-      "text": "【中消协发布助听器比较试验结果 五成样品关键参数标注不全】中国消费者协会今天（31日）发布助听器比较试验结果显示，20款样品在音质清晰度、内部噪声等测试中表现较好；在满档声增益测试项目中，有4款样品数值不在允许偏差范围内，数值过高易引发反馈啸叫、声音刺耳失真，造成听觉疲劳，影响聆听舒适度，数值偏低…",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:00",
-      "text": "【减速器板块持续拉升，宁波华翔触及涨停】减速器板块持续拉升，宁波华翔触及涨停，长盈精密涨超10%，夏厦精密、丰立智能、瑞迪智驱、新时达跟涨。",
-      "link": "",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 10:00",
-      "text": "新加坡11月M2货币供应量同比增长3.3%。",
-      "link": "",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
+      "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -576,157 +588,9 @@
       }
     },
     {
-      "time": "12-31 10:00",
-      "text": "今日打新提醒：朗高科技",
-      "link": "https://wallstreetcn.com/livenews/3223874",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 09:55",
-      "text": "华为算力概念集体拉升，常山北明涨停，卡莱特涨超15%，华胜天成、天源迪科、拓维信息、首都在线涨超5%。",
-      "link": "https://wallstreetcn.com/livenews/3223873",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 09:53",
-      "text": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
-      "link": "https://wallstreetcn.com/livenews/3223871",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "国产芯片、半导体设备与自主可控"
-        ],
-        "concepts": [
-          "先进制程",
-          "光刻机",
-          "半导体设备材料",
-          "存储芯片",
-          "先进封装",
-          "国产替代"
-        ],
-        "direction": "分化博弈",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "海光信息",
-            "寒武纪",
-            "兆易创新",
-            "半导体ETF"
-          ],
-          "usStock": [
-            "ASML",
-            "TSM",
-            "AMAT",
-            "MU",
-            "SOXX"
-          ],
-          "crypto": []
-        },
-        "analysis": "半导体周期与地缘催化交织，存储/封测看周期景气，设备/光刻机看国产替代催化，节奏上忌追高、重回踩低吸。",
-        "relatedEventIds": [
-          "2027-01-ces",
-          "2027-02-cny-goat"
-        ]
-      }
-    },
-    {
-      "time": "12-31 09:53",
-      "text": "存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
-      "link": "https://wallstreetcn.com/livenews/3223870",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "国产芯片、半导体设备与自主可控"
-        ],
-        "concepts": [
-          "先进制程",
-          "光刻机",
-          "半导体设备材料",
-          "存储芯片",
-          "先进封装",
-          "国产替代"
-        ],
-        "direction": "分化博弈",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "海光信息",
-            "寒武纪",
-            "兆易创新",
-            "半导体ETF"
-          ],
-          "usStock": [
-            "ASML",
-            "TSM",
-            "AMAT",
-            "MU",
-            "SOXX"
-          ],
-          "crypto": []
-        },
-        "analysis": "半导体周期与地缘催化交织，存储/封测看周期景气，设备/光刻机看国产替代催化，节奏上忌追高、重回踩低吸。",
-        "relatedEventIds": [
-          "2027-01-ces",
-          "2027-02-cny-goat"
-        ]
-      }
-    },
-    {
-      "time": "12-31 09:52",
-      "text": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
-      "link": "https://wallstreetcn.com/livenews/3223869",
+      "time": "12-31 19:43",
+      "text": "原“死了么”APP团队完成近1000万融资，估值2亿元",
+      "link": "https://wallstreetcn.com/livenews/3224355",
       "ashare": false,
       "important": false,
       "source": "见闻·全球",
@@ -747,57 +611,147 @@
       }
     },
     {
-      "time": "12-31 09:47",
-      "text": "商业航天概念早盘走高，航天发展、华菱线缆涨停，通宇通讯、电科蓝天、航天电子、中国卫通、航天科技纷纷上扬。",
-      "link": "https://wallstreetcn.com/livenews/3223868",
+      "time": "12-31 19:43",
+      "text": "国常会：要准确把握供销合作社综合改革方向",
+      "link": "https://wallstreetcn.com/livenews/3224354",
       "ashare": true,
       "important": false,
-      "source": "见闻·A股",
+      "source": "见闻·全球",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
         "markets": [
-          "A股",
-          "美股"
+          "A股"
         ],
         "themes": [
-          "商业航天、卫星互联网与低空经济"
+          "中国财政扩张与重大政策会议"
         ],
         "concepts": [
-          "低轨星座",
-          "可回收火箭",
-          "卫星通信",
-          "eVTOL飞行汽车",
-          "低空空管"
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
-            "中国卫星",
-            "中科星图",
-            "万丰奥威",
-            "宗申动力",
-            "航天电子",
-            "军工ETF"
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富"
           ],
           "usStock": [
-            "RKLB",
-            "ASTS",
-            "JOBY"
+            "FXI",
+            "KWEB"
           ],
           "crypto": []
         },
-        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。",
         "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-03-lianghui"
+          "2027-03-lianghui",
+          "2026-12-cewc"
         ]
       }
     },
     {
-      "time": "12-31 09:45",
-      "text": "国家统计局：12月建筑业商务活动指数为48.8%，比上月下降0.7个百分点；服务业商务活动指数为50.2%，比上月上升0.5个百分点。",
-      "link": "https://wallstreetcn.com/livenews/3223867",
+      "time": "12-31 19:40",
+      "text": "中国武夷：全资子公司中武电商存货被交易对手方擅自处置，已提起刑事控告，预计最大损失敞口约5.3亿元",
+      "link": "https://wallstreetcn.com/livenews/3224352",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:39",
+      "text": "国常会：持续抓好烟花爆竹、矿山、交通运输、危化品等重点行业专项整治",
+      "link": "https://wallstreetcn.com/livenews/3224351",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
+      "time": "12-31 19:39",
+      "text": "天华新能：控股子公司天华时代拟增资扩股，公司放弃优先认购权，持股比例降至40%",
+      "link": "https://wallstreetcn.com/livenews/3224350",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:38",
+      "text": "三安光电：控股股东三安电子、三安集团被法院决定启动预重整程序",
+      "link": "https://wallstreetcn.com/livenews/3224349",
       "ashare": true,
       "important": false,
       "source": "见闻·全球",
@@ -818,9 +772,32 @@
       }
     },
     {
-      "time": "12-31 08:33",
-      "text": "古巴副外长：目前古美没有进行谈判",
-      "link": "https://wallstreetcn.com/livenews/3223842",
+      "time": "12-31 19:36",
+      "text": "国务院常务会议：把促进高质量充分就业放在更加重要的位置，主动适应就业形态多样化发展趋势，积极稳妥推进新就业群体参加社会保险。（央视）",
+      "link": "https://wallstreetcn.com/livenews/3224347",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 19:28",
+      "text": "Moderna创上市来最佳年表现 癌症疫苗助终结4连跌",
+      "link": "https://wallstreetcn.com/livenews/3224329",
       "ashare": false,
       "important": false,
       "source": "见闻·美股",
@@ -841,215 +818,121 @@
       }
     },
     {
-      "time": "12-31 08:25",
-      "text": "美国航司促特朗普勿对巴西飞机征10%关税",
-      "link": "https://wallstreetcn.com/livenews/3223839",
+      "time": "12-31 19:10",
+      "text": "上海约谈10家重点网约车和聚合平台，要求节日期间交通保障有力有序",
+      "link": "https://wallstreetcn.com/livenews/3224302",
       "ashare": false,
       "important": false,
       "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
         "direction": "中性观察",
         "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
         },
-        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
+        "analysis": "",
+        "relatedEventIds": []
       }
     },
     {
-      "time": "12-31 07:46",
-      "text": "Anthropic确认本周成功抵御网攻 新的一年将把安全列为最高优先",
-      "link": "https://wallstreetcn.com/livenews/3223833",
+      "time": "12-31 18:25",
+      "text": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "AI 大模型、Agent 与软件商业化"
-        ],
-        "concepts": [
-          "AI Agent",
-          "多模态大模型",
-          "AI SaaS",
-          "AI编程",
-          "AI营销与办公"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "金山办公",
-            "科大讯飞",
-            "昆仑万维",
-            "软件ETF",
-            "传媒ETF"
-          ],
-          "usStock": [
-            "MSFT",
-            "GOOG",
-            "META",
-            "PLTR",
-            "APP"
-          ],
-          "crypto": [
-            "FET",
-            "TAO",
-            "VIRTUAL"
-          ]
-        },
-        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
-        "relatedEventIds": [
-          "2027-12-cewc-monkey",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-31 07:45",
-      "text": "Dario Amodei：Anthropic避开了本周的攻击，未被攻破。 Anthropic的安全措施需要变得更强、强得多。 必须在安全领域展开“逐顶竞赛”。",
-      "link": "https://wallstreetcn.com/livenews/3223832",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "AI 大模型、Agent 与软件商业化"
-        ],
-        "concepts": [
-          "AI Agent",
-          "多模态大模型",
-          "AI SaaS",
-          "AI编程",
-          "AI营销与办公"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "金山办公",
-            "科大讯飞",
-            "昆仑万维",
-            "软件ETF",
-            "传媒ETF"
-          ],
-          "usStock": [
-            "MSFT",
-            "GOOG",
-            "META",
-            "PLTR",
-            "APP"
-          ],
-          "crypto": [
-            "FET",
-            "TAO",
-            "VIRTUAL"
-          ]
-        },
-        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
-        "relatedEventIds": [
-          "2027-12-cewc-monkey",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "12-31 07:26",
-      "text": "US agencies name cryptographic algorithms at risk from AI advances",
-      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
+      "important": true,
       "source": "Cointelegraph",
       "feedGroup": "crypto",
       "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
         "direction": "中性观察",
         "targets": {
           "aShare": [],
-          "usStock": [],
-          "crypto": []
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
         },
-        "analysis": "",
-        "relatedEventIds": []
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
       }
     },
     {
-      "time": "12-31 07:20",
-      "text": "华尔街见闻早餐 | 2026年12月31日",
-      "link": "https://wallstreetcn.com/livenews/3223830",
+      "time": "12-31 17:50",
+      "text": "深交所2027年四大重点工作出炉：全力维护市场平稳运行 提升服务科技创新能级",
+      "link": "https://wallstreetcn.com/livenews/3224173",
       "ashare": true,
       "important": true,
       "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
         "direction": "中性观察",
         "targets": {
-          "aShare": [],
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
           "usStock": [],
           "crypto": []
         },
-        "analysis": "",
-        "relatedEventIds": []
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
       }
     },
     {
-      "time": "12-31 06:49",
-      "text": "Brookfield与CDK达成债务重组协议。（彭博新闻社）",
-      "link": "https://wallstreetcn.com/livenews/3223821",
-      "ashare": false,
+      "time": "12-31 16:59",
+      "text": "纳指期货、标普500指数期货跌幅均扩大至0.5%。",
+      "link": "https://wallstreetcn.com/livenews/3224091",
+      "ashare": true,
       "important": false,
       "source": "见闻·美股",
       "feedGroup": "cn",
@@ -1069,7 +952,130 @@
       }
     },
     {
-      "time": "12-31 06:19",
+      "time": "12-31 16:38",
+      "text": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": true,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "time": "12-31 15:56",
+      "text": "阿里云：ClickHouse旧管控架构实例停止续费及迭代更新支持",
+      "link": "https://wallstreetcn.com/livenews/3224016",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·美股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "12-31 15:39",
+      "text": "英伟达拟向三星电机投资67.45亿美元 扩大基板产能",
+      "link": "https://wallstreetcn.com/livenews/3224353",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·美股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "time": "12-31 14:00",
       "text": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ashare": false,
@@ -1092,78 +1098,103 @@
       }
     },
     {
-      "time": "12-31 06:11",
-      "text": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "12-31 13:09",
+      "text": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ashare": false,
       "important": true,
       "source": "Cointelegraph",
       "feedGroup": "crypto",
       "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
         "direction": "中性观察",
         "targets": {
           "aShare": [],
-          "usStock": [],
-          "crypto": []
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
         },
-        "analysis": "",
-        "relatedEventIds": []
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
       }
     },
     {
-      "time": "12-31 05:46",
-      "text": "Fed officials float larger rate hikes as inflation progress stalls",
-      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "12-31 10:14",
+      "text": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ashare": false,
       "important": true,
       "source": "Cointelegraph",
       "feedGroup": "crypto",
       "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事",
+          "加密安全漏洞、交易所风险与合约爆仓"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金",
+          "协议被黑"
+        ],
         "direction": "中性观察",
         "targets": {
           "aShare": [],
-          "usStock": [],
-          "crypto": []
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
         },
-        "analysis": "",
-        "relatedEventIds": []
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。 同步留意「加密安全漏洞、交易所风险与合约爆仓」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
       }
     },
     {
-      "time": "12-31 04:56",
-      "text": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-      "ashare": false,
-      "important": false,
-      "source": "Decrypt",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "12-31 04:04",
-      "text": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "time": "12-31 07:26",
+      "text": "NSA names cryptographic algorithms at risk from AI advances",
+      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ashare": false,
       "important": false,
       "source": "Cointelegraph",
@@ -1814,12 +1845,12 @@
   "dailyBrief": {
     "date": "2026-12-31",
     "regime": "高利率压制 · 极度恐慌磨底",
-    "waterline": "A股两市成交 4025亿（盘中累加）；10Y美债 5.06%（高压区）；美元指数 107.04；加密情绪 19（极度恐慌）。",
+    "waterline": "A股两市成交 1.31万亿（常规水位）；10Y美债 5.06%（高压区）；美元指数 107.04；加密情绪 19（极度恐慌）。",
     "hotThemes": [
       {
-        "name": "国产芯片、半导体设备与自主可控",
-        "count": 3,
-        "bias": "分化博弈"
+        "name": "BTC 现货 ETF、机构增持与储备叙事",
+        "count": 6,
+        "bias": "中性观察"
       },
       {
         "name": "加密监管法案、SEC 执法与银行牌照",
@@ -1827,9 +1858,9 @@
         "bias": "偏空承压"
       },
       {
-        "name": "量子科技、密码迁移与网络安全",
+        "name": "中国财政扩张与重大政策会议",
         "count": 2,
-        "bias": "分化博弈"
+        "bias": "中性观察"
       }
     ],
     "next7dEvents": [
