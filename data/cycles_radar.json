@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:44:25+08:00",
+  "updatedAt": "2026-12-31T10:08:22+08:00",
   "count": 10,
   "stageCounts": {
     "左侧筑底": 6,
@@ -208,15 +208,6 @@
           "r20": 5.59,
           "pos250": 29.3,
           "stage": "底部拐头"
-        },
-        {
-          "symbol": "SC0",
-          "name": "原油",
-          "price": 555.8,
-          "r5": -5.32,
-          "r20": -11.19,
-          "pos250": 29,
-          "stage": "左侧筑底"
         }
       ],
       "mainboardStocks": [

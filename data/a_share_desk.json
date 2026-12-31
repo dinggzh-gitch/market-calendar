@@ -17,8 +17,8 @@
         "pos60_pct": 26.3,
         "vr20": 0.94,
         "lower_wick_pct": 32,
-        "livePrice": 3583.57,
-        "liveChgPct": 0.59
+        "livePrice": 3580.06,
+        "liveChgPct": -0.1
       },
       {
         "symbol": "sh000300",
@@ -29,8 +29,8 @@
         "pos60_pct": 6.8,
         "vr20": 1.01,
         "lower_wick_pct": 18,
-        "livePrice": 3950.52,
-        "liveChgPct": 0.98
+        "livePrice": 3948.2,
+        "liveChgPct": -0.06
       },
       {
         "symbol": "sz399001",
@@ -41,8 +41,8 @@
         "pos60_pct": 11.3,
         "vr20": 0.9,
         "lower_wick_pct": 35,
-        "livePrice": 10324.18,
-        "liveChgPct": 0.06
+        "livePrice": 10378.05,
+        "liveChgPct": 0.52
       },
       {
         "symbol": "sh000852",
@@ -53,8 +53,8 @@
         "pos60_pct": 24.9,
         "vr20": 0.95,
         "lower_wick_pct": 38,
-        "livePrice": 5879.39,
-        "liveChgPct": -0.92
+        "livePrice": 5934.15,
+        "liveChgPct": 0.93
       }
     ]
   },
@@ -88,8 +88,8 @@
       "cycleTag": "光伏硅料·左侧筑底",
       "riskLabel": "",
       "score": 141.8,
-      "livePrice": 4.01,
-      "liveChgPct": 0.5
+      "livePrice": 4.02,
+      "liveChgPct": 0.25
     },
     {
       "symbol": "sh600050",
@@ -112,8 +112,8 @@
       "cycleTag": "",
       "riskLabel": "",
       "score": 132.4,
-      "livePrice": 4.37,
-      "liveChgPct": 2.1
+      "livePrice": 4.4,
+      "liveChgPct": 0.69
     },
     {
       "symbol": "sz002714",
@@ -136,8 +136,8 @@
       "cycleTag": "生猪养殖·左侧筑底",
       "riskLabel": "",
       "score": 122.7,
-      "livePrice": 41.6,
-      "liveChgPct": 0.78
+      "livePrice": 41.68,
+      "liveChgPct": 0.19
     },
     {
       "symbol": "sh600760",
@@ -160,8 +160,8 @@
       "cycleTag": "",
       "riskLabel": "",
       "score": 119.1,
-      "livePrice": 44.44,
-      "liveChgPct": 0.91
+      "livePrice": 44.75,
+      "liveChgPct": 0.7
     },
     {
       "symbol": "sh600863",
@@ -184,8 +184,8 @@
       "cycleTag": "光伏硅料·左侧筑底",
       "riskLabel": "",
       "score": 118.6,
-      "livePrice": 5.27,
-      "liveChgPct": 2.33
+      "livePrice": 5.34,
+      "liveChgPct": 1.33
     }
   ],
   "weeklyReview": {
@@ -209,5 +209,5 @@
     "best_plan": null,
     "worst_plan": null
   },
-  "quotesRefreshedAt": "2026-12-31T07:44:23+08:00"
+  "quotesRefreshedAt": "2026-12-31T10:08:13+08:00"
 }

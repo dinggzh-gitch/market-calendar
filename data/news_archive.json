@@ -1,8 +1,553 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:44:23+08:00",
+  "updatedAt": "2026-12-31T10:08:13+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-网络安全概念涨势扩大三六零等十余股涨",
+      "date": "2026-12-31",
+      "time": "12-31 10:07",
+      "source": "新浪7×24",
+      "text": "【网络安全概念涨势扩大 三六零等十余股涨停】网络安全概念涨势扩大，天融信走出12天7板，三六零、国芯科技、紫光股份、南天信息等多股涨停，众诚科技、盛邦安全、奇安信均涨超14%。",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-阿联酋检方将迪拜航空行凶副驾驶移交法",
+      "date": "2026-12-31",
+      "time": "12-31 10:07",
+      "source": "新浪7×24",
+      "text": "【阿联酋检方将迪拜航空行凶副驾驶移交法院】当地时间12月30日，阿联酋联邦总检察院表示，总检察长哈马德·赛义夫·沙姆西已下令将此前在迪拜航空公司客机飞行途中袭击机长的阿曼籍副驾驶移交法院。",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-集运指数欧线期货连续主力合约日内涨4",
+      "date": "2026-12-31",
+      "time": "12-31 10:05",
+      "source": "新浪7×24",
+      "text": "集运指数欧线期货连续主力合约日内涨4%，现报2338.00点。",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "航运、集运欧线与油运港口"
+        ],
+        "concepts": [
+          "集运欧线期货",
+          "SCFI运价",
+          "油运VLCC",
+          "红海绕行"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中远海控",
+            "招商轮船",
+            "中远海能",
+            "招商南油"
+          ],
+          "usStock": [
+            "ZIM",
+            "MATX"
+          ],
+          "crypto": []
+        },
+        "analysis": "航运港口与国际运价常规跟踪。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-整点回顾市场早间横盘震荡黄白二线走势",
+      "date": "2026-12-31",
+      "time": "12-31 10:01",
+      "source": "见闻·A股",
+      "text": "整点回顾：市场早间横盘震荡，黄白二线走势分化，网络安全、华为算力、AI漫剧、机器人等方向领涨，造纸、贵金属、房地产、银行等板块下挫，个股涨多跌少，沪深京三市约3500股飘红，开盘半小时成交3561亿，较上日此时缩量超300亿。",
+      "link": "https://wallstreetcn.com/livenews/3223875",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全",
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化",
+          "央行购金"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF",
+            "山东黄金",
+            "中金黄金"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD",
+            "GLD",
+            "GDX"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "量子与网安兼具前沿催化与业绩兑现慢的特征，更适合事件催化初期轻仓试探，见滞涨即兑现。 同步留意「黄金与贵金属避险周期」跨线联动。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-新加坡11月m2货币供应量同比增长3",
+      "date": "2026-12-31",
+      "time": "12-31 10:00",
+      "source": "新浪7×24",
+      "text": "新加坡11月M2货币供应量同比增长3.3%。",
+      "link": "",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "加密"
+        ],
+        "themes": [
+          "中国央行货币政策与流动性"
+        ],
+        "concepts": [
+          "降准降息",
+          "LPR报价",
+          "社融信贷",
+          "逆回购与MLF",
+          "人民币汇率"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "证券ETF",
+            "东方财富",
+            "科创50ETF",
+            "招商银行",
+            "恒生科技ETF"
+          ],
+          "usStock": [
+            "KWEB",
+            "FXI",
+            "BABA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-a股存储芯片板块震荡走强国芯科技、同",
+      "date": "2026-12-31",
+      "time": "12-31 09:53",
+      "source": "见闻·全球",
+      "text": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
+      "link": "https://wallstreetcn.com/livenews/3223871",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "国产芯片、半导体设备与自主可控"
+        ],
+        "concepts": [
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "海光信息",
+            "寒武纪",
+            "兆易创新",
+            "半导体ETF"
+          ],
+          "usStock": [
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
+            "SOXX"
+          ],
+          "crypto": []
+        },
+        "analysis": "半导体周期与地缘催化交织，存储/封测看周期景气，设备/光刻机看国产替代催化，节奏上忌追高、重回踩低吸。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-存储芯片板块震荡走强国芯科技、同有科",
+      "date": "2026-12-31",
+      "time": "12-31 09:53",
+      "source": "见闻·A股",
+      "text": "存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
+      "link": "https://wallstreetcn.com/livenews/3223870",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "国产芯片、半导体设备与自主可控"
+        ],
+        "concepts": [
+          "先进制程",
+          "光刻机",
+          "半导体设备材料",
+          "存储芯片",
+          "先进封装",
+          "国产替代"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "海光信息",
+            "寒武纪",
+            "兆易创新",
+            "半导体ETF"
+          ],
+          "usStock": [
+            "ASML",
+            "TSM",
+            "AMAT",
+            "MU",
+            "SOXX"
+          ],
+          "crypto": []
+        },
+        "analysis": "半导体周期与地缘催化交织，存储/封测看周期景气，设备/光刻机看国产替代催化，节奏上忌追高、重回踩低吸。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-商业航天概念早盘走高航天发展、华菱线",
+      "date": "2026-12-31",
+      "time": "12-31 09:47",
+      "source": "见闻·A股",
+      "text": "商业航天概念早盘走高，航天发展、华菱线缆涨停，通宇通讯、电科蓝天、航天电子、中国卫通、航天科技纷纷上扬。",
+      "link": "https://wallstreetcn.com/livenews/3223868",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国航司促特朗普勿对巴西飞机征10%",
+      "date": "2026-12-31",
+      "time": "12-31 08:25",
+      "source": "见闻·美股",
+      "text": "美国航司促特朗普勿对巴西飞机征10%关税",
+      "link": "https://wallstreetcn.com/livenews/3223839",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-anthropic确认本周成功抵御网",
+      "date": "2026-12-31",
+      "time": "12-31 07:46",
+      "source": "见闻·美股",
+      "text": "Anthropic确认本周成功抵御网攻 新的一年将把安全列为最高优先",
+      "link": "https://wallstreetcn.com/livenews/3223833",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-darioamodeianthrop",
+      "date": "2026-12-31",
+      "time": "12-31 07:45",
+      "source": "见闻·美股",
+      "text": "Dario Amodei：Anthropic避开了本周的攻击，未被攻破。 Anthropic的安全措施需要变得更强、强得多。 必须在安全领域展开“逐顶竞赛”。",
+      "link": "https://wallstreetcn.com/livenews/3223832",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
     {
       "id": "fl-华泰证券白酒行业或已进入本轮调整的底",
       "date": "2026-12-31",
@@ -5792,6 +6337,26 @@
   ],
   "themeTrends7d": [
     {
+      "name": "国产芯片、半导体设备与自主可控",
+      "count": 8,
+      "activeDays": 5,
+      "bullCount": 1,
+      "bearCount": 0,
+      "bias": "偏多催化",
+      "latestTitle": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
+      "latestDate": "2026-12-31"
+    },
+    {
+      "name": "量子科技、密码迁移与网络安全",
+      "count": 11,
+      "activeDays": 4,
+      "bullCount": 0,
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "【网络安全概念涨势扩大 三六零等十余股涨停】网络安全概念涨势扩大，天融信走出12天7板，三六零、国芯科技、紫光股份、南天信息等多股涨停，众诚科技、盛邦安全、奇安",
+      "latestDate": "2026-12-31"
+    },
+    {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
       "count": 10,
       "activeDays": 4,
@@ -5812,34 +6377,44 @@
       "latestDate": "2026-12-30"
     },
     {
-      "name": "国产芯片、半导体设备与自主可控",
+      "name": "黄金与贵金属避险周期",
       "count": 6,
       "activeDays": 4,
-      "bullCount": 1,
+      "bullCount": 0,
       "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布",
-      "latestDate": "2026-12-30"
+      "bias": "分化博弈",
+      "latestTitle": "整点回顾：市场早间横盘震荡，黄白二线走势分化，网络安全、华为算力、AI漫剧、机器人等方向领涨，造纸、贵金属、房地产、银行等板块下挫，个股涨多跌少，沪深京三市约3",
+      "latestDate": "2026-12-31"
     },
     {
       "name": "AI 大模型、Agent 与软件商业化",
-      "count": 10,
+      "count": 12,
       "activeDays": 3,
       "bullCount": 0,
       "bearCount": 0,
       "bias": "中性观察",
-      "latestTitle": "Anthropic CEO 阿莫迪：必须在安全领域展开“向上竞争”（争先提升安全标准）。",
+      "latestTitle": "Anthropic确认本周成功抵御网攻 新的一年将把安全列为最高优先",
       "latestDate": "2026-12-31"
     },
     {
-      "name": "量子科技、密码迁移与网络安全",
-      "count": 9,
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 8,
       "activeDays": 3,
       "bullCount": 0,
       "bearCount": 1,
       "bias": "偏空承压",
-      "latestTitle": "Quantum X Labs美股盘前一度涨约7%，公司表示，Qatacomb通过Amazon Braket在Rigetti的108量子比特量子处理器上完成了加密",
-      "latestDate": "2026-12-30"
+      "latestTitle": "【阿联酋检方将迪拜航空行凶副驾驶移交法院】当地时间12月30日，阿联酋联邦总检察院表示，总检察长哈马德·赛义夫·沙姆西已下令将此前在迪拜航空公司客机飞行途中袭击",
+      "latestDate": "2026-12-31"
+    },
+    {
+      "name": "商业航天、卫星互联网与低空经济",
+      "count": 7,
+      "activeDays": 3,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "商业航天概念早盘走高，航天发展、华菱线缆涨停，通宇通讯、电科蓝天、航天电子、中国卫通、航天科技纷纷上扬。",
+      "latestDate": "2026-12-31"
     },
     {
       "name": "券商、互金、并购重组与资本市场改革",
@@ -5852,44 +6427,14 @@
       "latestDate": "2026-12-31"
     },
     {
-      "name": "黄金与贵金属避险周期",
-      "count": 5,
+      "name": "中国央行货币政策与流动性",
+      "count": 3,
       "activeDays": 3,
-      "bullCount": 0,
+      "bullCount": 1,
       "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "周二（12月29日）纽约尾盘，现货黄金跌1.4%，报3543.31美元/盎司，亚太盘初以来平缓地上扬、北京时间16:40刷新日高至3624.10美元，美股开盘以",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "AI 算力、光模块与液冷基建",
-      "count": 8,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "【猎奇智能：截至目前，公司出口到美国市场的产品占比很小】有投资者向猎奇智能（301661.SZ）提问，请问公司日常生产所需的设备设施是否受美国对华出口限制政策的",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 6,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 1,
-      "bias": "偏空承压",
-      "latestTitle": "【超强厄尔尼诺峰值持续至2027年1月，2月起逐步衰减】国家气候中心最新监测显示，赤道中东太平洋2026年5月进入厄尔尼诺状态，9月形成超强厄尔尼诺事件；12月",
-      "latestDate": "2026-12-30"
-    },
-    {
-      "name": "商业航天、卫星互联网与低空经济",
-      "count": 6,
-      "activeDays": 2,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "SpaceX申请部署月球通信卫星网络，计划发射605颗卫星",
-      "latestDate": "2026-12-30"
+      "bias": "偏多催化",
+      "latestTitle": "新加坡11月M2货币供应量同比增长3.3%。",
+      "latestDate": "2026-12-31"
     }
   ]
 }
