@@ -1,8 +1,658 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:54:40+08:00",
+  "updatedAt": "2027-01-01T03:29:08+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-英伟达支持的初创公司获fcc批准建设",
+      "date": "2027-01-01",
+      "time": "01-01 03:19",
+      "source": "见闻·全球",
+      "text": "英伟达支持的初创公司获FCC批准建设轨道数据中心",
+      "link": "https://wallstreetcn.com/livenews/3224501",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-乌克兰军方总参谋部表示新年停火期间有",
+      "date": "2027-01-01",
+      "time": "01-01 03:15",
+      "source": "新浪7×24",
+      "text": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamns4494916.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局签署协议获得ai技",
+      "date": "2027-01-01",
+      "time": "01-01 03:04",
+      "source": "新浪7×24",
+      "text": "【美国联邦航空管理局签署协议，获得 AI 技术承包商股权认购权】美国联邦航空管理局（FAA）敲定一项协议，赋予美国政府一项股权认购权，最多可收购空管 AI 工具供应商 —— 波士顿初创企业 Air Space Intelligence 的 10% 股份。联邦航空管理局官员敲定了这份协议，纳税人将因…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnq8644519.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-布伦特原油日内涨幅达7.0%报90.",
+      "date": "2027-01-01",
+      "time": "01-01 03:02",
+      "source": "见闻·全球",
+      "text": "布伦特原油日内涨幅达7.0%，报90.23美元/桶。 据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否再次对伊朗动武。特朗普说：“我不能告诉你。我们还没有作出决定。目前还没有决定。”",
+      "link": "https://wallstreetcn.com/livenews/3224498",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-布伦特原油日内涨7%现报90.23美",
+      "date": "2027-01-01",
+      "time": "01-01 03:02",
+      "source": "新浪7×24",
+      "text": "布伦特原油日内涨7%，现报90.23美元/桶。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnu0116857.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局faa围绕入股ai",
+      "date": "2027-01-01",
+      "time": "01-01 03:01",
+      "source": "见闻·美股",
+      "text": "美国联邦航空管理局（FAA）围绕入股AI技术承包商签署协议。 Air Space Intelligence Inc在2026年稍早获得30亿美元估值。（华尔街日报）",
+      "link": "https://wallstreetcn.com/livenews/3224496",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国联邦航空管理局签署协议入股一家人",
+      "date": "2027-01-01",
+      "time": "01-01 03:00",
+      "source": "新浪7×24",
+      "text": "美国联邦航空管理局签署协议，入股一家人工智能技术承包商。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnu0116378.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "跨年消费、文旅免税与生肖暗线"
+        ],
+        "concepts": [
+          "春节档消费",
+          "免税文旅出行",
+          "生肖名字题材",
+          "食品饮料动销"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国中免",
+            "九阳股份",
+            "水井坊",
+            "圣阳股份",
+            "宗申动力"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-美元涨势延续创2025年3月以来新高",
+      "date": "2027-01-01",
+      "time": "01-01 02:56",
+      "source": "新浪7×24",
+      "text": "【美元涨势延续，创2025年3月以来新高】油价上涨推升通胀担忧，市场进一步强化美联储将继续加息的预期，美元涨势延续，触及2025年3月以来最高水平。彭博美元现货指数周四上涨0.2%，录得连续第四个交易日走高，本月累计涨幅超2%。本轮上涨紧随原油大涨，有消息称美国正考虑对伊朗发起新一轮军事打击，推动…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamns4489353.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "地缘遇袭、产油国减产或供应扰动推高油气价格，利好上游油气开采、油服油运与煤化工替代，但若油价失控上涨会反过来加剧全球通胀担忧。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国总统特朗普听取了有关古巴无人机能",
+      "date": "2027-01-01",
+      "time": "01-01 02:50",
+      "source": "见闻·全球",
+      "text": "美国总统特朗普听取了有关古巴无人机能够袭击海湖庄园的简报。 特朗普声称，如果美国知晓古巴无人机，那么这些无人机并不危险。（NBC）",
+      "link": "https://wallstreetcn.com/livenews/3224492",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-白银恐创历史最差年度表现",
+      "date": "2027-01-01",
+      "time": "01-01 02:33",
+      "source": "见闻·全球",
+      "text": "白银恐创历史最差年度表现",
+      "link": "https://wallstreetcn.com/livenews/3224488",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-outofcryptointoaiw",
+      "date": "2027-01-01",
+      "time": "01-01 02:01",
+      "source": "Decrypt",
+      "text": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "AI 算力、光模块与液冷基建"
+        ],
+        "concepts": [
+          "算力GPU",
+          "800G/1.6T光模块",
+          "CPO",
+          "液冷散热",
+          "服务器PCB",
+          "智算中心"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中际旭创",
+            "新易盛",
+            "工业富联",
+            "寒武纪",
+            "浪潮信息",
+            "沪电股份"
+          ],
+          "usStock": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "SMCI",
+            "VRT"
+          ],
+          "crypto": [
+            "RNDR",
+            "TAO"
+          ]
+        },
+        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
+        "relatedEventIds": [
+          "2027-02-nvda-q4",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoinbattlesfor$",
+      "date": "2027-01-01",
+      "time": "01-01 01:32",
+      "source": "Cointelegraph",
+      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-ethereumresearcher",
+      "date": "2027-01-01",
+      "time": "01-01 00:59",
+      "source": "Cointelegraph",
+      "text": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "加密"
+        ],
+        "themes": [
+          "以太坊主网升级、质押与 L2 生态"
+        ],
+        "concepts": [
+          "Glamsterdam升级",
+          "ETH现货ETF质押",
+          "Layer2扩容",
+          "DeFi生态",
+          "Gas费优化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "ETHA",
+            "COIN"
+          ],
+          "crypto": [
+            "ETH",
+            "ARB",
+            "OP",
+            "LDO",
+            "AAVE"
+          ]
+        },
+        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
+        "relatedEventIds": [
+          "2027-01-eth-glamsterdam",
+          "2027-03-ethdenver-huawei"
+        ]
+      }
+    },
+    {
+      "id": "fl-howaiandquantumfea",
+      "date": "2027-01-01",
+      "time": "01-01 00:01",
+      "source": "Decrypt",
+      "text": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
     {
       "id": "fl-“羊茅”明日开启预售！“马茅”将售至",
       "date": "2026-12-31",
@@ -6985,18 +7635,38 @@
       "bullCount": 1,
       "bearCount": 0,
       "bias": "偏多催化",
-      "latestTitle": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "latestDate": "2026-12-31"
+      "latestTitle": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "latestDate": "2027-01-01"
     },
     {
-      "name": "国产芯片、半导体设备与自主可控",
-      "count": 8,
+      "name": "黄金与贵金属避险周期",
+      "count": 7,
       "activeDays": 5,
-      "bullCount": 1,
+      "bullCount": 0,
       "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
-      "latestDate": "2026-12-31"
+      "bias": "分化博弈",
+      "latestTitle": "白银恐创历史最差年度表现",
+      "latestDate": "2027-01-01"
+    },
+    {
+      "name": "AI 算力、光模块与液冷基建",
+      "count": 11,
+      "activeDays": 4,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "英伟达支持的初创公司获FCC批准建设轨道数据中心",
+      "latestDate": "2027-01-01"
+    },
+    {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 11,
+      "activeDays": 4,
+      "bullCount": 1,
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
+      "latestDate": "2027-01-01"
     },
     {
       "name": "量子科技、密码迁移与网络安全",
@@ -7009,24 +7679,34 @@
       "latestDate": "2026-12-31"
     },
     {
-      "name": "加密监管法案、SEC 执法与银行牌照",
+      "name": "原油、天然气与能源化工周期",
       "count": 9,
       "activeDays": 4,
-      "bullCount": 0,
+      "bullCount": 1,
       "bearCount": 1,
-      "bias": "偏空承压",
-      "latestTitle": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "latestDate": "2026-12-30"
+      "bias": "分化博弈",
+      "latestTitle": "布伦特原油日内涨幅达7.0%，报90.23美元/桶。 据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否",
+      "latestDate": "2027-01-01"
     },
     {
-      "name": "黄金与贵金属避险周期",
-      "count": 6,
+      "name": "国产芯片、半导体设备与自主可控",
+      "count": 7,
       "activeDays": 4,
-      "bullCount": 0,
+      "bullCount": 1,
       "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "整点回顾：市场早间横盘震荡，黄白二线走势分化，网络安全、华为算力、AI漫剧、机器人等方向领涨，造纸、贵金属、房地产、银行等板块下挫，个股涨多跌少，沪深京三市约3",
+      "bias": "偏多催化",
+      "latestTitle": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
       "latestDate": "2026-12-31"
+    },
+    {
+      "name": "跨年消费、文旅免税与生肖暗线",
+      "count": 16,
+      "activeDays": 3,
+      "bullCount": 1,
+      "bearCount": 1,
+      "bias": "分化博弈",
+      "latestTitle": "【美国联邦航空管理局签署协议，获得 AI 技术承包商股权认购权】美国联邦航空管理局（FAA）敲定一项协议，赋予美国政府一项股权认购权，最多可收购空管 AI 工具",
+      "latestDate": "2027-01-01"
     },
     {
       "name": "AI 大模型、Agent 与软件商业化",
@@ -7039,26 +7719,6 @@
       "latestDate": "2026-12-31"
     },
     {
-      "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 9,
-      "activeDays": 3,
-      "bullCount": 0,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "【美国股指期货小幅走低 明年美股恐面临更复杂的投资环境】年内最后一天，美国股指期货和美国国债下跌，原油价格飙升，一系列风险给2027年前景蒙上阴影，包括中东紧张",
-      "latestDate": "2026-12-31"
-    },
-    {
-      "name": "AI 算力、光模块与液冷基建",
-      "count": 9,
-      "activeDays": 3,
-      "bullCount": 0,
-      "bearCount": 0,
-      "bias": "分化博弈",
-      "latestTitle": "英伟达拟向三星电机投资67.45亿美元 扩大基板产能",
-      "latestDate": "2026-12-31"
-    },
-    {
       "name": "商业航天、卫星互联网与低空经济",
       "count": 8,
       "activeDays": 3,
@@ -7066,16 +7726,6 @@
       "bearCount": 0,
       "bias": "偏多催化",
       "latestTitle": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太",
-      "latestDate": "2026-12-31"
-    },
-    {
-      "name": "券商、互金、并购重组与资本市场改革",
-      "count": 7,
-      "activeDays": 3,
-      "bullCount": 1,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "深交所2027年四大重点工作出炉：全力维护市场平稳运行 提升服务科技创新能级",
       "latestDate": "2026-12-31"
     }
   ]
