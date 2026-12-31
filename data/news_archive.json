@@ -1,8 +1,305 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:29:08+08:00",
+  "updatedAt": "2027-01-01T05:50:53+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-白宫确认美国将加拿大汽车关税提高至3",
+      "date": "2027-01-01",
+      "time": "01-01 05:45",
+      "source": "见闻·全球",
+      "text": "白宫确认：美国将加拿大汽车关税提高至35%。 对加拿大“合格企业”的汽车进口关税将下调至10%。（彭博）",
+      "link": "https://wallstreetcn.com/livenews/3224537",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-白宫发布关于加拿大汽车关税的情况说明",
+      "date": "2027-01-01",
+      "time": "01-01 05:44",
+      "source": "新浪7×24",
+      "text": "白宫发布关于加拿大汽车关税的情况说明，确认将加拿大汽车关税提高至35%。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharus0049887.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-马斯克重要的是grok5并未因协助你",
+      "date": "2027-01-01",
+      "time": "01-01 05:43",
+      "source": "见闻·全球",
+      "text": "马斯克：重要的是，Grok 5并未因协助你开展AI/SI工作而被削弱，且在这方面位居全球第一。 正如特斯拉将其所有专利开源、SpaceX发射甚至直接竞争的卫星星座一样，我们相信要帮助所在领域的其他人。",
+      "link": "https://wallstreetcn.com/livenews/3224536",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "id": "fl-白宫对于符合美墨加协定优惠待遇条件的",
+      "date": "2027-01-01",
+      "time": "01-01 05:39",
+      "source": "新浪7×24",
+      "text": "白宫：对于符合美墨加协定优惠待遇条件的加拿大乘用车和核心汽车零部件，关税仅适用于车辆或零部件中非美国产内容的价值。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharun8573802.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国白宫发布修订版公告删除此前35%",
+      "date": "2027-01-01",
+      "time": "01-01 05:35",
+      "source": "见闻·全球",
+      "text": "美国白宫发布修订版公告：删除此前35%加拿大汽车进口税内容。 对于符合美国墨西哥加拿大贸易协议（USMCA）的加拿大乘用车和核心汽车零部件，关税仅适用于车辆或零部件中非美国产内容的价值。",
+      "link": "https://wallstreetcn.com/livenews/3224532",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-白宫发布修订后的公告删除了对35%关",
+      "date": "2027-01-01",
+      "time": "01-01 05:25",
+      "source": "新浪7×24",
+      "text": "白宫发布修订后的公告，删除了对35%关税的提及。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharuu0620914.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
     {
       "id": "fl-英伟达支持的初创公司获fcc批准建设",
       "date": "2027-01-01",
@@ -650,6 +947,88 @@
         "relatedEventIds": [
           "2027-01-fomc",
           "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "hd-上交所完善lof相关安排助力基金市场",
+      "date": "2026-12-31",
+      "time": "2026-12-31",
+      "source": "上交所要闻",
+      "text": "上交所完善LOF相关安排 助力基金市场平稳健康发展",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261231_10843076.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "hd-上交所发布实施reits合并指引支持",
+      "date": "2026-12-31",
+      "time": "2026-12-31",
+      "source": "上交所要闻",
+      "text": "上交所发布实施REITs合并指引，支持打造具有示范引领作用的标杆项目",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261231_10842973.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
         ]
       }
     },
@@ -7649,6 +8028,16 @@
       "latestDate": "2027-01-01"
     },
     {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 16,
+      "activeDays": 4,
+      "bullCount": 1,
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "白宫确认：美国将加拿大汽车关税提高至35%。 对加拿大“合格企业”的汽车进口关税将下调至10%。（彭博）",
+      "latestDate": "2027-01-01"
+    },
+    {
       "name": "AI 算力、光模块与液冷基建",
       "count": 11,
       "activeDays": 4,
@@ -7656,16 +8045,6 @@
       "bearCount": 0,
       "bias": "分化博弈",
       "latestTitle": "英伟达支持的初创公司获FCC批准建设轨道数据中心",
-      "latestDate": "2027-01-01"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 11,
-      "activeDays": 4,
-      "bullCount": 1,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
       "latestDate": "2027-01-01"
     },
     {
@@ -7677,6 +8056,16 @@
       "bias": "偏空承压",
       "latestTitle": "【网络安全概念涨势扩大 三六零等十余股涨停】网络安全概念涨势扩大，天融信走出12天7板，三六零、国芯科技、紫光股份、南天信息等多股涨停，众诚科技、盛邦安全、奇安",
       "latestDate": "2026-12-31"
+    },
+    {
+      "name": "商业航天、卫星互联网与低空经济",
+      "count": 9,
+      "activeDays": 4,
+      "bullCount": 1,
+      "bearCount": 0,
+      "bias": "偏多催化",
+      "latestTitle": "马斯克：重要的是，Grok 5并未因协助你开展AI/SI工作而被削弱，且在这方面位居全球第一。 正如特斯拉将其所有专利开源、SpaceX发射甚至直接竞争的卫星星",
+      "latestDate": "2027-01-01"
     },
     {
       "name": "原油、天然气与能源化工周期",
@@ -7716,16 +8105,6 @@
       "bearCount": 0,
       "bias": "中性观察",
       "latestTitle": "Anthropic确认本周成功抵御网攻 新的一年将把安全列为最高优先",
-      "latestDate": "2026-12-31"
-    },
-    {
-      "name": "商业航天、卫星互联网与低空经济",
-      "count": 8,
-      "activeDays": 3,
-      "bullCount": 1,
-      "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "【美银：SpaceX技术优势扩大，政府采购多元化或惠及竞争对手】当地时间12月28日，美国银行发布研报指出，SpaceX在火箭回收技术上取得重大突破，有望降低太",
       "latestDate": "2026-12-31"
     }
   ]

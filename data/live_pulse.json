@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T03:29:08+08:00",
+  "updatedAt": "2027-01-01T05:50:53+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -28,38 +28,38 @@
     },
     "nasdaq": {
       "name": "纳斯达克",
-      "price": 24388.68,
-      "changePct": -1.38,
+      "price": 24493.17,
+      "changePct": -0.96,
       "source": "Yahoo"
     },
     "sp500": {
       "name": "标普500",
-      "price": 7241.99,
-      "changePct": -1.22,
+      "price": 7265.61,
+      "changePct": -0.9,
       "source": "Yahoo"
     },
     "gold": {
       "name": "COMEX黄金",
-      "price": 3590.3,
-      "changePct": 1.6,
+      "price": 3584.8,
+      "changePct": 1.45,
       "source": "Yahoo"
     },
     "usdjpy": {
       "name": "美元/日元",
-      "price": 162.93,
-      "changePct": 0.34,
+      "price": 162.96,
+      "changePct": 0.36,
       "source": "Yahoo"
     },
     "dxy": {
       "name": "美元指数",
-      "price": 107.43,
-      "changePct": 0.4,
+      "price": 107.48,
+      "changePct": 0.44,
       "source": "Yahoo"
     },
     "us10y": {
       "name": "10Y美债(%)",
-      "price": 5.21,
-      "changePct": 2.97,
+      "price": 5.2,
+      "changePct": 2.85,
       "source": "Yahoo"
     },
     "cnTurnover": {
@@ -75,20 +75,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49189,
-      "changePct": 1.97,
+      "price": 49380,
+      "changePct": 0.75,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1582.15,
-      "changePct": 1.81,
+      "price": 1595.54,
+      "changePct": 1.36,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 59.31,
-      "changePct": 1.19,
+      "price": 59.91,
+      "changePct": 0.74,
       "source": "CoinGecko"
     }
   },
@@ -99,55 +99,9 @@
   },
   "cnFlash": [
     {
-      "time": "01-01 03:22",
-      "text": "中国地震台网自动测定：01月01日03时21分在宁夏固原市原州区附近（北纬36.00度，东经106.10度）发生3.8级左右地震，最终结果以正式速报为准。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnu0122864.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:22",
-      "text": "特朗普：美国正取得前所未有的胜利。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnu0122683.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:19",
-      "text": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件",
-      "link": "https://wallstreetcn.com/livenews/3224502",
+      "time": "01-01 05:50",
+      "text": "两名阿拉伯高级官员表示，卡塔尔、沙特阿拉伯、埃及、土耳其和巴基斯坦的外交部长计划于本周日访问德黑兰，与伊朗高级官员举行会谈，试图打破美伊谈判的僵局。（Axios）",
+      "link": "https://wallstreetcn.com/livenews/3224538",
       "ashare": false,
       "important": false,
       "source": "见闻·全球",
@@ -168,566 +122,79 @@
       }
     },
     {
-      "time": "01-01 03:19",
-      "text": "英伟达支持的初创公司获FCC批准建设轨道数据中心",
-      "link": "https://wallstreetcn.com/livenews/3224501",
+      "time": "01-01 05:50",
+      "text": "乌克兰计划对俄罗斯使用弹道导弹。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharus0051888.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:49",
+      "text": "市场消息：Meta与得克萨斯州就剑桥分析相关案件达成和解，和解金额为1.5亿美元。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharun8578389.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:46",
+      "text": "乌克兰总统泽连斯基表示，乌克兰正与美国谈判，以接收100架F-16战机。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharuu0631280.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:45",
+      "text": "白宫确认：美国将加拿大汽车关税提高至35%。 对加拿大“合格企业”的汽车进口关税将下调至10%。（彭博）",
+      "link": "https://wallstreetcn.com/livenews/3224537",
       "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "AI 算力、光模块与液冷基建"
-        ],
-        "concepts": [
-          "算力GPU",
-          "800G/1.6T光模块",
-          "CPO",
-          "液冷散热",
-          "服务器PCB",
-          "智算中心"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中际旭创",
-            "新易盛",
-            "工业富联",
-            "寒武纪",
-            "浪潮信息",
-            "沪电股份"
-          ],
-          "usStock": [
-            "NVDA",
-            "AVGO",
-            "AMD",
-            "SMCI",
-            "VRT"
-          ],
-          "crypto": [
-            "RNDR",
-            "TAO"
-          ]
-        },
-        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
-        "relatedEventIds": [
-          "2027-02-nvda-q4",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:15",
-      "text": "乌克兰军方总参谋部表示，新年停火期间有3人死亡，并指出俄罗斯方面有3940次违反停火行为。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamns4494916.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "关税摩擦、出口管制与地缘冲突"
-        ],
-        "concepts": [
-          "中美关税",
-          "芯片出口管制",
-          "国产替代",
-          "避险资产",
-          "航运与军工"
-        ],
-        "direction": "利好催化",
-        "targets": {
-          "aShare": [
-            "中芯国际",
-            "北方华创",
-            "山东黄金",
-            "中远海控",
-            "军工ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "USO",
-            "LMT",
-            "SOXX"
-          ],
-          "crypto": [
-            "BTC"
-          ]
-        },
-        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:13",
-      "text": "【伊坎企业债务恶化，料创2008年来最差年】激进投资者伊坎（Carl Icahn）旗下公司伊坎企业（Icahn Enterprises，IEP）的股价今年已暴跌69.5%，包括盘中走势据LSEG数据显示，这是IEP有史以来表现第二差的一年，仅次于2008年——当年股价暴跌79.6%。此次抛售发生在…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnw0701006.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:04",
-      "text": "在岸人民币兑美元（CNY）北京时间03:00收报6.6650元，较周三夜盘收盘跌30点。成交量373.30亿美元。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnw0698415.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:04",
-      "text": "【美国联邦航空管理局签署协议，获得 AI 技术承包商股权认购权】美国联邦航空管理局（FAA）敲定一项协议，赋予美国政府一项股权认购权，最多可收购空管 AI 工具供应商 —— 波士顿初创企业 Air Space Intelligence 的 10% 股份。联邦航空管理局官员敲定了这份协议，纳税人将因…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnq8644519.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "跨年消费、文旅免税与生肖暗线"
-        ],
-        "concepts": [
-          "春节档消费",
-          "免税文旅出行",
-          "生肖名字题材",
-          "食品饮料动销"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国中免",
-            "九阳股份",
-            "水井坊",
-            "圣阳股份",
-            "宗申动力"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-01-fomc"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:03",
-      "text": "在岸人民币兑美元北京时间03:00收报6.6650，较上一交易日夜盘收盘跌30点。",
-      "link": "https://wallstreetcn.com/livenews/3224499",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·A股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:03",
-      "text": "美国五年期国债收益率涨15个基点，刷新日高至5.04%。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnq8644036.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:02",
-      "text": "布伦特原油日内涨幅达7.0%，报90.23美元/桶。 据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否再次对伊朗动武。特朗普说：“我不能告诉你。我们还没有作出决定。目前还没有决定。”",
-      "link": "https://wallstreetcn.com/livenews/3224498",
-      "ashare": true,
-      "important": true,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:02",
-      "text": "布伦特原油日内涨7%，现报90.23美元/桶。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnu0116857.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:01",
-      "text": "美国联邦航空管理局（FAA）围绕入股AI技术承包商签署协议。 Air Space Intelligence Inc在2026年稍早获得30亿美元估值。（华尔街日报）",
-      "link": "https://wallstreetcn.com/livenews/3224496",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "跨年消费、文旅免税与生肖暗线"
-        ],
-        "concepts": [
-          "春节档消费",
-          "免税文旅出行",
-          "生肖名字题材",
-          "食品饮料动销"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国中免",
-            "九阳股份",
-            "水井坊",
-            "圣阳股份",
-            "宗申动力"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-01-fomc"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:00",
-      "text": "美国联邦航空管理局签署协议，入股一家人工智能技术承包商。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnu0116378.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "跨年消费、文旅免税与生肖暗线"
-        ],
-        "concepts": [
-          "春节档消费",
-          "免税文旅出行",
-          "生肖名字题材",
-          "食品饮料动销"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国中免",
-            "九阳股份",
-            "水井坊",
-            "圣阳股份",
-            "宗申动力"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-01-fomc"
-        ]
-      }
-    },
-    {
-      "time": "01-01 03:00",
-      "text": "恒指期货夜盘收涨0.15%，报22802.10点，高水28.62点。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamns4490281.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 03:00",
-      "text": "墨西哥央行将官方比索汇率设定为1美元兑20.0343比索。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamnw0696898.shtml",
-      "ashare": true,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 02:58",
-      "text": "波兰外交部：已就无人机侵犯领空向俄方递交抗议照会",
-      "link": "https://wallstreetcn.com/livenews/3224494",
-      "ashare": false,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 02:57",
-      "text": "特朗普被曝尚未决定对伊朗动武",
-      "link": "https://wallstreetcn.com/livenews/3224493",
-      "ashare": false,
-      "important": true,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 02:56",
-      "text": "【美元涨势延续，创2025年3月以来新高】油价上涨推升通胀担忧，市场进一步强化美联储将继续加息的预期，美元涨势延续，触及2025年3月以来最高水平。彭博美元现货指数周四上涨0.2%，录得连续第四个交易日走高，本月累计涨幅超2%。本轮上涨紧随原油大涨，有消息称美国正考虑对伊朗发起新一轮军事打击，推动…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhamns4489353.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "原油、天然气与能源化工周期"
-        ],
-        "concepts": [
-          "国际油价",
-          "欧洲天然气",
-          "OPEC+产量",
-          "煤化工",
-          "油运航运"
-        ],
-        "direction": "利好催化",
-        "targets": {
-          "aShare": [
-            "中国海油",
-            "中国石油",
-            "中国神华",
-            "中远海能",
-            "能源ETF"
-          ],
-          "usStock": [
-            "XLE",
-            "XOM",
-            "CVX",
-            "USO"
-          ],
-          "crypto": []
-        },
-        "analysis": "地缘遇袭、产油国减产或供应扰动推高油气价格，利好上游油气开采、油服油运与煤化工替代，但若油价失控上涨会反过来加剧全球通胀担忧。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2026-12-fomc-cpi"
-        ]
-      }
-    },
-    {
-      "time": "01-01 02:50",
-      "text": "美国总统特朗普听取了有关古巴无人机能够袭击海湖庄园的简报。 特朗普声称，如果美国知晓古巴无人机，那么这些无人机并不危险。（NBC）",
-      "link": "https://wallstreetcn.com/livenews/3224492",
-      "ashare": false,
       "important": false,
       "source": "见闻·全球",
       "feedGroup": "cn",
@@ -775,10 +242,109 @@
       }
     },
     {
-      "time": "01-01 02:39",
-      "text": "彭博汇编数据显示：委内瑞拉2026年石油出口达到94.3万桶/日，创最近八年新高。",
-      "link": "https://wallstreetcn.com/livenews/3224490",
+      "time": "01-01 05:44",
+      "text": "白宫发布关于加拿大汽车关税的情况说明，确认将加拿大汽车关税提高至35%。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharus0049887.shtml",
       "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-01 05:43",
+      "text": "马斯克：重要的是，Grok 5并未因协助你开展AI/SI工作而被削弱，且在这方面位居全球第一。 正如特斯拉将其所有专利开源、SpaceX发射甚至直接竞争的卫星星座一样，我们相信要帮助所在领域的其他人。",
+      "link": "https://wallstreetcn.com/livenews/3224536",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "商业航天、卫星互联网与低空经济"
+        ],
+        "concepts": [
+          "低轨星座",
+          "可回收火箭",
+          "卫星通信",
+          "eVTOL飞行汽车",
+          "低空空管"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国卫星",
+            "中科星图",
+            "万丰奥威",
+            "宗申动力",
+            "航天电子",
+            "军工ETF"
+          ],
+          "usStock": [
+            "RKLB",
+            "ASTS",
+            "JOBY"
+          ],
+          "crypto": []
+        },
+        "analysis": "航天与低空基础设施稳步推进，跟踪单月发射频次与地方空域开放进展。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
+    {
+      "time": "01-01 05:42",
+      "text": "iShares安硕国家地方债ETF收跌0.48%，报102.12美元，12月份累跌1.19%，2026年累计下跌1.75%，结束此前连涨三年的趋势。",
+      "link": "https://wallstreetcn.com/livenews/3224535",
+      "ashare": true,
       "important": false,
       "source": "见闻·全球",
       "feedGroup": "cn",
@@ -798,10 +364,10 @@
       }
     },
     {
-      "time": "01-01 02:36",
-      "text": "Meta AI负责人因外泄言论向员工致歉",
-      "link": "https://wallstreetcn.com/livenews/3224489",
-      "ashare": false,
+      "time": "01-01 05:39",
+      "text": "周四（12月31日），彭博电动汽车价格回报指数涨0.8%，报2766.89点，绝大部分时间高位持稳，亚太早盘显著反弹，12月份累涨1.03%，四季度累跌12.14%，2026年全年回撤超过19.65%。",
+      "link": "https://wallstreetcn.com/livenews/3224534",
+      "ashare": true,
       "important": false,
       "source": "见闻·全球",
       "feedGroup": "cn",
@@ -821,9 +387,83 @@
       }
     },
     {
-      "time": "01-01 02:33",
-      "text": "白银恐创历史最差年度表现",
-      "link": "https://wallstreetcn.com/livenews/3224488",
+      "time": "01-01 05:39",
+      "text": "白宫：对于符合美墨加协定优惠待遇条件的加拿大乘用车和核心汽车零部件，关税仅适用于车辆或零部件中非美国产内容的价值。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharun8573802.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-01 05:37",
+      "text": "明晟公司MSCI新兴市场股票指数涨0.2%，2026年累计上涨4.5%，连续第四年上涨。 发展中国家外汇指数大致持平，全年累涨3.4%。",
+      "link": "https://wallstreetcn.com/livenews/3224533",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:35",
+      "text": "美国白宫发布修订版公告：删除此前35%加拿大汽车进口税内容。 对于符合美国墨西哥加拿大贸易协议（USMCA）的加拿大乘用车和核心汽车零部件，关税仅适用于车辆或零部件中非美国产内容的价值。",
+      "link": "https://wallstreetcn.com/livenews/3224532",
       "ashare": true,
       "important": true,
       "source": "见闻·全球",
@@ -836,38 +476,297 @@
           "加密"
         ],
         "themes": [
-          "黄金与贵金属避险周期"
+          "关税摩擦、出口管制与地缘冲突"
         ],
         "concepts": [
-          "央行购金",
-          "实际利率",
-          "地缘避险",
-          "去美元化",
-          "白银弹性"
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
         ],
         "direction": "中性观察",
         "targets": {
           "aShare": [
+            "中芯国际",
+            "北方华创",
             "山东黄金",
-            "中金黄金",
-            "紫金矿业",
-            "黄金ETF"
+            "中远海控",
+            "军工ETF"
           ],
           "usStock": [
             "GLD",
-            "GDX",
-            "SLV"
+            "USO",
+            "LMT",
+            "SOXX"
           ],
           "crypto": [
-            "BTC",
-            "PAXG"
+            "BTC"
           ]
         },
-        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
         "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-03-fomc-boj-ecb"
+          "2027-01-congress",
+          "2026-11-midterms"
         ]
+      }
+    },
+    {
+      "time": "01-01 05:34",
+      "text": "美国至12月30日当周外国央行持有美国国债 -19.79亿美元，前值50.86亿美元。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharus0044808.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:32",
+      "text": "挪威将担任2027年欧安组织轮值主席国",
+      "link": "https://wallstreetcn.com/livenews/3224531",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:30",
+      "text": "闪迪：将于1月28日发布第二财季业绩报告。",
+      "link": "https://wallstreetcn.com/livenews/3224530",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:30",
+      "text": "SanDisk将于2027年1月28日公布2027财年第二季度业绩。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharuu0622915.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:29",
+      "text": "【厄瓜多尔多地将实行宵禁】12月31日，厄瓜多尔总统诺沃亚签署行政令，宣布自2027年1月4日至10日，在该国埃尔奥罗省、埃斯梅拉达斯省、瓜亚斯省、洛斯里奥斯省、马纳维省和圣埃伦娜省实施宵禁，宵禁时间为每日凌晨0时至5时。该行政令规定，因必要事由或紧急情况可予以豁免，同时明确宵禁措施不得影响与厄尔…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharun8568577.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:26",
+      "text": "美国总统特朗普将2027年12月31日设为汽车扩张承诺的最后期限。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharuq4414449.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:26",
+      "text": "20年期美债ETF收跌超1.7%，领跌美股大类资产类ETF，布油基金全年涨约114%",
+      "link": "https://wallstreetcn.com/livenews/3224528",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:25",
+      "text": "白宫发布修订后的公告，删除了对35%关税的提及。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharuu0620914.shtml",
+      "ashare": true,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-01 05:24",
+      "text": "墨西哥主要股指2026年上涨9.7%。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkharun8566622.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 05:24",
+      "text": "美元主导下拉美汇市料全年收跌",
+      "link": "https://wallstreetcn.com/livenews/3224527",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
       }
     },
     {
@@ -1393,10 +1292,108 @@
   ],
   "headlines": [
     {
+      "title": "上交所完善LOF相关安排 助力基金市场平稳健康发展",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261231_10843076.shtml",
+      "date": "2026-12-31",
+      "source": "上交所要闻",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "title": "上交所发布实施REITs合并指引，支持打造具有示范引领作用的标杆项目",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261231_10842973.shtml",
+      "date": "2026-12-31",
+      "source": "上交所要闻",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "券商并购",
+          "成交额放大",
+          "两融杠杆",
+          "主动ETF",
+          "平准与稳市机制"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "东方财富",
+            "中信证券",
+            "同花顺",
+            "证券ETF",
+            "金融科技ETF"
+          ],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "交易所与监管层常态化制度建设，关注对增量资金入市的实质引导。",
+        "relatedEventIds": [
+          "2027-01-earnings-preview",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "date": "2026-12-31",
       "source": "美联储政策",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "title": "科创板做市指南修订 助力市场高质量发展",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261229_10842782.shtml",
+      "date": "2026-12-29",
+      "source": "上交所要闻",
       "impact": {
         "matched": false,
         "markets": [],
@@ -1588,6 +1585,51 @@
       }
     },
     {
+      "title": "上交所党委传达学习贯彻中央经济工作会议精神",
+      "link": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261216_10841002.shtml",
+      "date": "2026-12-16",
+      "source": "上交所要闻",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "中国财政扩张与重大政策会议",
+          "券商、互金、并购重组与资本市场改革"
+        ],
+        "concepts": [
+          "特别国债",
+          "投资于人",
+          "扩内需",
+          "政治局会议",
+          "经济工作会议",
+          "化债"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "沪深300ETF",
+            "消费ETF",
+            "美的集团",
+            "海尔智家",
+            "东方财富",
+            "中信证券"
+          ],
+          "usStock": [
+            "FXI",
+            "KWEB"
+          ],
+          "crypto": []
+        },
+        "analysis": "宏观政策解读与配套落实推进中，持续跟踪财政发债节奏与消费补贴细则落地。 同步留意「券商、互金、并购重组与资本市场改革」跨线联动。",
+        "relatedEventIds": [
+          "2027-03-lianghui",
+          "2026-12-cewc"
+        ]
+      }
+    },
+    {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
       "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
       "date": "2026-12-16",
@@ -1738,22 +1780,22 @@
   "dailyBrief": {
     "date": "2027-01-01",
     "regime": "高利率压制 · 极度恐慌磨底",
-    "waterline": "A股两市成交 1.31万亿（常规水位）；10Y美债 5.21%（高压区）；美元指数 107.43；加密情绪 19（极度恐慌）。",
+    "waterline": "A股两市成交 1.31万亿（常规水位）；10Y美债 5.20%（高压区）；美元指数 107.48；加密情绪 19（极度恐慌）。",
     "hotThemes": [
+      {
+        "name": "关税摩擦、出口管制与地缘冲突",
+        "count": 5,
+        "bias": "中性观察"
+      },
       {
         "name": "BTC 现货 ETF、机构增持与储备叙事",
         "count": 4,
         "bias": "中性观察"
       },
       {
-        "name": "跨年消费、文旅免税与生肖暗线",
+        "name": "加密监管法案、SEC 执法与银行牌照",
         "count": 3,
-        "bias": "中性观察"
-      },
-      {
-        "name": "原油、天然气与能源化工周期",
-        "count": 3,
-        "bias": "偏多催化"
+        "bias": "偏空承压"
       }
     ],
     "next7dEvents": [
