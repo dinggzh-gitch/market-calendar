@@ -1,14 +1,266 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T05:50:53+08:00",
+  "updatedAt": "2027-01-01T09:11:05+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-马斯克转发semianalysis创",
+      "date": "2027-01-01",
+      "time": "01-01 09:02",
+      "source": "见闻·全球",
+      "text": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
+      "link": "https://wallstreetcn.com/livenews/3224563",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "AI 大模型、Agent 与软件商业化"
+        ],
+        "concepts": [
+          "AI Agent",
+          "多模态大模型",
+          "AI SaaS",
+          "AI编程",
+          "AI营销与办公"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "金山办公",
+            "科大讯飞",
+            "昆仑万维",
+            "软件ETF",
+            "传媒ETF"
+          ],
+          "usStock": [
+            "MSFT",
+            "GOOG",
+            "META",
+            "PLTR",
+            "APP"
+          ],
+          "crypto": [
+            "FET",
+            "TAO",
+            "VIRTUAL"
+          ]
+        },
+        "analysis": "大模型生态持续演进，关注推理调用量与企业级付费落地进度。",
+        "relatedEventIds": [
+          "2027-12-cewc-monkey",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-加拿大总理卡尼关税措施完全没有道理关",
+      "date": "2027-01-01",
+      "time": "01-01 07:04",
+      "source": "见闻·全球",
+      "text": "加拿大总理卡尼：关税措施完全没有道理。 关税将损害北美汽车产业。 加拿大正在认真审查这些关税。 将毫不犹豫地采取适当行动。 美国关税行动基于错误事实。",
+      "link": "https://wallstreetcn.com/livenews/3224550",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-白银创历史最差年度表现",
+      "date": "2027-01-01",
+      "time": "01-01 06:46",
+      "source": "见闻·A股",
+      "text": "白银创历史最差年度表现",
+      "link": "https://wallstreetcn.com/livenews/3224488",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "黄金与贵金属避险周期"
+        ],
+        "concepts": [
+          "央行购金",
+          "实际利率",
+          "地缘避险",
+          "去美元化",
+          "白银弹性"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "山东黄金",
+            "中金黄金",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "GDX",
+            "SLV"
+          ],
+          "crypto": [
+            "BTC",
+            "PAXG"
+          ]
+        },
+        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-两年期美债收益率2026年收官日涨超",
+      "date": "2027-01-01",
+      "time": "01-01 06:26",
+      "source": "见闻·A股",
+      "text": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
+      "link": "https://wallstreetcn.com/livenews/3224546",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "美联储利率与美元流动性"
+        ],
+        "concepts": [
+          "联邦基金利率",
+          "点阵图",
+          "美债收益率",
+          "美元流动性",
+          "缩表与降息预期"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "科创50ETF",
+            "恒生科技ETF",
+            "紫金矿业",
+            "黄金ETF"
+          ],
+          "usStock": [
+            "QQQ",
+            "TLT",
+            "NVDA",
+            "GLD"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "美联储常规沟通或政策纪要披露，市场对照既有加息/降息路径核对预期差，短线以美元指数与 10Y 美债反应作为风向标。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-03-fomc-boj-ecb"
+        ]
+      }
+    },
+    {
+      "id": "fl-周四12月31日纽约尾盘周五北京时间",
+      "date": "2027-01-01",
+      "time": "01-01 06:05",
+      "source": "见闻·A股",
+      "text": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点，日内整体交投于6.6575-6.6764元区间。 12月份，离岸人民币累计下跌大约0.25%，四季度累涨0.59%，2026年全年累涨超4.39%，延续2025年涨超4.93…",
+      "link": "https://wallstreetcn.com/livenews/3224541",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "加密"
+        ],
+        "themes": [
+          "中国央行货币政策与流动性"
+        ],
+        "concepts": [
+          "降准降息",
+          "LPR报价",
+          "社融信贷",
+          "逆回购与MLF",
+          "人民币汇率"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "证券ETF",
+            "东方财富",
+            "科创50ETF",
+            "招商银行",
+            "恒生科技ETF"
+          ],
+          "usStock": [
+            "KWEB",
+            "FXI",
+            "BABA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        "analysis": "央行常规公开市场操作或数据公布，观察资金利率与人民币汇率是否出现方向性突破。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-03-lianghui"
+        ]
+      }
+    },
     {
       "id": "fl-白宫确认美国将加拿大汽车关税提高至3",
       "date": "2027-01-01",
       "time": "01-01 05:45",
-      "source": "见闻·全球",
-      "text": "白宫确认：美国将加拿大汽车关税提高至35%。 对加拿大“合格企业”的汽车进口关税将下调至10%。（彭博）",
+      "source": "见闻·A股",
+      "text": "白宫确认：美国将加拿大汽车关税提高至35%。 承诺扩大美国本土产能并获得批准的企业可享受关税减免，包括将部分进口产品的综合关税税率降至10%，或对符合美国墨西哥加拿大贸易协议（USMCA）条件的汽车，仅就其非美国含量部分征收20%的关税。 优惠期限与美国本土新增产能的建设及形成周期挂钩，具体由美国…",
       "link": "https://wallstreetcn.com/livenews/3224537",
       "impact": {
         "matched": true,
@@ -711,55 +963,6 @@
         "relatedEventIds": [
           "2027-01-congress",
           "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "id": "fl-白银恐创历史最差年度表现",
-      "date": "2027-01-01",
-      "time": "01-01 02:33",
-      "source": "见闻·全球",
-      "text": "白银恐创历史最差年度表现",
-      "link": "https://wallstreetcn.com/livenews/3224488",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "黄金与贵金属避险周期"
-        ],
-        "concepts": [
-          "央行购金",
-          "实际利率",
-          "地缘避险",
-          "去美元化",
-          "白银弹性"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "山东黄金",
-            "中金黄金",
-            "紫金矿业",
-            "黄金ETF"
-          ],
-          "usStock": [
-            "GLD",
-            "GDX",
-            "SLV"
-          ],
-          "crypto": [
-            "BTC",
-            "PAXG"
-          ]
-        },
-        "analysis": "贵金属窄幅整理，继续紧盯 10Y 美债收益率与全球央行购金月报。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-03-fomc-boj-ecb"
         ]
       }
     },
@@ -8024,17 +8227,27 @@
       "bullCount": 0,
       "bearCount": 0,
       "bias": "分化博弈",
-      "latestTitle": "白银恐创历史最差年度表现",
+      "latestTitle": "白银创历史最差年度表现",
       "latestDate": "2027-01-01"
     },
     {
       "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 16,
+      "count": 17,
       "activeDays": 4,
       "bullCount": 1,
       "bearCount": 2,
       "bias": "偏空承压",
-      "latestTitle": "白宫确认：美国将加拿大汽车关税提高至35%。 对加拿大“合格企业”的汽车进口关税将下调至10%。（彭博）",
+      "latestTitle": "加拿大总理卡尼：关税措施完全没有道理。 关税将损害北美汽车产业。 加拿大正在认真审查这些关税。 将毫不犹豫地采取适当行动。 美国关税行动基于错误事实。",
+      "latestDate": "2027-01-01"
+    },
+    {
+      "name": "AI 大模型、Agent 与软件商业化",
+      "count": 13,
+      "activeDays": 4,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "中性观察",
+      "latestTitle": "马斯克转发SemiAnalysis创始人帖文，否认Grok 5“蒸馏”自Anthropic模型",
       "latestDate": "2027-01-01"
     },
     {
@@ -8088,24 +8301,14 @@
       "latestDate": "2026-12-31"
     },
     {
-      "name": "跨年消费、文旅免税与生肖暗线",
-      "count": 16,
-      "activeDays": 3,
+      "name": "中国央行货币政策与流动性",
+      "count": 5,
+      "activeDays": 4,
       "bullCount": 1,
-      "bearCount": 1,
-      "bias": "分化博弈",
-      "latestTitle": "【美国联邦航空管理局签署协议，获得 AI 技术承包商股权认购权】美国联邦航空管理局（FAA）敲定一项协议，赋予美国政府一项股权认购权，最多可收购空管 AI 工具",
-      "latestDate": "2027-01-01"
-    },
-    {
-      "name": "AI 大模型、Agent 与软件商业化",
-      "count": 12,
-      "activeDays": 3,
-      "bullCount": 0,
       "bearCount": 0,
-      "bias": "中性观察",
-      "latestTitle": "Anthropic确认本周成功抵御网攻 新的一年将把安全列为最高优先",
-      "latestDate": "2026-12-31"
+      "bias": "偏多催化",
+      "latestTitle": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点，日内整体交投于6.6575-6.67",
+      "latestDate": "2027-01-01"
     }
   ]
 }
