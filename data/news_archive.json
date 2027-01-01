@@ -1,8 +1,300 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:12:57+08:00",
+  "updatedAt": "2027-01-02T07:15:10+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-加密货币交易平台数据显示布伦特原油合",
+      "date": "2027-01-02",
+      "time": "01-02 07:14",
+      "source": "新浪7×24",
+      "text": "加密货币交易平台数据显示，布伦特原油合约价格日内涨超5%。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzt5021089.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "原油、天然气与能源化工周期"
+        ],
+        "concepts": [
+          "国际油价",
+          "欧洲天然气",
+          "OPEC+产量",
+          "煤化工",
+          "油运航运"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中国海油",
+            "中国石油",
+            "中国神华",
+            "中远海能",
+            "能源ETF"
+          ],
+          "usStock": [
+            "XLE",
+            "XOM",
+            "CVX",
+            "USO"
+          ],
+          "crypto": []
+        },
+        "analysis": "油气与化工品种正常波动，跟踪 OPEC+ 产量会议与欧美库存数据。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2026-12-fomc-cpi"
+        ]
+      }
+    },
+    {
+      "id": "fl-报道哈梅内伊成为袭击目标",
+      "date": "2027-01-02",
+      "time": "01-02 07:12",
+      "source": "见闻·全球",
+      "text": "报道：哈梅内伊成为袭击目标",
+      "link": "https://wallstreetcn.com/livenews/3224659",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-1月2日隔夜要闻一览美以对伊朗境内多",
+      "date": "2027-01-02",
+      "time": "01-02 07:11",
+      "source": "新浪7×24",
+      "text": "【1月2日隔夜要闻一览：美以对伊朗境内多个目标发动了袭击】 1、当地时间1月2日凌晨，除伊朗首都德黑兰、第二大城市马什哈德外，伊朗卡拉季、伊斯法罕、阿瓦士等多地均传出爆炸声。 2、据美国阿克西奥斯新闻网站1月1日报道，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。 3、央视记者当地…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzt5019155.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-伊朗武装部队已对中东美军基地发动导弹",
+      "date": "2027-01-02",
+      "time": "01-02 07:11",
+      "source": "新浪7×24",
+      "text": "伊朗武装部队已对中东美军基地发动导弹袭击。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzr9964139.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-伊朗国家电视台报道伊朗阿巴斯港传出爆",
+      "date": "2027-01-02",
+      "time": "01-02 07:06",
+      "source": "新浪7×24",
+      "text": "伊朗国家电视台报道，伊朗阿巴斯港传出爆炸声。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzt5016197.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "美的集团",
+            "贵州茅台",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-美媒称美以对伊朗境内多个目标发动了袭",
+      "date": "2027-01-02",
+      "time": "01-02 06:58",
+      "source": "见闻·A股",
+      "text": "美媒称美以对伊朗境内多个目标发动了袭击",
+      "link": "https://wallstreetcn.com/livenews/3224654",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
     {
       "id": "fl-美国欧洲司令部发言人表示随着1月6日",
       "date": "2027-01-02",
@@ -9249,12 +9541,12 @@
     },
     {
       "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 26,
+      "count": 30,
       "activeDays": 5,
       "bullCount": 6,
       "bearCount": 2,
       "bias": "偏多催化",
-      "latestTitle": "美国欧洲司令部发言人表示，随着1月6日至7日停火临近并最终寻求结束乌克兰战争，这一阶段仍是又一重要的建立信任措施。",
+      "latestTitle": "报道：哈梅内伊成为袭击目标",
       "latestDate": "2027-01-02"
     },
     {
@@ -9266,6 +9558,16 @@
       "bias": "偏空承压",
       "latestTitle": "美国已有5个州因网络攻击宣布进入紧急状态",
       "latestDate": "2027-01-01"
+    },
+    {
+      "name": "原油、天然气与能源化工周期",
+      "count": 10,
+      "activeDays": 5,
+      "bullCount": 1,
+      "bearCount": 1,
+      "bias": "分化博弈",
+      "latestTitle": "加密货币交易平台数据显示，布伦特原油合约价格日内涨超5%。",
+      "latestDate": "2027-01-02"
     },
     {
       "name": "黄金与贵金属避险周期",
@@ -9305,16 +9607,6 @@
       "bearCount": 0,
       "bias": "偏多催化",
       "latestTitle": "马斯克：重要的是，Grok 5并未因协助你开展AI/SI工作而被削弱，且在这方面位居全球第一。 正如特斯拉将其所有专利开源、SpaceX发射甚至直接竞争的卫星星",
-      "latestDate": "2027-01-01"
-    },
-    {
-      "name": "原油、天然气与能源化工周期",
-      "count": 9,
-      "activeDays": 4,
-      "bullCount": 1,
-      "bearCount": 1,
-      "bias": "分化博弈",
-      "latestTitle": "布伦特原油日内涨幅达7.0%，报90.23美元/桶。 据以色列方面12月31日消息，美国总统特朗普当天在与以色列记者巴拉克·拉维德简短通话时表示，他尚未决定是否",
       "latestDate": "2027-01-01"
     },
     {
