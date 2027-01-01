@@ -1,8 +1,467 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T17:16:59+08:00",
+  "updatedAt": "2027-01-02T01:55:42+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-哥伦比亚一军营遭爆炸袭击致2死4伤哥",
+      "date": "2027-01-02",
+      "time": "01-02 01:30",
+      "source": "新浪7×24",
+      "text": "【哥伦比亚一军营遭爆炸袭击致2死4伤】哥伦比亚总统德拉埃斯普列亚1月1日通过社交媒体证实，该国东北部北桑坦德省潘普洛纳市一处军营当天凌晨遭袭，造成2人死亡、4人受伤。德拉埃斯普列亚称，该事件系反政府武装“哥伦比亚民族解放武装”所为。他已下令军警加强安保，动用情报和侦查力量，追查袭击者。（新华社）",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmx5141087.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-马斯克机器人ai真正难题在于海量视觉",
+      "date": "2027-01-02",
+      "time": "01-02 00:32",
+      "source": "新浪7×24",
+      "text": "【马斯克：机器人AI真正难题在于海量视觉信息的实时处理】马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9612601.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "人形机器人与具身智能"
+        ],
+        "concepts": [
+          "减速器",
+          "丝杠",
+          "灵巧手",
+          "伺服电机",
+          "传感器",
+          "机器人热管理"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "马斯克",
+            "绿的谐波",
+            "拓普集团",
+            "三花智控",
+            "鸣志电器",
+            "机器人ETF"
+          ],
+          "usStock": [
+            "META",
+            "TSLA",
+            "NVDA"
+          ],
+          "crypto": []
+        },
+        "analysis": "机器人板块进入「真订单 vs 蹭概念」去伪存真阶段，高位跟风标的波动加大，盯紧 CES 展与头部主机厂实机进展。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "id": "fl-bitcoinminingdiffi",
+      "date": "2027-01-02",
+      "time": "01-02 00:14",
+      "source": "Cointelegraph",
+      "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-isyourbitcoinexpos",
+      "date": "2027-01-02",
+      "time": "01-02 00:01",
+      "source": "Decrypt",
+      "text": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国已有5个州因网络攻击宣布进入紧急",
+      "date": "2027-01-01",
+      "time": "01-01 22:31",
+      "source": "见闻·A股",
+      "text": "美国已有5个州因网络攻击宣布进入紧急状态",
+      "link": "https://wallstreetcn.com/livenews/3224650",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-米其林遭遇网络安全事件部分信息系统受",
+      "date": "2027-01-01",
+      "time": "01-01 22:19",
+      "source": "见闻·全球",
+      "text": "米其林遭遇网络安全事件 部分信息系统受到影响",
+      "link": "https://wallstreetcn.com/livenews/3224647",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "id": "fl-比亚迪参与试点中国汽车上下游产业链自",
+      "date": "2027-01-01",
+      "time": "01-01 22:15",
+      "source": "见闻·全球",
+      "text": "比亚迪参与试点中国汽车上下游产业链自然相关风险管理TNFD项目",
+      "link": "https://wallstreetcn.com/livenews/3224646",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "比亚迪",
+            "宁德时代",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-01-earnings-preview"
+        ]
+      }
+    },
+    {
+      "id": "fl-usbitcoinetfspostf",
+      "date": "2027-01-01",
+      "time": "01-01 21:33",
+      "source": "Cointelegraph",
+      "text": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "ETF 连续净流出或大额抛压削弱增量买盘，BTC 承压下山寨币往往出现更大倍率回撤，此时宜降杠杆、等恐慌指标探底。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-据灯塔专业版截至1月1日21时202",
+      "date": "2027-01-01",
+      "time": "01-01 21:02",
+      "source": "见闻·全球",
+      "text": "据灯塔专业版，截至1月1日21时，2027年元旦节票房1.85亿。",
+      "link": "https://wallstreetcn.com/livenews/3224641",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "美的集团",
+            "贵州茅台",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "id": "fl-安全事件发生后币安钱包暂停加密货币中",
+      "date": "2027-01-01",
+      "time": "01-01 20:38",
+      "source": "见闻·美股",
+      "text": "安全事件发生后，币安钱包暂停加密货币中继服务",
+      "link": "https://wallstreetcn.com/livenews/3224639",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
     {
       "id": "fl-比亚迪李云飞比亚迪2026年销售超4",
       "date": "2027-01-01",
@@ -146,7 +605,7 @@
       "id": "fl-美国的橱柜和浴室柜关税将提高一倍至5",
       "date": "2027-01-01",
       "time": "01-01 15:25",
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "text": "美国的橱柜和浴室柜关税将提高一倍至50%",
       "link": "https://wallstreetcn.com/livenews/3224604",
       "impact": {
@@ -8385,68 +8844,37 @@
           "2026-12-ecb-boj"
         ]
       }
-    },
-    {
-      "id": "hd-bowmanopeningremar",
-      "date": "2026-12-19",
-      "time": "2026-12-19",
-      "source": "美联储讲话",
-      "text": "Bowman, Opening Remarks",
-      "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "美联储利率与美元流动性"
-        ],
-        "concepts": [
-          "联邦基金利率",
-          "点阵图",
-          "美债收益率",
-          "美元流动性",
-          "缩表与降息预期"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "科创50ETF",
-            "恒生科技ETF",
-            "紫金矿业",
-            "黄金ETF"
-          ],
-          "usStock": [
-            "QQQ",
-            "TLT",
-            "NVDA",
-            "GLD"
-          ],
-          "crypto": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ]
-        },
-        "analysis": "美联储常规沟通或政策纪要披露，市场对照既有加息/降息路径核对预期差，短线以美元指数与 10Y 美债反应作为风向标。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-03-fomc-boj-ecb"
-        ]
-      }
     }
   ],
   "themeTrends7d": [
     {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 14,
+      "count": 17,
+      "activeDays": 6,
+      "bullCount": 1,
+      "bearCount": 1,
+      "bias": "分化博弈",
+      "latestTitle": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "latestDate": "2027-01-02"
+    },
+    {
+      "name": "关税摩擦、出口管制与地缘冲突",
+      "count": 20,
       "activeDays": 5,
       "bullCount": 1,
-      "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "【哥伦比亚一军营遭爆炸袭击致2死4伤】哥伦比亚总统德拉埃斯普列亚1月1日通过社交媒体证实，该国东北部北桑坦德省潘普洛纳市一处军营当天凌晨遭袭，造成2人死亡、4人",
+      "latestDate": "2027-01-02"
+    },
+    {
+      "name": "量子科技、密码迁移与网络安全",
+      "count": 13,
+      "activeDays": 5,
+      "bullCount": 0,
+      "bearCount": 1,
+      "bias": "偏空承压",
+      "latestTitle": "美国已有5个州因网络攻击宣布进入紧急状态",
       "latestDate": "2027-01-01"
     },
     {
@@ -8457,16 +8885,6 @@
       "bearCount": 0,
       "bias": "分化博弈",
       "latestTitle": "白银创历史最差年度表现",
-      "latestDate": "2027-01-01"
-    },
-    {
-      "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 19,
-      "activeDays": 4,
-      "bullCount": 1,
-      "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "【尼日利亚因驻联合国代表未经授权发表涉古巴言论将其召回】尼日利亚召回本国常驻联合国代表吉莫・易卜拉欣，此前他在美国袭击古巴后表态将向古巴提供外交支持。尼日利亚信",
       "latestDate": "2027-01-01"
     },
     {
@@ -8490,16 +8908,6 @@
       "latestDate": "2027-01-01"
     },
     {
-      "name": "量子科技、密码迁移与网络安全",
-      "count": 11,
-      "activeDays": 4,
-      "bullCount": 0,
-      "bearCount": 1,
-      "bias": "偏空承压",
-      "latestTitle": "【网络安全概念涨势扩大 三六零等十余股涨停】网络安全概念涨势扩大，天融信走出12天7板，三六零、国芯科技、紫光股份、南天信息等多股涨停，众诚科技、盛邦安全、奇安",
-      "latestDate": "2026-12-31"
-    },
-    {
       "name": "商业航天、卫星互联网与低空经济",
       "count": 9,
       "activeDays": 4,
@@ -8520,6 +8928,16 @@
       "latestDate": "2027-01-01"
     },
     {
+      "name": "加密监管法案、SEC 执法与银行牌照",
+      "count": 8,
+      "activeDays": 4,
+      "bullCount": 0,
+      "bearCount": 0,
+      "bias": "分化博弈",
+      "latestTitle": "安全事件发生后，币安钱包暂停加密货币中继服务",
+      "latestDate": "2027-01-01"
+    },
+    {
       "name": "国产芯片、半导体设备与自主可控",
       "count": 7,
       "activeDays": 4,
@@ -8528,16 +8946,6 @@
       "bias": "偏多催化",
       "latestTitle": "A股存储芯片板块震荡走强，国芯科技、同有科技涨超10%，成都华微、神州数码、朗科科技、复旦微电跟涨。",
       "latestDate": "2026-12-31"
-    },
-    {
-      "name": "中国央行货币政策与流动性",
-      "count": 5,
-      "activeDays": 4,
-      "bullCount": 1,
-      "bearCount": 0,
-      "bias": "偏多催化",
-      "latestTitle": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点，日内整体交投于6.6575-6.67",
-      "latestDate": "2027-01-01"
     }
   ]
 }

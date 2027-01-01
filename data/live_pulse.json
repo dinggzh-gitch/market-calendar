@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T17:16:59+08:00",
+  "updatedAt": "2027-01-02T01:55:42+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -75,20 +75,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49453,
-      "changePct": -3.13,
+      "price": 49221,
+      "changePct": 0.33,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1604.7,
-      "changePct": -2.03,
+      "price": 1621.44,
+      "changePct": 2.65,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 60.26,
-      "changePct": -0.92,
+      "price": 61.03,
+      "changePct": 3.02,
       "source": "CoinGecko"
     }
   },
@@ -99,9 +99,9 @@
   },
   "cnFlash": [
     {
-      "time": "01-01 17:16",
-      "text": "问界汽车：问界汽车2026大数据年鉴发布，与超126万用户同行，以127亿公里累计辅助驾驶里程。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhctha4164580.shtml",
+      "time": "01-02 01:48",
+      "text": "【秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害】据秘鲁媒体1月1日报道，秘鲁政府宣布22个省及卡亚俄直辖区的1296个区市进入为期60天的紧急状态，以应对厄尔尼诺现象引发的强降雨及相关灾害风险。（新华社）",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmw0092056.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -122,9 +122,9 @@
       }
     },
     {
-      "time": "01-01 17:15",
-      "text": "真主党警告称，任何在对抗抵抗力量时站在以色列一边的人，都将被视为敌对势力，并强调黎巴嫩绝不会成为以色列的实体。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhcthc9790214.shtml",
+      "time": "01-02 01:40",
+      "text": "【报道：美以领导人通话，白宫拟于元旦继续评估军事选项】据两名美国官员以及另一位了解通话内情的消息人士透露，特朗普总统周四与以色列总理加迪・艾森科特通电话，双方就伊朗相关议题展开磋商。特朗普及其顾问正就是否重启针对伊朗的大规模军事行动展开愈发激烈的讨论。消息人士称，如果特朗普最终决定发动打击，以色列…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqms3883441.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -145,9 +145,9 @@
       }
     },
     {
-      "time": "01-01 17:15",
-      "text": "【伊朗外交部：伊朗谈判期间两度遭袭 到底谁应感到羞愧？】伊朗外交部：目前，我们计划在未来一周及接下来的几天内，在德黑兰举行一次会议，邀请地区国家参加。事实上，你们最近看到的这些喧嚣，以及以色列政权和美国近几天散布的不良言论，其目的之一就是阻止伊朗地区外交进程继续推进。我们必须认识到这一点，所有伊朗…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhctha4163962.shtml",
+      "time": "01-02 01:35",
+      "text": "市场消息：一名美国官员表示，尽管正值元旦假期，特朗普预计将于周五再次召集其最高国家安全团队开会讨论伊朗问题。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmt9507650.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -168,56 +168,9 @@
       }
     },
     {
-      "time": "01-01 17:14",
-      "text": "比亚迪李云飞：比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5% 。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhcthh0370324.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "新能源车、智能驾驶与固态电池/储能"
-        ],
-        "concepts": [
-          "固态电池",
-          "储能出海",
-          "高阶智驾FSD",
-          "碳酸锂",
-          "快充与电池回收"
-        ],
-        "direction": "利好催化",
-        "targets": {
-          "aShare": [
-            "比亚迪",
-            "宁德时代",
-            "阳光电源",
-            "德赛西威",
-            "新能源车ETF"
-          ],
-          "usStock": [
-            "TSLA",
-            "RIVN",
-            "FSLR"
-          ],
-          "crypto": []
-        },
-        "analysis": "固态电池技术突破、储能出海放量或行业“反内卷”稳价改善新能源盈利预期，资金回流龙头电池、储能逆变器与高阶智驾主线。",
-        "relatedEventIds": [
-          "2027-01-ces",
-          "2027-01-earnings-preview"
-        ]
-      }
-    },
-    {
-      "time": "01-01 17:13",
-      "text": "【Gucci母公司一年扔掉15.7万件包和鞋，宁可销毁也不打折】Gucci母公司开云集团首次公开披露未售库存的浪费规模：2025年，该公司丢弃了超过15万件手提包、鞋子和其他奢侈品，估计零售价值高达数千万美元。根据欧盟新规要求提交的报告显示，这家法国奢侈品集团表示，已将157000件产品送去回收，…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhcthh0369823.shtml",
+      "time": "01-02 01:30",
+      "text": "市场消息：两名美国官员及另一名了解通话情况的消息人士透露，美国总统特朗普周四与以色列总理加迪·艾森科特通话，讨论了伊朗问题。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmw0086380.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -238,191 +191,9 @@
       }
     },
     {
-      "time": "01-01 17:13",
-      "text": "新增31家，北京经开区知识产权试点优势单位持续扩容",
-      "link": "https://wallstreetcn.com/livenews/3224616",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 17:12",
-      "text": "巴基斯坦统计局：巴基斯坦12月消费者价格指数（CPI）同比上涨10.0%。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhctha4162213.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 17:09",
-      "text": "【数十年最强厄尔尼诺或将推高 2027 年航运与食品价格】译文：有记录以来最强的厄尔尼诺现象预计将持续至 3 月，甚至可能延续到 5 月。分析师预测，它将对零售、航运、汽车、食品等多个行业产生广泛影响。世界气象组织秘书长塞莱斯特・萨乌洛在 12 月 3 日的发布会上表示：“2026/2027 年厄…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhcthc9786812.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "航运、集运欧线与油运港口"
-        ],
-        "concepts": [
-          "集运欧线期货",
-          "SCFI运价",
-          "油运VLCC",
-          "红海绕行"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中远海控",
-            "招商轮船",
-            "中远海能",
-            "招商南油"
-          ],
-          "usStock": [
-            "ZIM",
-            "MATX"
-          ],
-          "crypto": []
-        },
-        "analysis": "航运港口与国际运价常规跟踪。",
-        "relatedEventIds": [
-          "2027-01-congress",
-          "2026-11-midterms"
-        ]
-      }
-    },
-    {
-      "time": "01-01 17:09",
-      "text": "【国家医疗保障局英文官网上线】2027年1月1日，国家医疗保障局英文官方网站正式上线，面向国际宣介医保“中国方案”，推动中外医保领域交流，并提供相关资讯与服务。网站共设立AboutUs（关于我们）、News&Media（新闻和媒体）、Policies&Regulations（政策与法规）、Serv…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhctha4160738.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 17:03",
-      "text": "【马克龙回顾十年执政经历：历史终将做出评判】法国总统马克龙2026年12月31日发表其两届总统任期内的最后一次新年致辞。马克龙在致辞中表示，过去这十年间世界发生了变化，“我们也历经了诸多危机与动荡”，但人们始终团结在一起。回顾其十年执政经历，他坦言，“我们并没有在所有事情上都取得成功，我承担我的那…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhcthi5420019.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 17:01",
-      "text": "伊斯坦布尔商会：12月份伊斯坦布尔消费者价格指数同比上涨32.47%。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhcthi5419220.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 17:01",
-      "text": "伊斯坦布尔商会：12月伊斯坦布尔消费者价格指数环比上涨2.47%。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhctha4157477.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 17:00",
-      "text": "【尼日利亚因驻联合国代表未经授权发表涉古巴言论将其召回】尼日利亚召回本国常驻联合国代表吉莫・易卜拉欣，此前他在美国袭击古巴后表态将向古巴提供外交支持。尼日利亚信息部长穆罕默德・伊德里斯周四晚间在部官网发布声明称，总统博拉・提努布下令易卜拉欣立即返回阿布贾。易卜拉欣在一场国际会议上谴责美国对古巴实施…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhctha4157050.shtml",
+      "time": "01-02 01:30",
+      "text": "【哥伦比亚一军营遭爆炸袭击致2死4伤】哥伦比亚总统德拉埃斯普列亚1月1日通过社交媒体证实，该国东北部北桑坦德省潘普洛纳市一处军营当天凌晨遭袭，造成2人死亡、4人受伤。德拉埃斯普列亚称，该事件系反政府武装“哥伦比亚民族解放武装”所为。他已下令军警加强安保，动用情报和侦查力量，追查袭击者。（新华社）",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmx5141087.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -471,12 +242,12 @@
       }
     },
     {
-      "time": "01-01 16:57",
-      "text": "印度与巴基斯坦互换核设施清单",
-      "link": "https://wallstreetcn.com/livenews/3224614",
+      "time": "01-02 01:28",
+      "text": "英国外交部表示，因安全形势，英国已暂时撤出驻伊朗大使馆的全部工作人员，并称这是预防性措施。英国驻德黑兰大使馆将继续远程办公。英国仍建议不要前往伊朗。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmw0085859.shtml",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "新浪7×24",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -494,12 +265,12 @@
       }
     },
     {
-      "time": "01-01 16:56",
-      "text": "巴基斯坦外交部：印巴交换在押人员名单",
-      "link": "https://wallstreetcn.com/livenews/3224613",
+      "time": "01-02 01:24",
+      "text": "古巴军方表示，无人机纯属防御用途。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqms3877719.shtml",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "新浪7×24",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -517,58 +288,35 @@
       }
     },
     {
-      "time": "01-01 16:28",
-      "text": "2026年访港旅客超5500万人次",
-      "link": "https://wallstreetcn.com/livenews/3224612",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 16:25",
-      "text": "乐道汽车全系标配85度电池，2027年将推全新战略车型",
-      "link": "https://wallstreetcn.com/livenews/3224611",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·全球",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 16:20",
-      "text": "一油轮在阿曼苏哈尔港以北海域遭袭发生爆炸",
-      "link": "https://wallstreetcn.com/livenews/3224610",
+      "time": "01-02 01:13",
+      "text": "Where crypto’s biggest predictions went wrong in 2026",
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "ashare": false,
       "important": false,
-      "source": "见闻·全球",
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-02 01:05",
+      "text": "【联黎部队在任务期限结束后开始分阶段撤离】当地时间1月1日，联合国驻黎巴嫩临时部队（联黎部队）宣布，在2026年12月31日任务期限届满后，已开始安全有序地撤离，预计撤离进程将于2027年底完成。联黎部队在一份声明中表示，撤离将分阶段进行，人员、设备和设施将按照联合国程序撤出或转移。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9624789.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -586,14 +334,409 @@
       }
     },
     {
-      "time": "01-01 16:10",
-      "text": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
-      "link": "https://wallstreetcn.com/livenews/3224609",
+      "time": "01-02 00:49",
+      "text": "伊朗媒体报道：初步报告显示，一架直升机在亚兹德省梅赫里兹偏远山区失踪。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9618145.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-02 00:32",
+      "text": "【马斯克：机器人AI真正难题在于海量视觉信息的实时处理】马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9612601.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "人形机器人与具身智能"
+        ],
+        "concepts": [
+          "减速器",
+          "丝杠",
+          "灵巧手",
+          "伺服电机",
+          "传感器",
+          "机器人热管理"
+        ],
+        "direction": "分化博弈",
+        "targets": {
+          "aShare": [
+            "马斯克",
+            "绿的谐波",
+            "拓普集团",
+            "三花智控",
+            "鸣志电器",
+            "机器人ETF"
+          ],
+          "usStock": [
+            "META",
+            "TSLA",
+            "NVDA"
+          ],
+          "crypto": []
+        },
+        "analysis": "机器人板块进入「真订单 vs 蹭概念」去伪存真阶段，高位跟风标的波动加大，盯紧 CES 展与头部主机厂实机进展。",
+        "relatedEventIds": [
+          "2026-12-ambush-window",
+          "2027-01-ces"
+        ]
+      }
+    },
+    {
+      "time": "01-02 00:14",
+      "text": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": true,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "time": "01-02 00:03",
+      "text": "市场消息：众议院民主党领袖杰弗里斯呼吁暂停开发先进人工智能模型。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9599249.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-02 00:01",
+      "text": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "ashare": false,
+      "important": true,
+      "source": "Decrypt",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "time": "01-01 23:45",
+      "text": "特朗普女婿库什纳表示，这是25年多来首次整整一个日历年没有一枚火箭弹从加沙射入以色列。这是历经多年苦难后一个令人鼓舞的里程碑。2027年仍有许多工作要做，以使这一进展得以持久，并建设一个以色列和巴勒斯坦儿童能够在没有恐惧的环境中成长、有机会充分发挥自身潜力的未来。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhekcu3967494.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 23:30",
+      "text": "美国方面评估称，情报显示古巴很可能已测试无人水面艇和无人潜航器超过一年。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhekcz5222177.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 23:27",
+      "text": "市场消息：古巴官员表示，无人机严格用于防御目的。被美国炸弹摧毁的建筑中至少有一栋用于制造无人机。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhekcy0165907.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 22:31",
+      "text": "美国已有5个州因网络攻击宣布进入紧急状态",
+      "link": "https://wallstreetcn.com/livenews/3224650",
       "ashare": true,
       "important": false,
       "source": "见闻·A股",
       "feedGroup": "cn",
       "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "time": "01-01 22:19",
+      "text": "米其林遭遇网络安全事件 部分信息系统受到影响",
+      "link": "https://wallstreetcn.com/livenews/3224647",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "量子科技、密码迁移与网络安全"
+        ],
+        "concepts": [
+          "量子计算",
+          "抗量子密码PQC",
+          "量子通信",
+          "网络安全",
+          "信创国产化"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "国盾量子",
+            "启明星辰",
+            "奇安信",
+            "信创ETF"
+          ],
+          "usStock": [
+            "IONQ",
+            "PANW",
+            "CRWD"
+          ],
+          "crypto": []
+        },
+        "analysis": "网安与量子领域技术演进中，关注大型政企安全招标与技术标准落地。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-02-cny-goat"
+        ]
+      }
+    },
+    {
+      "time": "01-01 22:15",
+      "text": "比亚迪参与试点中国汽车上下游产业链自然相关风险管理TNFD项目",
+      "link": "https://wallstreetcn.com/livenews/3224646",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股"
+        ],
+        "themes": [
+          "新能源车、智能驾驶与固态电池/储能"
+        ],
+        "concepts": [
+          "固态电池",
+          "储能出海",
+          "高阶智驾FSD",
+          "碳酸锂",
+          "快充与电池回收"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "比亚迪",
+            "宁德时代",
+            "阳光电源",
+            "德赛西威",
+            "新能源车ETF"
+          ],
+          "usStock": [
+            "TSLA",
+            "RIVN",
+            "FSLR"
+          ],
+          "crypto": []
+        },
+        "analysis": "新能源产销常规数据发布，关注碳酸锂价格底与龙头排产环比变化。",
+        "relatedEventIds": [
+          "2027-01-ces",
+          "2027-01-earnings-preview"
+        ]
+      }
+    },
+    {
+      "time": "01-01 22:01",
+      "text": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "ashare": false,
+      "important": false,
+      "source": "Decrypt",
+      "feedGroup": "crypto",
+      "impact": {
         "matched": false,
         "markets": [],
         "themes": [],
@@ -609,9 +752,9 @@
       }
     },
     {
-      "time": "01-01 15:46",
-      "text": "特朗普称没听说伊朗多地爆炸",
-      "link": "https://wallstreetcn.com/livenews/3224607",
+      "time": "01-01 22:00",
+      "text": "长城汽车：2026年12月销售新车13.5万辆，同比增长8.56%。",
+      "link": "https://wallstreetcn.com/livenews/3224645",
       "ashare": true,
       "important": false,
       "source": "见闻·全球",
@@ -632,12 +775,265 @@
       }
     },
     {
-      "time": "01-01 15:27",
-      "text": "今天全社会跨区域人员流动量预计20553万人次",
-      "link": "https://wallstreetcn.com/livenews/3224605",
+      "time": "01-01 21:58",
+      "text": "特朗普回应是否向古巴派地面部队",
+      "link": "https://wallstreetcn.com/livenews/3224644",
       "ashare": true,
       "important": false,
       "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 21:35",
+      "text": "CNN的Treene在X上发文：特朗普称在古巴问题上“所有选项都在”。",
+      "link": "https://wallstreetcn.com/livenews/3224642",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 21:33",
+      "text": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": true,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "ETF 连续净流出或大额抛压削弱增量买盘，BTC 承压下山寨币往往出现更大倍率回撤，此时宜降杠杆、等恐慌指标探底。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "time": "01-01 21:32",
+      "text": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
+      "link": "https://wallstreetcn.com/livenews/3224643",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 21:31",
+      "text": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "ashare": false,
+      "important": false,
+      "source": "Cointelegraph",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 21:02",
+      "text": "据灯塔专业版，截至1月1日21时，2027年元旦节票房1.85亿。",
+      "link": "https://wallstreetcn.com/livenews/3224641",
+      "ashare": true,
+      "important": false,
+      "source": "见闻·全球",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股"
+        ],
+        "themes": [
+          "大消费、家电补贴与春节旺季"
+        ],
+        "concepts": [
+          "家电以旧换新",
+          "春节消费",
+          "文旅出行",
+          "生育养老",
+          "生肖跨年题材"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "美的集团",
+            "贵州茅台",
+            "中国中免",
+            "九阳股份",
+            "消费ETF"
+          ],
+          "usStock": [
+            "BABA",
+            "PDD",
+            "JD"
+          ],
+          "crypto": []
+        },
+        "analysis": "消费链常规公告或数据，关注春节前备货与消费补贴续期细节。",
+        "relatedEventIds": [
+          "2027-02-cny-goat",
+          "2027-01-fomc"
+        ]
+      }
+    },
+    {
+      "time": "01-01 20:38",
+      "text": "安全事件发生后，币安钱包暂停加密货币中继服务",
+      "link": "https://wallstreetcn.com/livenews/3224639",
+      "ashare": false,
+      "important": false,
+      "source": "见闻·美股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "加密监管法案、SEC 执法与银行牌照"
+        ],
+        "concepts": [
+          "SEC监管",
+          "加密市场结构法案",
+          "加密银行牌照",
+          "合规交易所"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "COIN",
+            "HOOD",
+            "MSTR"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "BNB",
+            "SOL",
+            "XRP"
+          ]
+        },
+        "analysis": "加密监管例行沟通或听证推进，关注政策落地时间表。",
+        "relatedEventIds": [
+          "2027-05-consensus-us",
+          "2027-01-congress"
+        ]
+      }
+    },
+    {
+      "time": "01-01 18:27",
+      "text": "李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站",
+      "link": "https://wallstreetcn.com/livenews/3224625",
+      "ashare": true,
+      "important": true,
+      "source": "见闻·美股",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-01 16:09",
+      "text": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+      "link": "https://wallstreetcn.com/livenews/3224608",
+      "ashare": false,
+      "important": true,
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": false,
@@ -660,7 +1056,7 @@
       "link": "https://wallstreetcn.com/livenews/3224604",
       "ashare": false,
       "important": true,
-      "source": "见闻·全球",
+      "source": "见闻·美股",
       "feedGroup": "cn",
       "impact": {
         "matched": true,
@@ -703,353 +1099,6 @@
           "2027-01-congress",
           "2026-11-midterms"
         ]
-      }
-    },
-    {
-      "time": "01-01 13:35",
-      "text": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
-      "link": "https://wallstreetcn.com/livenews/3224595",
-      "ashare": true,
-      "important": true,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 12:51",
-      "text": "黑客加紧开发漏洞利用工具，研究人员警告全球3.5亿部iPhone恐面临安全威胁",
-      "link": "https://wallstreetcn.com/livenews/3224594",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 12:47",
-      "text": "特朗普跨年夜称和中国关系非常好",
-      "link": "https://wallstreetcn.com/livenews/3224593",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股"
-        ],
-        "themes": [
-          "跨年消费、文旅免税与生肖暗线"
-        ],
-        "concepts": [
-          "春节档消费",
-          "免税文旅出行",
-          "生肖名字题材",
-          "食品饮料动销"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中国中免",
-            "九阳股份",
-            "水井坊",
-            "圣阳股份",
-            "宗申动力"
-          ],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "文旅出行、免税及节庆消费常规数据跟踪。",
-        "relatedEventIds": [
-          "2027-02-cny-goat",
-          "2027-01-fomc"
-        ]
-      }
-    },
-    {
-      "time": "01-01 12:33",
-      "text": "蔚来汽车12月交付量35,581辆，环比增长3.7%",
-      "link": "https://wallstreetcn.com/livenews/3224591",
-      "ashare": true,
-      "important": false,
-      "source": "见闻·美股",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 02:01",
-      "text": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-      "ashare": false,
-      "important": false,
-      "source": "Decrypt",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "AI 算力、光模块与液冷基建"
-        ],
-        "concepts": [
-          "算力GPU",
-          "800G/1.6T光模块",
-          "CPO",
-          "液冷散热",
-          "服务器PCB",
-          "智算中心"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [
-            "中际旭创",
-            "新易盛",
-            "工业富联",
-            "寒武纪",
-            "浪潮信息",
-            "沪电股份"
-          ],
-          "usStock": [
-            "NVDA",
-            "AVGO",
-            "AMD",
-            "SMCI",
-            "VRT"
-          ],
-          "crypto": [
-            "RNDR",
-            "TAO"
-          ]
-        },
-        "analysis": "AI 算力产业链持续演进，关注云厂商季度资本开支与新架构出货节奏。",
-        "relatedEventIds": [
-          "2027-02-nvda-q4",
-          "2027-01-ces"
-        ]
-      }
-    },
-    {
-      "time": "01-01 02:00",
-      "text": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 01:32",
-      "text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": true,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "BTC 现货 ETF、机构增持与储备叙事"
-        ],
-        "concepts": [
-          "现货ETF净流入",
-          "企业BTC财库",
-          "主权储备",
-          "减半周期",
-          "数字黄金"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [
-            "IBIT",
-            "MSTR",
-            "COIN",
-            "MARA"
-          ],
-          "crypto": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ]
-        },
-        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-02-consensus-hk"
-        ]
-      }
-    },
-    {
-      "time": "01-01 00:59",
-      "text": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": true,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "加密"
-        ],
-        "themes": [
-          "以太坊主网升级、质押与 L2 生态"
-        ],
-        "concepts": [
-          "Glamsterdam升级",
-          "ETH现货ETF质押",
-          "Layer2扩容",
-          "DeFi生态",
-          "Gas费优化"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [
-            "ETHA",
-            "COIN"
-          ],
-          "crypto": [
-            "ETH",
-            "ARB",
-            "OP",
-            "LDO",
-            "AAVE"
-          ]
-        },
-        "analysis": "以太坊与 L2 生态日常进展，关注 Glamsterdam 升级测试网与机构质押动态。",
-        "relatedEventIds": [
-          "2027-01-eth-glamsterdam",
-          "2027-03-ethdenver-huawei"
-        ]
-      }
-    },
-    {
-      "time": "01-01 00:01",
-      "text": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-      "ashare": false,
-      "important": true,
-      "source": "Decrypt",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "美股",
-          "加密"
-        ],
-        "themes": [
-          "BTC 现货 ETF、机构增持与储备叙事"
-        ],
-        "concepts": [
-          "现货ETF净流入",
-          "企业BTC财库",
-          "主权储备",
-          "减半周期",
-          "数字黄金"
-        ],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [
-            "IBIT",
-            "MSTR",
-            "COIN",
-            "MARA"
-          ],
-          "crypto": [
-            "BTC",
-            "ETH",
-            "SOL"
-          ]
-        },
-        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
-        "relatedEventIds": [
-          "2027-01-fomc",
-          "2027-02-consensus-hk"
-        ]
-      }
-    },
-    {
-      "time": "12-31 22:10",
-      "text": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
       }
     },
     {
@@ -1824,18 +1873,18 @@
     }
   ],
   "dailyBrief": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "regime": "高利率压制 · 极度恐慌磨底",
     "waterline": "A股两市成交 1.31万亿（常规水位）；10Y美债 5.20%（高压区）；美元指数 107.45；加密情绪 19（极度恐慌）。",
     "hotThemes": [
       {
         "name": "BTC 现货 ETF、机构增持与储备叙事",
-        "count": 4,
-        "bias": "中性观察"
+        "count": 5,
+        "bias": "偏空承压"
       },
       {
         "name": "加密监管法案、SEC 执法与银行牌照",
-        "count": 3,
+        "count": 4,
         "bias": "偏空承压"
       },
       {
