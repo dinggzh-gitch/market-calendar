@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T01:55:42+08:00",
+  "updatedAt": "2027-01-02T06:12:57+08:00",
   "markets": {
     "sh": {
       "name": "上证指数",
@@ -75,20 +75,20 @@
   "crypto": {
     "btc": {
       "name": "BTC",
-      "price": 49221,
-      "changePct": 0.33,
+      "price": 47786,
+      "changePct": -3.54,
       "source": "CoinGecko"
     },
     "eth": {
       "name": "ETH",
-      "price": 1621.44,
-      "changePct": 2.65,
+      "price": 1569.81,
+      "changePct": -1.98,
       "source": "CoinGecko"
     },
     "sol": {
       "name": "SOL",
-      "price": 61.03,
-      "changePct": 3.02,
+      "price": 59.36,
+      "changePct": -1.13,
       "source": "CoinGecko"
     }
   },
@@ -99,9 +99,162 @@
   },
   "cnFlash": [
     {
-      "time": "01-02 01:48",
-      "text": "【秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害】据秘鲁媒体1月1日报道，秘鲁政府宣布22个省及卡亚俄直辖区的1296个区市进入为期60天的紧急状态，以应对厄尔尼诺现象引发的强降雨及相关灾害风险。（新华社）",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmw0092056.shtml",
+      "time": "01-02 06:04",
+      "text": "美国欧洲司令部发言人表示，随着1月6日至7日停火临近并最终寻求结束乌克兰战争，这一阶段仍是又一重要的建立信任措施。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzt4990798.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-02 06:04",
+      "text": "美国欧洲司令部发言人表示，应美国总统特朗普总统要求，俄乌双方同意在三个节日期间停火，其中第二个停火安排——新年停火——已于今晚结束。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzp9355122.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-02 06:04",
+      "text": "美国欧洲司令部发言人表示，尽管乌克兰和俄罗斯双方均报告接触线上有活动，但自停火开始以来未发生重大远程打击，这是一个值得注意的里程碑。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzn3729026.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-02 05:49",
+      "text": "中国地震台网自动测定：01月02日05时47分在青海海南州兴海县附近（北纬35.35度，东经99.51度）发生4.5级左右地震，最终结果以正式速报为准。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9481122.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -122,9 +275,9 @@
       }
     },
     {
-      "time": "01-02 01:40",
-      "text": "【报道：美以领导人通话，白宫拟于元旦继续评估军事选项】据两名美国官员以及另一位了解通话内情的消息人士透露，特朗普总统周四与以色列总理加迪・艾森科特通电话，双方就伊朗相关议题展开磋商。特朗普及其顾问正就是否重启针对伊朗的大规模军事行动展开愈发激烈的讨论。消息人士称，如果特朗普最终决定发动打击，以色列…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqms3883441.shtml",
+      "time": "01-02 05:36",
+      "text": "【“埃里克”风暴致法国55万户家庭停电】法国总理勒科尔尼1月1日晚在社交媒体发文说，法国气象局命名为“埃里克”的风暴当天过境法国造成55万户家庭停电。勒科尔尼说，法国电网公司正在抢修以尽快恢复供电，相关地区持续严阵以待。据法国媒体报道，当天有3人在风暴中受伤，其中1人伤势较重。风暴还造成部分地区铁…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9476896.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -145,9 +298,9 @@
       }
     },
     {
-      "time": "01-02 01:35",
-      "text": "市场消息：一名美国官员表示，尽管正值元旦假期，特朗普预计将于周五再次召集其最高国家安全团队开会讨论伊朗问题。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmt9507650.shtml",
+      "time": "01-02 05:32",
+      "text": "英国首相伯纳姆周五临时召集高级部长及政府官员开会，讨论伊朗安全局势。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9475607.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -168,9 +321,55 @@
       }
     },
     {
-      "time": "01-02 01:30",
-      "text": "市场消息：两名美国官员及另一名了解通话情况的消息人士透露，美国总统特朗普周四与以色列总理加迪·艾森科特通话，讨论了伊朗问题。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmw0086380.shtml",
+      "time": "01-02 05:19",
+      "text": "比特币跌破48000美元，日内跌2.85%。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutq3845722.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "ETF 连续净流出或大额抛压削弱增量买盘，BTC 承压下山寨币往往出现更大倍率回撤，此时宜降杠杆、等恐慌指标探底。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "time": "01-02 05:16",
+      "text": "【伊朗高级官员：如敌人发动新的侵略 将面临伊朗的反击】当地时间1月1日晚，伊朗最高国家安全委员会秘书雷扎伊在社交媒体发文表示，敌人应当知晓，若对伊朗发动任何新的侵略，他们将面临来自伊朗武装部队的前所未有的攻击。雷扎伊说，“你们将要为一场史无前例的全球经济危机承担责任”。（央视新闻）",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutv5106429.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -191,9 +390,134 @@
       }
     },
     {
-      "time": "01-02 01:30",
-      "text": "【哥伦比亚一军营遭爆炸袭击致2死4伤】哥伦比亚总统德拉埃斯普列亚1月1日通过社交媒体证实，该国东北部北桑坦德省潘普洛纳市一处军营当天凌晨遭袭，造成2人死亡、4人受伤。德拉埃斯普列亚称，该事件系反政府武装“哥伦比亚民族解放武装”所为。他已下令军警加强安保，动用情报和侦查力量，追查袭击者。（新华社）",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmx5141087.shtml",
+      "time": "01-02 05:12",
+      "text": "开源情报研究团队Faytuks Network：以色列和美国战斗机在伊拉克东北部苏莱曼尼亚西北的皮拉马古恩上空活动频繁。几乎可以肯定，一个打击方案正在准备中，或许只是在等待攻击伊朗的绿灯。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutq3842912.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": false,
+        "markets": [],
+        "themes": [],
+        "concepts": [],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [],
+          "crypto": []
+        },
+        "analysis": "",
+        "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-02 05:07",
+      "text": "新年停火到期之际，乌克兰基辅及北部、中部多地发布导弹警报。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutu0047630.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-02 05:05",
+      "text": "俄乌双方的新年停火正式结束。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9465868.shtml",
+      "ashare": false,
+      "important": false,
+      "source": "新浪7×24",
+      "feedGroup": "cn",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "time": "01-02 05:04",
+      "text": "【报道：美国准备对古巴发动可能的第二轮打击，重申全面要求】据美国官员透露，美国正在将进攻性军事装备部署到位，以便在特朗普总统下令时对古巴发动潜在的第二轮打击。与此同时，自周一发动袭击以来，特朗普政府已向该岛领导人传达了一系列全面要求。部分官员谨慎地表示，特朗普尚未就下令发动更多打击做出最终决定，并…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutq3839348.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -242,9 +566,9 @@
       }
     },
     {
-      "time": "01-02 01:28",
-      "text": "英国外交部表示，因安全形势，英国已暂时撤出驻伊朗大使馆的全部工作人员，并称这是预防性措施。英国驻德黑兰大使馆将继续远程办公。英国仍建议不要前往伊朗。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqmw0085859.shtml",
+      "time": "01-02 05:03",
+      "text": "市场消息：美国正在部署进攻性军事装备，以便在美国总统特朗普下令时对古巴实施可能的第二轮打击。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9464784.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -265,9 +589,9 @@
       }
     },
     {
-      "time": "01-02 01:24",
-      "text": "古巴军方表示，无人机纯属防御用途。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheqms3877719.shtml",
+      "time": "01-02 05:01",
+      "text": "市场消息：美国正准备应对可能对古巴发动的第二轮打击，并再次提出全面要求。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9463644.shtml",
       "ashare": false,
       "important": false,
       "source": "新浪7×24",
@@ -285,6 +609,52 @@
         },
         "analysis": "",
         "relatedEventIds": []
+      }
+    },
+    {
+      "time": "01-02 02:01",
+      "text": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "ashare": false,
+      "important": true,
+      "source": "Decrypt",
+      "feedGroup": "crypto",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
       }
     },
     {
@@ -308,101 +678,6 @@
         },
         "analysis": "",
         "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-02 01:05",
-      "text": "【联黎部队在任务期限结束后开始分阶段撤离】当地时间1月1日，联合国驻黎巴嫩临时部队（联黎部队）宣布，在2026年12月31日任务期限届满后，已开始安全有序地撤离，预计撤离进程将于2027年底完成。联黎部队在一份声明中表示，撤离将分阶段进行，人员、设备和设施将按照联合国程序撤出或转移。（央视新闻）",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9624789.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-02 00:49",
-      "text": "伊朗媒体报道：初步报告显示，一架直升机在亚兹德省梅赫里兹偏远山区失踪。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9618145.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-02 00:32",
-      "text": "【马斯克：机器人AI真正难题在于海量视觉信息的实时处理】马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指…",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9612601.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": true,
-        "markets": [
-          "A股",
-          "美股"
-        ],
-        "themes": [
-          "人形机器人与具身智能"
-        ],
-        "concepts": [
-          "减速器",
-          "丝杠",
-          "灵巧手",
-          "伺服电机",
-          "传感器",
-          "机器人热管理"
-        ],
-        "direction": "分化博弈",
-        "targets": {
-          "aShare": [
-            "马斯克",
-            "绿的谐波",
-            "拓普集团",
-            "三花智控",
-            "鸣志电器",
-            "机器人ETF"
-          ],
-          "usStock": [
-            "META",
-            "TSLA",
-            "NVDA"
-          ],
-          "crypto": []
-        },
-        "analysis": "机器人板块进入「真订单 vs 蹭概念」去伪存真阶段，高位跟风标的波动加大，盯紧 CES 展与头部主机厂实机进展。",
-        "relatedEventIds": [
-          "2026-12-ambush-window",
-          "2027-01-ces"
-        ]
       }
     },
     {
@@ -452,29 +727,6 @@
       }
     },
     {
-      "time": "01-02 00:03",
-      "text": "市场消息：众议院民主党领袖杰弗里斯呼吁暂停开发先进人工智能模型。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkhekcv9599249.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
       "time": "01-02 00:01",
       "text": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
       "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
@@ -518,75 +770,6 @@
           "2027-01-fomc",
           "2027-02-consensus-hk"
         ]
-      }
-    },
-    {
-      "time": "01-01 23:45",
-      "text": "特朗普女婿库什纳表示，这是25年多来首次整整一个日历年没有一枚火箭弹从加沙射入以色列。这是历经多年苦难后一个令人鼓舞的里程碑。2027年仍有许多工作要做，以使这一进展得以持久，并建设一个以色列和巴勒斯坦儿童能够在没有恐惧的环境中成长、有机会充分发挥自身潜力的未来。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhekcu3967494.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 23:30",
-      "text": "美国方面评估称，情报显示古巴很可能已测试无人水面艇和无人潜航器超过一年。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhekcz5222177.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 23:27",
-      "text": "市场消息：古巴官员表示，无人机严格用于防御目的。被美国炸弹摧毁的建筑中至少有一栋用于制造无人机。",
-      "link": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhekcy0165907.shtml",
-      "ashare": false,
-      "important": false,
-      "source": "新浪7×24",
-      "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
       }
     },
     {
@@ -874,29 +1057,6 @@
       "important": false,
       "source": "见闻·全球",
       "feedGroup": "cn",
-      "impact": {
-        "matched": false,
-        "markets": [],
-        "themes": [],
-        "concepts": [],
-        "direction": "中性观察",
-        "targets": {
-          "aShare": [],
-          "usStock": [],
-          "crypto": []
-        },
-        "analysis": "",
-        "relatedEventIds": []
-      }
-    },
-    {
-      "time": "01-01 21:31",
-      "text": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "ashare": false,
-      "important": false,
-      "source": "Cointelegraph",
-      "feedGroup": "crypto",
       "impact": {
         "matched": false,
         "markets": [],
@@ -1878,19 +2038,19 @@
     "waterline": "A股两市成交 1.31万亿（常规水位）；10Y美债 5.20%（高压区）；美元指数 107.45；加密情绪 19（极度恐慌）。",
     "hotThemes": [
       {
+        "name": "关税摩擦、出口管制与地缘冲突",
+        "count": 7,
+        "bias": "偏多催化"
+      },
+      {
         "name": "BTC 现货 ETF、机构增持与储备叙事",
-        "count": 5,
+        "count": 7,
         "bias": "偏空承压"
       },
       {
         "name": "加密监管法案、SEC 执法与银行牌照",
         "count": 4,
         "bias": "偏空承压"
-      },
-      {
-        "name": "关税摩擦、出口管制与地缘冲突",
-        "count": 2,
-        "bias": "中性观察"
       }
     ],
     "next7dEvents": [

@@ -1,8 +1,398 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:55:42+08:00",
+  "updatedAt": "2027-01-02T06:12:57+08:00",
   "retentionDays": 14,
   "items": [
+    {
+      "id": "fl-美国欧洲司令部发言人表示随着1月6日",
+      "date": "2027-01-02",
+      "time": "01-02 06:04",
+      "source": "新浪7×24",
+      "text": "美国欧洲司令部发言人表示，随着1月6日至7日停火临近并最终寻求结束乌克兰战争，这一阶段仍是又一重要的建立信任措施。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzt4990798.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国欧洲司令部发言人表示应美国总统特",
+      "date": "2027-01-02",
+      "time": "01-02 06:04",
+      "source": "新浪7×24",
+      "text": "美国欧洲司令部发言人表示，应美国总统特朗普总统要求，俄乌双方同意在三个节日期间停火，其中第二个停火安排——新年停火——已于今晚结束。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzp9355122.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-美国欧洲司令部发言人表示尽管乌克兰和",
+      "date": "2027-01-02",
+      "time": "01-02 06:04",
+      "source": "新浪7×24",
+      "text": "美国欧洲司令部发言人表示，尽管乌克兰和俄罗斯双方均报告接触线上有活动，但自停火开始以来未发生重大远程打击，这是一个值得注意的里程碑。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheyzn3729026.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-比特币跌破48000美元日内跌2.8",
+      "date": "2027-01-02",
+      "time": "01-02 05:19",
+      "source": "新浪7×24",
+      "text": "比特币跌破48000美元，日内跌2.85%。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutq3845722.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "利空承压",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "ETF 连续净流出或大额抛压削弱增量买盘，BTC 承压下山寨币往往出现更大倍率回撤，此时宜降杠杆、等恐慌指标探底。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
+    {
+      "id": "fl-新年停火到期之际乌克兰基辅及北部、中",
+      "date": "2027-01-02",
+      "time": "01-02 05:07",
+      "source": "新浪7×24",
+      "text": "新年停火到期之际，乌克兰基辅及北部、中部多地发布导弹警报。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutu0047630.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-俄乌双方的新年停火正式结束",
+      "date": "2027-01-02",
+      "time": "01-02 05:05",
+      "source": "新浪7×24",
+      "text": "俄乌双方的新年停火正式结束。",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutr9465868.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "利好催化",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "贸易摩擦或地缘紧张局势缓和，压制出口链、全球供应链与风险偏好的尾部风险消退，利于美股科技、A 股出海板块及加密资产风险偏好修复。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-报道美国准备对古巴发动可能的第二轮打",
+      "date": "2027-01-02",
+      "time": "01-02 05:04",
+      "source": "新浪7×24",
+      "text": "【报道：美国准备对古巴发动可能的第二轮打击，重申全面要求】据美国官员透露，美国正在将进攻性军事装备部署到位，以便在特朗普总统下令时对古巴发动潜在的第二轮打击。与此同时，自周一发动袭击以来，特朗普政府已向该岛领导人传达了一系列全面要求。部分官员谨慎地表示，特朗普尚未就下令发动更多打击做出最终决定，并…",
+      "link": "https://finance.sina.com.cn/7x24/2027-01-02/doc-inkheutq3839348.shtml",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "A股",
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "关税摩擦、出口管制与地缘冲突"
+        ],
+        "concepts": [
+          "中美关税",
+          "芯片出口管制",
+          "国产替代",
+          "避险资产",
+          "航运与军工"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [
+            "中芯国际",
+            "北方华创",
+            "山东黄金",
+            "中远海控",
+            "军工ETF"
+          ],
+          "usStock": [
+            "GLD",
+            "USO",
+            "LMT",
+            "SOXX"
+          ],
+          "crypto": [
+            "BTC"
+          ]
+        },
+        "analysis": "外交与贸易表态仍在博弈阶段，核心看是否转化为实质性关税清单或封锁行动。",
+        "relatedEventIds": [
+          "2027-01-congress",
+          "2026-11-midterms"
+        ]
+      }
+    },
+    {
+      "id": "fl-satoshierawalletsk",
+      "date": "2027-01-02",
+      "time": "01-02 02:01",
+      "source": "Decrypt",
+      "text": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "impact": {
+        "matched": true,
+        "markets": [
+          "美股",
+          "加密"
+        ],
+        "themes": [
+          "BTC 现货 ETF、机构增持与储备叙事"
+        ],
+        "concepts": [
+          "现货ETF净流入",
+          "企业BTC财库",
+          "主权储备",
+          "减半周期",
+          "数字黄金"
+        ],
+        "direction": "中性观察",
+        "targets": {
+          "aShare": [],
+          "usStock": [
+            "IBIT",
+            "MSTR",
+            "COIN",
+            "MARA"
+          ],
+          "crypto": [
+            "BTC",
+            "ETH",
+            "SOL"
+          ]
+        },
+        "analysis": "比特币生态常规动态，结合加密恐慌贪婪指数与美股纳指节奏联动观察。",
+        "relatedEventIds": [
+          "2027-01-fomc",
+          "2027-02-consensus-hk"
+        ]
+      }
+    },
     {
       "id": "fl-哥伦比亚一军营遭爆炸袭击致2死4伤哥",
       "date": "2027-01-02",
@@ -8849,22 +9239,22 @@
   "themeTrends7d": [
     {
       "name": "BTC 现货 ETF、机构增持与储备叙事",
-      "count": 17,
+      "count": 19,
       "activeDays": 6,
       "bullCount": 1,
-      "bearCount": 1,
-      "bias": "分化博弈",
-      "latestTitle": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "bearCount": 2,
+      "bias": "偏空承压",
+      "latestTitle": "比特币跌破48000美元，日内跌2.85%。",
       "latestDate": "2027-01-02"
     },
     {
       "name": "关税摩擦、出口管制与地缘冲突",
-      "count": 20,
+      "count": 26,
       "activeDays": 5,
-      "bullCount": 1,
+      "bullCount": 6,
       "bearCount": 2,
-      "bias": "偏空承压",
-      "latestTitle": "【哥伦比亚一军营遭爆炸袭击致2死4伤】哥伦比亚总统德拉埃斯普列亚1月1日通过社交媒体证实，该国东北部北桑坦德省潘普洛纳市一处军营当天凌晨遭袭，造成2人死亡、4人",
+      "bias": "偏多催化",
+      "latestTitle": "美国欧洲司令部发言人表示，随着1月6日至7日停火临近并最终寻求结束乌克兰战争，这一阶段仍是又一重要的建立信任措施。",
       "latestDate": "2027-01-02"
     },
     {
